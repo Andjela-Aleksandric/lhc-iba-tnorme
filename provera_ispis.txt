@@ -1,0 +1,15 @@
+prag Hamacher  : 2.0003
+prag Dombi     : 0.999998
+prag Aczel-Als.: 0.999999
+najveca greska zatvorenog oblika: 0.0
+najveca greska zatvorenog oblika LHC (lambda = 0,2 0,5 0,8): 7.025630077706069e-16
+n=3 najmanji atom LHC: 1.2156196223245264e-09
+n=4 najmanji atom LHC: 1.9749407664804153e-10
+n=5 najmanji atom LHC: 1.4829248939918216e-12
+n=6 najmanji atom LHC: 1.0469619962649723e-12
+lambda=0.25 max defekt 0.0405, u (1/4,1/2,1/2): 0.023438
+lambda=0.5 max defekt 0.0480, u (1/4,1/2,1/2): 0.031250
+lambda=0.75 max defekt 0.0315, u (1/4,1/2,1/2): 0.023438
+mu=0.1 atom(prazan) = -7.0859e-04
+mu=0.01 atom(prazan) = -6.3357e-06
+mu=0.001 atom(prazan) = -6.2586e-08
