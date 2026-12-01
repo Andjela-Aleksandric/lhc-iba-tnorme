@@ -1,0 +1,15 @@
+group,model,pairs,mae,rmse
+negative,Frank_corr,31,0.05373634,0.06946420
+negative,Frank_fit,31,0.05338338,0.06900465
+negative,SS_corr,31,0.05641424,0.07398645
+negative,SS_fit,31,0.05624710,0.07360974
+negative,minimum,31,0.20627411,0.22465779
+negative,product,31,0.07916372,0.09623602
+positive,Frank_corr,47,0.04774531,0.05927957
+positive,Frank_fit,47,0.04790990,0.05953476
+positive,LHC_corr,47,0.05068819,0.06331963
+positive,LHC_fit,47,0.04730862,0.05946942
+positive,SS_corr,47,0.04622806,0.05721330
+positive,SS_fit,47,0.04597601,0.05691600
+positive,minimum,47,0.12531740,0.14500231
+positive,product,47,0.04527979,0.05756987
