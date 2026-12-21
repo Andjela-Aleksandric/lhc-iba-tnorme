@@ -5,9 +5,6 @@ Granicni slucajevi parametara vracaju tacne osnovne t-norme.
 """
 import numpy as np
 
-with np.errstate(all="ignore"):
-    pass
-
 # ---------- osnovne t-norme ----------
 def TM(x, y): return np.minimum(x, y)
 def TP(x, y): return x * y
@@ -48,6 +45,8 @@ def frank(x, y, s):
     if s == 1: return TP(x, y)
     if s == np.inf: return TL(x, y)
     L = np.log(s)
+    if abs(L) <= 1:                            # blizu proizvoda, bez gubitka tacnosti
+        return np.log1p(np.expm1(L * x) * np.expm1(L * y) / np.expm1(L)) / L
     with np.errstate(all="ignore"):
         if L < 0:
             th = -L
