@@ -1,4 +1,4 @@
-"""Zajednicke funkcije za eksperimente na intervalu od Lukasijevicеve t-norme do minimuma (W -> M).
+"""Zajednicke funkcije za eksperimente na intervalu od Lukasijeviceve t-norme do minimuma (W -> M).
 
 Konjunktivnost alpha ide od 1 (M) do 3/2 (W). Clan svake familije bira se po konjunktivnosti,
 isto kao u poredjenje.py. Linearna osnova na celom intervalu je direktna n-arna mesavina
@@ -27,14 +27,17 @@ def operator(fam, alpha):
     return nary_assoc(FAM[fam]["f"], p), p
 
 def tacke(n, N, rng):
-    """Uniformne tacke + tacke uz ivice kocke (gde negativni atomi najcesce nastaju)."""
+    """Uniformne tacke, tacke uz ivice kocke, dijagonala i tacke sa dve razlicite vrednosti."""
     U = rng.random((n, N))
     E = rng.random((n, N))
     eps = 10.0 ** rng.uniform(-4, -0.5, size=(n, N))
     ivica = np.where(E < 0.33, eps * rng.random((n, N)),
              np.where(E < 0.66, 1 - eps * rng.random((n, N)), rng.random((n, N))))
-    d = np.tile(np.linspace(0.005, 0.995, 199), (n, 1))
-    return np.concatenate([U, ivica, d], axis=1)
+    d = np.tile(np.linspace(0.0005, 0.9995, 1999), (n, 1))
+    v = np.linspace(0.02, 0.98, 33)              # tacke sa dve razlicite vrednosti koordinata
+    A, B = (z.ravel() for z in np.meshgrid(v, v))
+    dva = [np.vstack([np.tile(A, (k, 1)), np.tile(B, (n - k, 1))]) for k in range(1, n)]
+    return np.concatenate([U, ivica, d, *dva], axis=1)
 
 def najmanji_atom(Tn, n, rng, N=20000, lokalno=6):
     """Najmanja vrednost atoma na [0,1]^n: slucajna pretraga + lokalna optimizacija.
@@ -51,12 +54,9 @@ def najmanji_atom(Tn, n, rng, N=20000, lokalno=6):
         seen.add((m, k // 50))
         if len(seen) > lokalno: break
         fun = lambda z, m=m: atoms(Tn, np.clip(z, 0, 1).reshape(n, 1))[m, 0]
-        try:
-            r = minimize(fun, X[:, k], method="Nelder-Mead",
-                         options=dict(xatol=1e-12, fatol=1e-15, maxiter=4000))
-            v = fun(r.x)
-            if v < best[0]:
-                best = (v, np.clip(r.x, 0, 1), int(m))
-        except Exception:
-            pass
+        r = minimize(fun, X[:, k], method="Nelder-Mead",
+                     options=dict(xatol=1e-12, fatol=1e-15, maxiter=4000))
+        v = fun(r.x)
+        if v < best[0]:
+            best = (v, np.clip(r.x, 0, 1), int(m))
     return best

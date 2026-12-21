@@ -1,8 +1,8 @@
 """Eksperiment 1: nenegativnost atoma na intervalu W -> M (konjunktivnost 1 .. 3/2), n = 2..6.
 
 Za svaku familiju i 21 vrednost konjunktivnosti (korak 0,025) trazi se najmanji atom na [0,1]^n
-slucajnom pretragom (uniformne tacke, tacke uz ivice, dijagonala) i lokalnom optimizacijom.
-Izlaz: luk_min/rez_eksperiment1.csv
+slucajnom pretragom (uniformne tacke, tacke uz ivice, dijagonala, dve vrednosti) i lokalnom optimizacijom.
+Izlaz: rez_eksperiment1.csv u ovoj fascikli.
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))

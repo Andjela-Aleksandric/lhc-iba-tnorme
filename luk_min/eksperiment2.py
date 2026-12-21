@@ -11,7 +11,7 @@ Za svaku tacku racunaju se:
   - greska vrednosti primarnih atributa: max_i |V'(A_i) - x_i|
   - greska preseka: max_{S != prazan} |T'_S - T_S|, gde je T'_S = sum_{K sup S} a'_K
   - V'(tautologija) - 1 (samo A)
-Izlaz: luk_min/rez_eksperiment2.csv
+Izlaz: rez_eksperiment2.csv u ovoj fascikli.
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(__file__))

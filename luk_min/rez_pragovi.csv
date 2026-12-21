@@ -1,46 +1,46 @@
-operator,n,alpha_prag,tip,alpha_min_opsega
-osnova,2,1.5,ceo opseg,
-osnova,3,1.250048828125,prag,1.0
-osnova,4,1.000048828125,prag,1.0
-osnova,5,1.000048828125,prag,1.0
-osnova,6,1.000048828125,prag,1.0
-Schweizer-Sklar,2,1.5,ceo opseg,
-Schweizer-Sklar,3,1.366650390625,prag,1.0
-Schweizer-Sklar,4,1.3231933593749998,prag,1.0
-Schweizer-Sklar,5,1.302978515625,prag,1.0
-Schweizer-Sklar,6,1.2913574218750001,prag,1.0
-Hamacher,2,1.317822265625,prag,1.15
-Hamacher,3,1.2711425781249999,prag,1.15
-Hamacher,4,1.2584472656249999,prag,1.15
-Hamacher,5,1.253857421875,prag,1.15
-Hamacher,6,1.251904296875,prag,1.15
-Frank,2,1.5,ceo opseg,
-Frank,3,1.2789550781249999,prag,1.0
-Frank,4,1.2602050781249998,prag,1.0
-Frank,5,1.254345703125,prag,1.0
-Frank,6,1.252001953125,prag,1.0
-Yager,2,1.5,ceo opseg,
-Yager,3,1.2670410156249998,prag,1.0
-Yager,4,1.000048828125,prag,1.0
-Yager,5,1.000048828125,prag,1.0
-Yager,6,1.000048828125,prag,1.0
-Dombi,2,1.1304199218750002,prag,1.0
-Dombi,3,1.1304199218750002,prag,1.0
-Dombi,4,1.1304199218750002,prag,1.0
-Dombi,5,1.1304199218750002,prag,1.0
-Dombi,6,1.1304199218750002,prag,1.0
-Sugeno-Weber,2,1.5,ceo opseg,
-Sugeno-Weber,3,1.250927734375,prag,1.25
-Sugeno-Weber,4,1.250048828125,prag,1.25
-Sugeno-Weber,5,1.250048828125,prag,1.25
-Sugeno-Weber,6,1.250048828125,prag,1.25
-Aczel-Alsina,2,1.250048828125,prag,1.0
-Aczel-Alsina,3,1.250048828125,prag,1.0
-Aczel-Alsina,4,1.250048828125,prag,1.0
-Aczel-Alsina,5,1.250048828125,prag,1.0
-Aczel-Alsina,6,1.250048828125,prag,1.0
-Mayor-Torrens,2,1.5,ceo opseg,
-Mayor-Torrens,3,1.149267578125,prag,1.0
-Mayor-Torrens,4,1.000048828125,prag,1.0
-Mayor-Torrens,5,1.000048828125,prag,1.0
-Mayor-Torrens,6,1.000048828125,prag,1.0
+operator,n,alpha_prag,osnov,alpha_pretraga
+osnova,2,1.5,dokaz,1.5
+osnova,3,1.25,dokaz,1.250048828125
+osnova,4,1.0,samo M,1.000048828125
+osnova,5,1.0,samo M,1.000048828125
+osnova,6,1.0,samo M,1.000048828125
+Schweizer-Sklar,2,1.5,dokaz,1.5
+Schweizer-Sklar,3,1.3666668312488437,dokaz,1.366650390625
+Schweizer-Sklar,4,1.3232144250183155,dokaz,1.3231933593749998
+Schweizer-Sklar,5,1.3029438428297129,dokaz,1.302978515625
+Schweizer-Sklar,6,1.2913793592701,dokaz,1.2913574218750001
+Hamacher,2,1.3177662368124334,dokaz,1.317822265625
+Hamacher,3,1.2709624999330011,dokaz,1.2711425781249999
+Hamacher,4,1.2582131789981807,dokaz,1.2584472656249999
+Hamacher,5,1.2535532564267957,dokaz,1.253857421875
+Hamacher,6,1.2516191355985744,dokaz,1.251904296875
+Frank,2,1.5,dokaz,1.5
+Frank,3,1.2786978314151414,dokaz,1.2789550781249999
+Frank,4,1.2598842841431526,dokaz,1.2602050781249998
+Frank,5,1.2540094043415184,dokaz,1.254345703125
+Frank,6,1.2517580221223201,dokaz,1.252001953125
+Yager,2,1.5,dokaz,1.5
+Yager,3,1.2662727470149213,dokaz neophodnosti,1.266357421875
+Yager,4,1.0,samo M,1.000048828125
+Yager,5,1.0,samo M,1.000048828125
+Yager,6,1.0,samo M,1.000048828125
+Dombi,2,1.1303954323683505,dokaz,1.1304199218750002
+Dombi,3,1.1303954323683505,dokaz,1.1304199218750002
+Dombi,4,1.1303954323683505,dokaz,1.1304199218750002
+Dombi,5,1.1303954323683505,dokaz,1.1304199218750002
+Dombi,6,1.1303954323683505,dokaz,1.1304199218750002
+Sugeno-Weber,2,1.5,dokaz,1.5
+Sugeno-Weber,3,1.25,dokaz,1.250927734375
+Sugeno-Weber,4,1.25,dokaz,1.250048828125
+Sugeno-Weber,5,1.25,dokaz,1.250048828125
+Sugeno-Weber,6,1.25,dokaz,1.250048828125
+Aczel-Alsina,2,1.25,dokaz,1.250048828125
+Aczel-Alsina,3,1.25,dokaz,1.250048828125
+Aczel-Alsina,4,1.25,dokaz,1.250048828125
+Aczel-Alsina,5,1.25,dokaz,1.250048828125
+Aczel-Alsina,6,1.25,dokaz,1.250048828125
+Mayor-Torrens,2,1.5,dokaz,1.5
+Mayor-Torrens,3,1.1481478705000001,dokaz neophodnosti,1.148291015625
+Mayor-Torrens,4,1.0,samo M,1.000048828125
+Mayor-Torrens,5,1.0,samo M,1.000048828125
+Mayor-Torrens,6,1.0,samo M,1.000048828125
