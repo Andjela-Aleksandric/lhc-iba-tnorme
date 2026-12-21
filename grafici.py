@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -5,7 +6,8 @@ import matplotlib.pyplot as plt
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 9, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.grid": True, "grid.color": "#e3e3e3",
                      "grid.linewidth": 0.6})
-d = pd.read_csv("rezultati_poredjenja.csv")
+OVDE = Path(__file__).resolve().parent
+d = pd.read_csv(OVDE / "rezultati_poredjenja.csv")
 cnt = d.groupby(["interval", "familija"]).t.transform("count")
 d = d[cnt > 1]
 
@@ -40,9 +42,10 @@ def fig(col, ylab, fname, ylim=None):
             if ll not in l: h.append(hh); l.append(ll)
     fig.legend(h, l, loc="lower center", ncol=8, frameon=False, fontsize=8)
     fig.tight_layout(rect=(0, 0.08, 1, 1))
-    fig.savefig(fname, dpi=200); plt.close(fig)
+    fig.savefig(OVDE / fname, dpi=200); plt.close(fig)
 
-fig("rel_proc", "процентуално одступање од основе (%)", "slika_rel.png", ylim=[(0, 22), (0, 46), (0, 200)])
-fig("norm_proc", "одступање у % ширине интервала", "slika_norm.png")
-fig("udeo_ispod_W", "удео парова са T(a,b) < W(a,b)", "slika_t5.png")
-print("ok")
+if __name__ == "__main__":
+    fig("rel_proc", "процентуално одступање од основе (%)", "slika_rel.png", ylim=[(0, 22), (0, 46), (0, 200)])
+    fig("norm_proc", "одступање у % ширине интервала", "slika_norm.png")
+    fig("udeo_ispod_W", "удео парова са T(a,b) < W(a,b)", "slika_t5.png")
+    print("ok")
