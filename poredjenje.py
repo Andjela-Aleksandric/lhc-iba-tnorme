@@ -3,21 +3,26 @@
 Usklađivanje parametara: dve t-norme su "na istom mestu" kada imaju istu konjunktivnost alpha = 2 - 3V
 Za svaku vrednost parametra baseline-a racuna se N agregacija nad istim slucajnim parovima (a, b).
 """
-import numpy as np, pandas as pd, json, sys
+import json
+from pathlib import Path
+import numpy as np, pandas as pd
 from scipy.optimize import brentq
 from tnorme import *
 
-G = 1000                                   # mreza za integral V (sredisnja tacka)
-g = (np.arange(G) + 0.5) / G
-GX, GY = np.meshgrid(g, g)
-GX, GY = GX.ravel(), GY.ravel()
+OVDE = Path(__file__).resolve().parent
+
+def postavi_mrezu(G=1000):
+    """Mreza G x G sredisnjih tacaka za integral V."""
+    global GX, GY
+    g = (np.arange(G) + 0.5) / G
+    GX, GY = (z.ravel() for z in np.meshgrid(g, g))
+
+postavi_mrezu()
 
 def V(f, p):  return float(np.mean(f(GX, GY, p)))
 def andness(f, p): return 2.0 - 3.0 * V(f, p)
 
 N = 1_000_000                              # broj agregacija po vrednosti parametra
-rng = np.random.default_rng(2026)
-A = rng.random(N); B = rng.random(N)       # isti parovi za ceo interval i sve familije
 
 INTERVALI = {
     "M-P": dict(base=lhc,    lo=TP, hi=TM, a0=1.00, a1=1.25, ime="LHC"),
@@ -42,6 +47,8 @@ def param_for_alpha(fam, a):
     return float(F["to_p"](u))
 
 if __name__ == "__main__":
+    rng = np.random.default_rng(2026)
+    A = rng.random(N); B = rng.random(N)   # isti parovi za ceo interval i sve familije
     ts = np.round(np.linspace(0, 1, 41), 4)
     rows = []
     # opsezi andness za svaku familiju
@@ -71,5 +78,5 @@ if __name__ == "__main__":
                                  sr_baseline=mB))
         print(iv, "gotovo", flush=True)
     df = pd.DataFrame(rows)
-    df.to_csv("rezultati_poredjenja.csv", index=False)
+    df.to_csv(OVDE / "rezultati_poredjenja.csv", index=False)
     print(df.groupby(["interval", "familija"])[["rel_proc", "norm_proc", "max_aps", "udeo_ispod_W"]].agg(["mean", "max"]).round(3).to_string())

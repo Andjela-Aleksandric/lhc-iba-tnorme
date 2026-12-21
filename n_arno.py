@@ -5,7 +5,7 @@ direktno kao n-arne mesavine:  (1-l) min + l prod,   (1-m) prod + m max(0, sum x
 """
 import numpy as np, pandas as pd
 from tnorme import *
-from poredjenje import param_for_alpha, INTERVALI
+from poredjenje import param_for_alpha, INTERVALI, OVDE
 
 def nary_assoc(f, p):
     def T(X):                      # X: (n, N)
@@ -67,7 +67,7 @@ if __name__ == "__main__":
                                      min_atom=float(mn.min()), udeo_neg=float(np.mean(mn < -1e-10))))
         print(iv, "gotovo", flush=True)
     df = pd.DataFrame(rows)
-    df.to_csv("rezultati_n_arno.csv", index=False)
+    df.to_csv(OVDE / "rezultati_n_arno.csv", index=False)
 
     # prag detekcije na uzorku: najveci mu za koji na OVOM uzorku nije nadjen negativan atom.
     # Teorijski prag za direktnu mesavinu P i W je tacno nula za svako n >= 3 (Stav 5).
@@ -81,4 +81,4 @@ if __name__ == "__main__":
             else: lo = m
         mu_prag_detekcije_na_uzorku[n] = lo
     print("mu_prag_detekcije_na_uzorku po n:", mu_prag_detekcije_na_uzorku)
-    pd.Series(mu_prag_detekcije_na_uzorku).to_csv("mu_prag_detekcije_na_uzorku.csv")
+    pd.Series(mu_prag_detekcije_na_uzorku).to_csv(OVDE / "mu_prag_detekcije_na_uzorku.csv")
