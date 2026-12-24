@@ -78,7 +78,12 @@ def run(seed: int = 2026, grid_sizes=GRID_SIZES, write: bool = True):
             merged = frame if merged is None else merged.merge(
                 frame, on=["feature_1", "feature_2"], validate="one_to_one"
             )
+        if len(merged) != 78:
+            raise AssertionError(f"Expected 78 fitted pairs for {model}, got {len(merged)}.")
         for left, right in zip(grid_sizes, grid_sizes[1:]):
+            if np.any(merged[f"loss_{right}"].to_numpy()
+                      > merged[f"loss_{left}"].to_numpy() + 1e-12):
+                raise AssertionError(f"Training loss increased for an individual pair: {model}.")
             parameter_changes.append({
                 "scope": "pairs", "model": model, "from_grid": left, "to_grid": right,
                 "max_abs_parameter_change": float(
@@ -104,7 +109,12 @@ def run(seed: int = 2026, grid_sizes=GRID_SIZES, write: bool = True):
             merged = frame if merged is None else merged.merge(
                 frame, on=triad_keys, validate="one_to_one"
             )
+        if len(merged) != 286:
+            raise AssertionError(f"Expected 286 fitted triads for {model}, got {len(merged)}.")
         for left, right in zip(grid_sizes, grid_sizes[1:]):
+            if np.any(merged[f"loss_{right}"].to_numpy()
+                      > merged[f"loss_{left}"].to_numpy() + 1e-12):
+                raise AssertionError(f"Training loss increased for an individual triad: {model}.")
             parameter_changes.append({
                 "scope": "triads", "model": model, "from_grid": left, "to_grid": right,
                 "max_abs_parameter_change": float(
