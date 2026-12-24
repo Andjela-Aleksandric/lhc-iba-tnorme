@@ -129,7 +129,7 @@ Za \(s>1\), stavimo \(z=(s-1)e^{-t}\) i oznacimo \(D=z\,d/dz\). Direktnim difere
 (-1)^k psi_s^(k)(t) = z Q_k(z) / ((1+z)^k log(s)).
 ~~~
 
-N-arna Archimedeova konstrukcija je n-kopula ako i samo ako je generator n-monoton. Za glatki generator to znaci da je \((-1)^k\psi^{(k)}(t)\geq0\) za \(k=0,\ldots,n-2\), a da je \((-1)^{n-2}\psi^{(n-2)}\) neopadajuca? Ne — ona mora biti neopadajuca u smeru opadanja, odnosno ne-rastuca, i konveksna. U glatkom slucaju to daje i potrebne znakove izvoda reda \(n-1\) i \(n\). Kako su najmanje pozitivne nule \(r_k\) strogo opadajuce, svi polinomi \(Q_k\), \(k\\leq n\), ostaju nenegativni na intervalu \(0\\leq z\\leq r_n\). Ako je \(s-1\\leq r_n\), onda je \(z\\leq r_n\) za svaki \(t\\geq0\), pa su svi potrebni izvodi odgovarajuceg znaka. Obrnuto, ako je \(s-1>r_n\), interval vrednosti z sadrzi tacke neposredno iza jednostavne prve nule \(r_n\), gde je \(Q_n(z)<0\); uslov n-monotonosti tada pada.
+N-arna Archimedeova konstrukcija je n-kopula ako i samo ako je generator n-monoton. Za glatki generator to znaci da je \((-1)^k\psi^{(k)}(t)\geq0\) za \(k=0,\ldots,n-2\), a da je \((-1)^{n-2}\psi^{(n-2)}\) opadajuca, i konveksna. U glatkom slucaju to daje i potrebne znakove izvoda reda \(n-1\) i \(n\). Kako su najmanje pozitivne nule \(r_k\) strogo opadajuce, svi polinomi \(Q_k\), \(k\\leq n\), ostaju nenegativni na intervalu \(0\\leq z\\leq r_n\). Ako je \(s-1\\leq r_n\), onda je \(z\\leq r_n\) za svaki \(t\\geq0\), pa su svi potrebni izvodi odgovarajuceg znaka. Obrnuto, ako je \(s-1>r_n\), interval vrednosti z sadrzi tacke neposredno iza jednostavne prve nule \(r_n\), gde je \(Q_n(z)<0\); uslov n-monotonosti tada pada.
 
 Prema tome, za \(n\\geq3\),
 
