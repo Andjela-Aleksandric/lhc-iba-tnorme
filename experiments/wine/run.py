@@ -36,27 +36,33 @@ def thresholds(train, test, i, j):
 
 
 def rank_parameter(operator, target, bounds):
-    """Calibrate parameter to Spearman rho, rejecting targets outside the family range."""
+    """Calibrate to Spearman rho after checking range and sampled monotonicity."""
     lo, hi = map(float, bounds)
+    if not lo < hi or not np.isfinite([lo, hi, target]).all():
+        raise ValueError("Invalid parameter interval or Spearman target.")
 
-    def residual(z):
-        return float(12 * np.sum(AREA * operator(U, V, z)) - 3 - target)
+    def rho_at(z):
+        return float(12 * np.sum(AREA * operator(U, V, z)) - 3)
 
-    f_lo, f_hi = residual(lo), residual(hi)
-    if not np.isfinite([f_lo, f_hi]).all():
-        raise ValueError("Non-finite endpoint in Spearman calibration.")
+    grid = np.linspace(lo, hi, 65)
+    rho_grid = np.asarray([rho_at(z) for z in grid], dtype=float)
+    if not np.all(np.isfinite(rho_grid)):
+        raise ValueError("Non-finite value in Spearman calibration grid.")
+    if np.any(np.diff(rho_grid) > 1e-8):
+        raise ValueError("Spearman coefficient is not non-increasing on calibration grid.")
+
+    rho_lo, rho_hi = float(rho_grid[0]), float(rho_grid[-1])
     tol = 1e-10
-    if abs(f_lo) <= tol:
+    if abs(rho_lo-target) <= tol:
         return lo
-    if abs(f_hi) <= tol:
+    if abs(rho_hi-target) <= tol:
         return hi
-    if f_lo * f_hi > 0:
-        rho_lo, rho_hi = f_lo + target, f_hi + target
+    if target > rho_lo + tol or target < rho_hi - tol:
         raise ValueError(
             f"Target Spearman rho={target:.8g} is outside the calibrated range "
             f"[{min(rho_lo, rho_hi):.8g}, {max(rho_lo, rho_hi):.8g}]."
         )
-    return brentq(residual, lo, hi, xtol=1e-11, rtol=1e-11)
+    return brentq(lambda z: rho_at(z)-target, lo, hi, xtol=1e-11, rtol=1e-11)
 
 
 def best_parameter(operator, x, y, observed, bounds, grid_size=513):
