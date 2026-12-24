@@ -40,23 +40,46 @@ def najveca_masa(T, n, X):
     return best
 
 def prag_max(arg):
+    """Heuristicki prag za pronadjeni maksimum negativne mase.
+
+    Najpre proverava grub alpha-grid. Bisection se koristi samo ako su vrednosti
+    pronadjene na tom gridu monotono neopadajuce. U suprotnom se vraca prvi
+    detektovani interval bez tvrdnje o globalnom pragu.
+    """
     fam, n = arg
     poredjenje.postavi_mrezu(400)
     if n == 2 and fam not in ("Aczel-Alsina", "Dombi", "Hamacher"):
-        return fam, n, 1.5
+        return fam, n, 1.5, "n2_poseban_slucaj", True
+
     X = tacke_masa(n)
     lo, hi = ALPHA_MIN.get(fam, 1.0), 1.4999
+    alpha_grid = np.linspace(lo, hi, 9)
+    mass_grid = []
+    for alpha in alpha_grid:
+        Tn, _ = operator(fam, float(alpha))
+        mass_grid.append(0.0 if Tn is None else najveca_masa(Tn, n, X))
+    mass_grid = np.asarray(mass_grid, dtype=float)
+    monotonic = bool(np.all(np.diff(mass_grid) >= -1e-8))
+    above = np.flatnonzero(mass_grid > GRESKA)
+
+    if len(above) == 0:
+        return fam, n, float(alpha_grid[-1]), "nije_dostignut_na_mrezi", monotonic
+    k = int(above[0])
+    if k == 0:
+        return fam, n, float(alpha_grid[0]), "ispod_opsega", monotonic
+    if not monotonic:
+        return fam, n, float(alpha_grid[k-1]), "nemonoton_prvi_prelaz_na_mrezi", False
+
+    lo, hi = float(alpha_grid[k-1]), float(alpha_grid[k])
     for _ in range(14):
         mid = (lo + hi) / 2
         Tn, _ = operator(fam, mid)
-        if Tn is None:
-            hi = mid
-        elif najveca_masa(Tn, n, X) <= GRESKA:
+        value = 0.0 if Tn is None else najveca_masa(Tn, n, X)
+        if value <= GRESKA:
             lo = mid
         else:
             hi = mid
-    return fam, n, (lo + hi) / 2
-
+    return fam, n, (lo + hi) / 2, "interpolisan_prvi_prelaz_uz_monotonost_na_mrezi", True
 def prag_sr(g):
     """Interpolisani prvi prag srednje negativne mase na alpha-mrezi.
 
