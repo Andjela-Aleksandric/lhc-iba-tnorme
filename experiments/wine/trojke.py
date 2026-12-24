@@ -153,6 +153,8 @@ def trojke(seme, return_details=False, grid_size=1025):
             "rho_mean_pairwise": rs,
             **parameters,
             **{f"mae_pp_{name}": value for name, value in errors.items()},
+            **{f"mse_train_{name}": float(np.mean((pred-cilj)**2))
+               for name, pred in models.items()},
         }
         detalji.append(detail)
 
