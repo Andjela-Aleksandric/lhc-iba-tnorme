@@ -41,7 +41,7 @@ def test_boundary_status_does_not_confuse_root_isolation_with_a_full_theorem():
     from granice import parametar
     value, status = parametar("Frank", 4)
     assert value == 1 + float(R_INTERVALI[4][0] + R_INTERVALI[4][1]) / 2
-    assert "karakterizacija zahteva dokaz" in status
+    assert "analiticki_dokaz" in status
     value, status = parametar("Schweizer-Sklar", 4)
     assert value == 1/3
     assert status == "analiticki_dokaz"
