@@ -142,7 +142,7 @@ FAM = {
                          to_p=lambda u: -1 + u / (1 - u),               # (-1, inf)
                          special={"D": -1.0, "W": 0.0, "P": np.inf}),
     "Aczel-Alsina": dict(f=aczel_alsina, sym="T^{AA}_{\\lambda}",
-                         to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),
+                         to_p=_exp_tan_parameter,
                          special={"D": 0.0, "P": 1.0, "M": np.inf}),
     "Mayor-Torrens": dict(f=mayor_torrens, sym="T^{MT}_{\\lambda}",
                           to_p=lambda u: u,                             # [0, 1]
