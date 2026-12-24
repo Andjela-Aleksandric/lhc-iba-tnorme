@@ -177,6 +177,6 @@ To nije tvrdnja da su svi eksperimenti ponovo izvrseni. Pre spajanja u main potr
 1. uspesno pokrenuti ceo pytest paket u CI;
 2. dopuniti potpune dokaze za svaku karakterizaciju parametarske granice;
 3. uraditi studiju konvergencije kvadrature;
-4. prosiriti cuvanje per-triad parametara/saturacije sa seed 2026 na sve seed-ove u `podele.py`;
+4. pokrenuti puni repeated-holdout eksperiment za svih 40 seed-ova na ovoj verziji i arhivirati sirove izlaze;
 5. validirati metod na spoljnim skupovima podataka;
-6. ponovo generisati `rezultati_poredjenja.csv`, `granice.csv` i sve Wine CSV izlaze nakon promena kvadrature i optimizatora.
+6. regenerisati `rezultati_poredjenja.csv` i sve finalne Wine CSV izlaze nakon promena kvadrature i optimizatora.
