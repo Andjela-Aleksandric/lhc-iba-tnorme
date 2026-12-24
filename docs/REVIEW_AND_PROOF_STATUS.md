@@ -178,4 +178,5 @@ To nije tvrdnja da su svi eksperimenti ponovo izvrseni. Pre spajanja u main potr
 2. dopuniti potpune dokaze za svaku karakterizaciju parametarske granice;
 3. uraditi studiju konvergencije kvadrature;
 4. prosiriti cuvanje per-triad parametara/saturacije sa seed 2026 na sve seed-ove u `podele.py`;
-5. validirati metod na spoljnim skupovima podataka;\n6. ponovo generisati `rezultati_poredjenja.csv`, `granice.csv` i sve Wine CSV izlaze nakon promena kvadrature i optimizatora.
+5. validirati metod na spoljnim skupovima podataka;
+6. ponovo generisati `rezultati_poredjenja.csv`, `granice.csv` i sve Wine CSV izlaze nakon promena kvadrature i optimizatora.
