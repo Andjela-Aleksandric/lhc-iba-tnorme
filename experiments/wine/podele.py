@@ -27,7 +27,7 @@ FEATURE_NAMES = tuple(W.load_wine().feature_names)
 OUT = Path(__file__).resolve().parent
 
 
-def parovi(seme, return_details=False):
+def parovi(seme, return_details=False, grid_size=1025):
     tr, te = podela(seme)
     red, detalji = [], []
 
@@ -49,7 +49,7 @@ def parovi(seme, return_details=False):
             ("SS", W.schweizer_sklar, (-64.0, 0.0) if rho >= 0 else (0.0, 1.0)),
         ):
             z_corr = W.rank_parameter(operator, rho, bounds)
-            z_fit = W.best_parameter(operator, x, y, h, bounds)
+            z_fit = W.best_parameter(operator, x, y, h, bounds, grid_size=grid_size)
 
             for suffix, z in (("kor", z_corr), ("ucenje", z_fit)):
                 model_name = name + "_" + suffix
