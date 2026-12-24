@@ -23,7 +23,7 @@ def vrednost(q, z):
     for c in reversed(q): v = v * z + c
     return v
 
-def koreni_intervali(nmax, koraka=80):
+def koreni_intervali(nmax, koraka=60):
     """Racionalni intervali koji izoluju znak-promenu za svaki racunati koren.
 
     Za svaki n>=3 vraca (a,b) sa Q_n(a)>=0 i Q_n(b)<0.
@@ -52,7 +52,7 @@ R_INTERVALI = koreni_intervali(13)
 R = {n: float((a+b)/2) for n, (a,b) in R_INTERVALI.items()}
 
 
-def koreni(nmax, koraka=80):
+def koreni(nmax, koraka=60):
     """Kompatibilni decimalni prikaz sredina racionalnih izolacionih intervala."""
     intervals = koreni_intervali(nmax, koraka)
     return {n: float((a+b)/2) for n, (a,b) in intervals.items()}
