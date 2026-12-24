@@ -77,9 +77,13 @@ def best_parameter(operator, x, y, observed, bounds, grid_size=513):
     if not np.isfinite(values).any():
         raise RuntimeError("Loss is non-finite over the entire parameter grid.")
 
+    if np.max(values) - np.min(values) <= 1e-14:
+        return float(grid[int(np.argmin(values))])
+
     candidates = [(float(values[0]), lo), (float(values[-1]), hi)]
     local_minima = [i for i in range(1, len(grid)-1)
-                    if values[i] <= values[i-1] and values[i] <= values[i+1]]
+                    if values[i] <= values[i-1] and values[i] <= values[i+1]
+                    and (values[i] < values[i-1] or values[i] < values[i+1])]
     for i in local_minima:
         result = minimize_scalar(
             loss, bounds=(float(grid[i-1]), float(grid[i+1])),
