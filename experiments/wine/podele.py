@@ -8,6 +8,7 @@ Pokretanje iz korena repozitorijuma:
 """
 import sys
 import json
+import hashlib
 import platform
 import subprocess
 from pathlib import Path
@@ -187,8 +188,15 @@ if __name__ == "__main__":
     except (OSError, subprocess.CalledProcessError):
         git_commit = None
 
+    wine = W.load_wine()
+    dataset_digest = hashlib.sha256(
+        np.asarray(wine.data, dtype="<f8").tobytes()
+        + np.asarray(wine.target, dtype="<i8").tobytes()
+    ).hexdigest()
+
     metadata = {
         "dataset": "sklearn.datasets.load_wine",
+        "dataset_sha256_data_then_target": dataset_digest,
         "n_observations": 178,
         "n_features": 13,
         "n_splits": N,
@@ -202,6 +210,14 @@ if __name__ == "__main__":
         "calibration": {
             "pairwise": "training Spearman rho or training intersection least-squares fit",
             "triads": "mean of three pairwise training Spearman coefficients; heuristic",
+        },
+        "fitting": {
+            "method": "exhaustive minimization on a deterministic finite parameter grid",
+            "base_grid_points": 1025,
+            "additional_focus_interval": [-4.0, 4.0],
+            "additional_focus_grid_points": 1025,
+            "claim": "global minimum on the evaluated finite grid only; not a continuous-domain certificate",
+            "tie_break": "smallest parameter",
         },
         "warning": (
             "Repeated holdout splits share observations and are not independent. "
