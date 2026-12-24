@@ -9,6 +9,18 @@ from tnorme import *
 from poredjenje import param_for_alpha, INTERVALI, OVDE
 
 
+def _as_matrix(X):
+    """Validate a finite matrix of n attribute values in the unit cube."""
+    X = np.asarray(X, dtype=float)
+    if X.ndim != 2 or X.shape[0] < 1 or X.shape[1] < 1:
+        raise ValueError("X mora biti neprazna matrica oblika (n, N).")
+    if not np.all(np.isfinite(X)):
+        raise ValueError("X mora sadrzati samo konacne vrednosti.")
+    if np.any((X < 0.0) | (X > 1.0)):
+        raise ValueError("Sve koordinate X moraju pripadati [0, 1].")
+    return X
+
+
 def nary_assoc(f, p):
     """N-arna iteracija asocijativnog binarnog operatora.
 
@@ -16,9 +28,7 @@ def nary_assoc(f, p):
     X mora biti matrica dimenzija (n, broj_tacaka).
     """
     def T(X):
-        X = np.asarray(X, dtype=float)
-        if X.ndim != 2 or X.shape[0] < 1:
-            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
+        X = _as_matrix(X)
         out = X[0]
         for i in range(1, X.shape[0]):
             out = f(out, X[i], p)
@@ -37,9 +47,7 @@ def nary_lhc(lam):
     lam = float(lam)
 
     def T(X):
-        X = np.asarray(X, dtype=float)
-        if X.ndim != 2 or X.shape[0] < 1:
-            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
+        X = _as_matrix(X)
         return (1.0 - lam) * X.min(axis=0) + lam * X.prod(axis=0)
     return T
 
@@ -49,9 +57,13 @@ def nary_pw(mu):
     if not np.isscalar(mu) or not np.isfinite(mu) or not 0.0 <= mu <= 1.0:
         raise ValueError("mu mora biti konacan skalar iz [0, 1].")
     mu = float(mu)
-    return lambda X: (1.0 - mu) * np.asarray(X).prod(axis=0) + mu * np.maximum(
-        np.asarray(X).sum(axis=0) - (np.asarray(X).shape[0] - 1), 0
-    )
+
+    def T(X):
+        X = _as_matrix(X)
+        return (1.0 - mu) * X.prod(axis=0) + mu * np.maximum(
+            X.sum(axis=0) - (X.shape[0] - 1), 0
+        )
+    return T
 
 
 def nary_wd(v):
@@ -61,9 +73,7 @@ def nary_wd(v):
     v = float(v)
 
     def T(X):
-        X = np.asarray(X, dtype=float)
-        if X.ndim != 2 or X.shape[0] < 1:
-            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
+        X = _as_matrix(X)
         n = X.shape[0]
         W = np.maximum(X.sum(axis=0) - (n - 1), 0.0)
         cnt_lt1 = (X < 1).sum(axis=0)
@@ -78,14 +88,7 @@ def atoms(Tn, X):
     Svaka kolona mora pripadati [0,1]^n. Funkcija racuna preseke po svim
     nadskupovima i zatim primenjuje Mobiusovu inverziju.
     """
-    X = np.asarray(X, dtype=float)
-    if X.ndim != 2 or X.shape[0] < 1 or X.shape[1] < 1:
-        raise ValueError("X mora biti neprazna matrica oblika (n, N).")
-    if not np.all(np.isfinite(X)):
-        raise ValueError("X mora sadrzati samo konacne vrednosti.")
-    if np.any((X < 0.0) | (X > 1.0)):
-        raise ValueError("Sve koordinate X moraju pripadati [0, 1].")
-
+    X = _as_matrix(X)
     n, N = X.shape
     I = np.empty((2 ** n, N), dtype=float)
     for m in range(2 ** n):
@@ -108,11 +111,7 @@ def nary_lhc_atoms_closed_form(X, lam):
     Independent of the Mobius-inversion implementation in atoms().
     Row m corresponds to the subset encoded by the bits of integer m.
     """
-    X = np.asarray(X, dtype=float)
-    if X.ndim != 2 or X.shape[0] < 1 or X.shape[1] < 1:
-        raise ValueError("X mora biti neprazna matrica oblika (n, N).")
-    if not np.all(np.isfinite(X)) or np.any((X < 0.0) | (X > 1.0)):
-        raise ValueError("Sve koordinate X moraju biti konacne i u [0, 1].")
+    X = _as_matrix(X)
     if not np.isscalar(lam) or not np.isfinite(lam) or not 0.0 <= lam <= 1.0:
         raise ValueError("lam mora biti konacan skalar iz [0, 1].")
     lam = float(lam)
@@ -136,6 +135,8 @@ def nary_lhc_atoms_closed_form(X, lam):
         result[mask] = ((1.0-lam) * np.maximum(min_selected-max_complement, 0.0)
                         + lam * product_selected*product_complement)
     return result
+
+
 def points(n, N, rng):
     X = rng.random((n, N))
     d = np.tile(np.linspace(0.01, 0.99, 99), (n, 1))
