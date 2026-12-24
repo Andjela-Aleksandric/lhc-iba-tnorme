@@ -65,7 +65,7 @@ def rank_parameter(operator, target, bounds):
     return brentq(lambda z: rho_at(z)-target, lo, hi, xtol=1e-11, rtol=1e-11)
 
 
-def best_parameter(operator, x, y, observed, bounds, grid_size=2049):
+def best_parameter(operator, x, y, observed, bounds, grid_size=1025):
     """Find the exact minimizer on a declared finite parameter grid.
 
     This is a global minimum over the grid, not a certificate for the continuous
