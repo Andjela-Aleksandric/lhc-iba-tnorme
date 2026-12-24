@@ -80,7 +80,7 @@ def podela(seme):
 FEATURE_NAMES = tuple(load_wine().feature_names)
 
 
-def trojke(seme, return_details=False):
+def trojke(seme, return_details=False, grid_size=1025):
     tr, te = podela(seme)
     Q = np.quantile(tr, (0.25, 0.50, 0.75), axis=0)
     Atr = tr[:, :, None] <= Q.T[None]
@@ -110,7 +110,7 @@ def trojke(seme, return_details=False):
         lam_corr = float(np.clip(raw_lam, 0.0, 1.0))
         lam_status = ("donja_granica" if raw_lam < 0 else
                       "gornja_granica" if raw_lam > 1 else "unutrasnje")
-        lam_fit = uci(lambda z: np.mean((direct_lhc(z)-cilj)**2), 0.0, 1.0)
+        lam_fit = uci(lambda z: np.mean((direct_lhc(z)-cilj)**2), 0.0, 1.0, grid_size=grid_size)
 
         models = {
             "ucestalost": cilj,
@@ -129,7 +129,7 @@ def trojke(seme, return_details=False):
         for name, op, hi in (("Frank", F, L2), ("SS", S, 0.5)):
             lo = -64.0
             z_corr, corr_status = iz_korelacije(op, rs, lo, hi)
-            z_fit = uci(lambda z: np.mean((iterated(op, z)-cilj)**2), lo, hi)
+            z_fit = uci(lambda z: np.mean((iterated(op, z)-cilj)**2), lo, hi, grid_size=grid_size)
             models[name + "_kor"] = iterated(op, z_corr)
             models[name + "_trojke"] = iterated(op, z_fit)
             parameters[name + "_calibration_coordinate_corr"] = z_corr
