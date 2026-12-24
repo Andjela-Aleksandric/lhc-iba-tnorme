@@ -34,3 +34,17 @@ def test_sturm_count_certifies_first_positive_root():
     for n, (lower, upper) in R_INTERVALI.items():
         assert sturm_root_count(Q[n], Fraction(0), upper) == 1
         assert sturm_root_count(Q[n], lower, upper) == 1
+
+
+
+def test_boundary_status_does_not_confuse_root_isolation_with_a_full_theorem():
+    from granice import parametar
+    value, status = parametar("Frank", 4)
+    assert value == 1 + float(R_INTERVALI[4][0] + R_INTERVALI[4][1]) / 2
+    assert "karakterizacija zahteva dokaz" in status
+    value, status = parametar("Schweizer-Sklar", 4)
+    assert value == 1/3
+    assert status == "analiticki_dokaz"
+    value, status = parametar("Yager", 3)
+    assert value > 0
+    assert "nije dokazana" in status
