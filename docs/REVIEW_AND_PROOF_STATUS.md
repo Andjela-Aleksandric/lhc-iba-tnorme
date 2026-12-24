@@ -8,20 +8,16 @@ Ovaj pregled je napisan da se iz njega jasno vidi sta je dokazano, sta je racuna
   \(\max(0,x+y-1)\leq T(x,y)\leq\min(x,y)\).
 - Direktna n-arna LHC konstrukcija je konveksna kombinacija komonotone i nezavisne n-kopule. Zato je n-kopula za svako \(n\geq2\) i \(\lambda\in[0,1]\), pa su svi njeni atomi nenegativni.
 - Binarna LHC nije asocijativna za unutrasnje vrednosti parametra. Kontraprimer i tacan defekt su navedeni u docs/MATHEMATICAL_SCOPE.md.
-- Schweizer–Sklar granica \(p\leq1/(n-1)\) obrazlozena je preko n-monotonosti Archimedeovog generatora. Detaljan izvod i opseg tvrdnje nalaze se u docs/MATHEMATICAL_SCOPE.md.
+- Schweizer–Sklar granica \(p\leq1/(n-1)\) obrazlozena je preko n-monotonosti Archimedeovog generatora.
+- Frank i Hamacher granice izvedene su iz n-monotonosti njihovih generatora i interlacing svojstva Eulerovih polinoma. Za dimenzije koje se koriste u racunanju, prvi pozitivni koreni dodatno su izolovani Sturm-ovim postupkom nad racionalnim brojevima. Detaljan izvod je u docs/MATHEMATICAL_SCOPE.md.
 
 ## Sta racunarski sertifikujemo
 
 U granice.py polinomi se racunaju sa racionalnim koeficijentima. Sturm-ov niz i evaluacija krajeva intervala rade se tacnom racionalnom aritmetikom. Za svaku izracunatu dimenziju testovi proveravaju da izolacioni interval ima trazene znake i da sadrzi tacno jedan pozitivan koren od nule do gornjeg kraja intervala.
 
-Ovo potvrdjuje lokaciju prvog pozitivnog korena kodiranog polinoma. Ne dokazuje automatski da je taj koren nuzna i dovoljna granica n-monotonosti t-norme.
+Sturm-ov postupak potvrđuje lokaciju prvog pozitivnog korena kodiranog polinoma za izracunate dimenzije. Analiticki izvod u docs/MATHEMATICAL_SCOPE.md pokazuje kako se taj koren povezuje sa n-monotonoscu Frankovog i Hamacherovog generatora. Ostale familije su i dalje odvojene kao numericki kandidati gde potpuni dokaz nije dodat.
 
-Zbog toga funkcija granice.parametar sada vraca status koji razlikuje:
-- analiticki dokazan Schweizer–Sklar uslov;
-- Frank/Hamacher kandidate sa tacno izolovanim korenom, za koje potpuni izvod karakterizacije jos nije dodat;
-- numericke kandidate i lokalne provere ostalih familija.
-
-Nemojte u rukopisu nazivati Frank/Hamacher uslove potpunim dokazanim karakterizacijama dok se ne doda izvod n-monotonosti i dokaz nuznosti i dovoljnosti.
+Funkcija granice.parametar vraca status porekla svake granice, tako da se analiticki rezultati ne mesaju sa numerickim kandidatima.
 
 ## UGCD operatori
 
@@ -76,7 +72,7 @@ Za matematicki korektnu verziju rada trenutno je bezbedno isticati:
 1. direktnu n-arnu LHC konstrukciju i dokaz nenegativnosti atoma;
 2. neasocijativnost binarne LHC i razliku izmedju binarne i direktne n-arne definicije;
 3. Schweizer–Sklar granicu uz analiticki dokaz;
-4. racunarski sertifikovane korene Frank/Hamacher polinoma, jasno odvojene od nepotpuno dokazane karakterizacije;
+4. analiticki izvedene Frank/Hamacher granice, uz tacno izolovane korene za dimenzije obuhvacene racunarskom tabelom;
 5. Wine rezultate tek nakon uspesnog 40-seed workflow-a i provere artefakata;
 6. fit-parametre kao minimizatore na deklarisanoj konacnoj mrezi, uz izvestaj o osetljivosti rezolucije.
 
