@@ -133,7 +133,7 @@ FAM = {
                   to_p=_exp_tan_parameter,     # (0, inf)
                   special={"M": 0.0, "P": 1.0, "W": np.inf}),
     "Yager": dict(f=yager, sym="T^{Y}_{\\lambda}",
-                  to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),
+                  to_p=_exp_tan_parameter,
                   special={"D": 0.0, "W": 1.0, "M": np.inf}),
     "Dombi": dict(f=dombi, sym="T^{D}_{\\lambda}",
                   to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),
