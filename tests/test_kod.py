@@ -15,6 +15,7 @@ from tnorme import FAM, TM, TP, TL, TD
 from n_arno import atoms, nary_assoc, nary_lhc, nary_pw
 import poredjenje as por
 import granice
+from ugcd import UGCD
 mp.dps = 50
 RNG = np.random.default_rng(11)
 X, Y, Z = RNG.random((3, 4000))
@@ -100,19 +101,6 @@ def test_mesavina_p_w():
         assert atoms(nary_pw(t), np.array([[1-e], [1-e], [1.5*e]]))[0, 0] <= -t*t/16 + 1e-15
 
 # ----- UGCD: tabela uslova t1 do t5 -----
-R_TC = -0.7201
-def pm(r):
-    def f(x, y):
-        with np.errstate(all="ignore"):
-            v = ((x**r + y**r)/2)**(1/r)
-        return np.where((x == 0) | (y == 0), 0., v)
-    return f
-def dual(F): return lambda x, y: 1 - F(1-x, 1-y)
-cc = TD; cp = TP; c_ = TM; ar = lambda x, y: (x+y)/2
-hhc = lambda x, y: (x*y)**1.6; lh = lambda x, y: .5*TM(x, y) + .5*x*y
-hc, tc = pm(-2.), pm(R_TC); sc = lambda x, y: .5*ar(x, y) + .5*tc(x, y)
-UGCD = dict(CC=cc, HHC=hhc, CP=cp, LHC=lh, C=c_, HC=hc, TC=tc, SC=sc, A=ar, SD=dual(sc), TD=dual(tc), HD=dual(hc),
-            D=dual(c_), LHD=dual(lh), DP=dual(cp), HHD=dual(hhc), DD=dual(cc))
 OCEK = {"t1": set(UGCD), "t2": {"CC", "CP", "C", "D", "DP", "DD"}, "t3": set(UGCD),
         "t4": {"CC", "CP", "LHC", "C"}, "t5": {"CP", "LHC", "C"}}
 
