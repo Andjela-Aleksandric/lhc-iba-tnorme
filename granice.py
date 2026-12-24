@@ -5,9 +5,10 @@ Formule koje ovaj modul kodira:
 - Hamacher: p <= 1 + r_(n+1);
 - Schweizer–Sklar: p <= 1/(n-1).
 
-Ovde je implementirana racunarska konstrukcija granicnih vrednosti, a ne potpun
-matematicki dokaz karakterizacije. Dokaz dovoljnosti, neophodnosti, kao i tvrdnja
-da je izolovani koren prvi pozitivan koren, moraju biti obrazlozeni u teorijskom tekstu.
+Racunska konstrukcija je uparena sa analitickim izvodom u
+docs/MATHEMATICAL_SCOPE.md. Frank/Hamacher granice slede iz n-monotonosti
+generatora i interlacing svojstva Eulerovih polinoma; Sturm-ov niz zatim tacno
+izoluje prvi pozitivan koren za dimenzije izracunate u ovom modulu.
 
 Racionalno polovljenje daje interval [a,b] sa Q_n(a)>=0 i Q_n(b)<0.
 Decimalni parametar R[n] je float aproksimacija sredine tog intervala i nije
@@ -158,18 +159,18 @@ def koreni(nmax, koraka=60):
 def parametar(fam, n):
     """Return a candidate boundary and an honest statement of its proof status.
 
-    A numerical root certificate is not the same thing as a proof that the
-    corresponding operator is n-increasing. Only the Schweizer–Sklar bound has
-    its analytic argument written out in docs/MATHEMATICAL_SCOPE.md.
+    The status distinguishes analytically derived bounds from numerical
+    candidates. The Frank and Hamacher derivations, including the Eulerian-root
+    argument, are written out in docs/MATHEMATICAL_SCOPE.md.
     """
     if n < 2:
         raise ValueError("The number of attributes must be at least two.")
     if fam == "Schweizer-Sklar":
         return 1.0 / (n - 1), "analiticki_dokaz"
     if fam == "Frank":
-        return (np.inf if n == 2 else 1 + R[n]), "izolovan_koren; karakterizacija zahteva dokaz"
+        return (np.inf if n == 2 else 1 + R[n]), "analiticki_dokaz; koren tacno izolovan za izracunate dimenzije"
     if fam == "Hamacher":
-        return 1 + R[n + 1], "izolovan_koren; karakterizacija zahteva dokaz"
+        return 1 + R[n + 1], "analiticki_dokaz; koren tacno izolovan za izracunate dimenzije"
     if fam in ("Dombi", "Aczel-Alsina"):
         return 1.0, "kandidat; potpuni dokaz nije ukljucen"
     if fam == "Sugeno-Weber":
