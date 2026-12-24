@@ -1,0 +1,50 @@
+name: full-repeated-wine-validation
+
+on:
+  workflow_dispatch:
+    inputs:
+      n_splits:
+        description: "Number of stratified repeated holdout splits (default 40)"
+        required: false
+        default: "40"
+        type: string
+
+jobs:
+  repeated-holdout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run repeated holdout experiment
+        env:
+          N_SPLITS: ${{ inputs.n_splits }}
+        run: |
+          python - <<'PY'
+          import os
+          n = int(os.environ.get("N_SPLITS") or "40")
+          if n < 2:
+              raise SystemExit("n_splits must be at least 2")
+          print(f"Running {n} stratified repeated holdout splits")
+          PY
+          python -m experiments.wine.podele "${N_SPLITS:-40}"
+      - name: Upload full repeated-holdout outputs
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wine-repeated-holdout-full
+          if-no-files-found: error
+          path: |
+            experiments/wine/podele.csv
+            experiments/wine/podele_parovi_sirovo.csv
+            experiments/wine/podele_trojke_sirovo.csv
+            experiments/wine/podele_parovi_detaljno.csv
+            experiments/wine/podele_trojke_detaljno.csv
+            experiments/wine/podele_metadata.json
