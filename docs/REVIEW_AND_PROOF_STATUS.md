@@ -81,13 +81,15 @@ Q_(k+1)(z) = [1-(k-1)z]Q_k(z) + z(1+z)Q'_k(z).
 
 Koeficijenti, racunanje Sturmovog niza, brojanje korena i izolacioni intervali
 koriste racionalnu aritmetiku (`Fraction`). Sturmov teorem u kodu proverava da je
-u intervalu od nule do gornjeg kraja tacno jedan pozitivan koren. Ipak, funkcija `koreni` vraca float,
-pa CSV decimale nisu egzaktni koreni. Za proverljiv numericki sertifikat treba sacuvati
-racionalne intervale [a,b] sa dokazanim suprotnim znacima na krajevima, uz poseban
-argument jedinstvenosti korena u tom intervalu.
+u intervalu od nule do gornjeg kraja tacno jedan pozitivan koren, pa je izolovani
+koren prvi pozitivan koren. Funkcija `koreni` ipak vraca float aproksimaciju; CSV
+sa racionalnim krajevima intervala regenerise se komandom `python -m granice`.
 
-Testovi u `tests/test_kod.py` proveravaju znake diskretnih razlika blizu granice
-za konacan skup koraka h. To je dijagnostika, ne potpuni dokaz dovoljnog i nuznog uslova.
+Testovi u `tests/test_granice_intervali.py` nezavisno proveravaju racionalne krajeve intervala
+i Sturm-ov broj prvih pozitivnih korena. Testovi u `tests/test_kod.py` dodatno proveravaju
+znake diskretnih razlika blizu granice za konacan skup koraka h. To je verifikacija
+racunarskog sertifikata korena, ali nije samo po sebi potpuni dokaz nuznog i dovoljnog
+uslova za nenegativnost svih atoma.
 
 ## 5. Ostale familije
 
