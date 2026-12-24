@@ -1,50 +1,112 @@
-"""Nenegativnost atoma (t5) za n = 2..5 atributa.
+"""N-arne konstrukcije i Mobijusova inverzija IBA atoma.
 
-Za asocijativne t-norme n-arni GP je iteracija binarnog. LHC i P-W mesavina su definisani
-direktno kao n-arne mesavine:  (1-l) min + l prod,   (1-m) prod + m max(0, sum x - (n-1)).
+Za asocijativne t-norme n-arni operator je iteracija binarnog operatora.
+Direktna n-arna LHC definisana je zasebno kao konveksna kombinacija
+minimum-kopule i kopule nezavisnosti.
 """
-import numpy as np, pandas as pd
+import numpy as np
 from tnorme import *
 from poredjenje import param_for_alpha, INTERVALI, OVDE
 
+
 def nary_assoc(f, p):
-    def T(X):                      # X: (n, N)
+    """N-arna iteracija asocijativnog binarnog operatora.
+
+    Pozivalac je odgovoran da obezbedi asocijativnost f za dati parametar p.
+    X mora biti matrica dimenzija (n, broj_tacaka).
+    """
+    def T(X):
+        X = np.asarray(X, dtype=float)
+        if X.ndim != 2 or X.shape[0] < 1:
+            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
         out = X[0]
         for i in range(1, X.shape[0]):
             out = f(out, X[i], p)
         return out
     return T
 
-def nary_lhc(l):    return lambda X: (1 - l) * X.min(0) + l * X.prod(0)
-def nary_pw(m):     return lambda X: (1 - m) * X.prod(0) + m * np.maximum(X.sum(0) - (X.shape[0] - 1), 0)
-def nary_wd(v):
+
+def nary_lhc(lam):
+    """Direktna n-arna LHC: (1-lam) min_i(x_i) + lam prod_i(x_i).
+
+    Nije iteracija binarne LHC. Za lam u [0,1] ovo je konveksna kombinacija
+    dve n-kopule, pa su sve odgovarajuce IBA atomske mase nenegativne.
+    """
+    if not np.isscalar(lam) or not np.isfinite(lam) or not 0.0 <= lam <= 1.0:
+        raise ValueError("lam mora biti konacan skalar iz [0, 1].")
+    lam = float(lam)
+
     def T(X):
-        n = X.shape[0]
-        W = np.maximum(X.sum(0) - (n - 1), 0)
-        cnt_lt1 = (X < 1).sum(0)
-        D = np.where(cnt_lt1 <= 1, X.min(0), 0.0)   # n-arna drasticna: min ako su svi osim najvise jednog = 1
-        return (1 - v) * W + v * D
+        X = np.asarray(X, dtype=float)
+        if X.ndim != 2 or X.shape[0] < 1:
+            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
+        return (1.0 - lam) * X.min(axis=0) + lam * X.prod(axis=0)
     return T
 
+
+def nary_pw(mu):
+    """Direktna n-arna mesavina proizvoda i W_n; ne garantuje n-kopulu za n>=3."""
+    if not np.isscalar(mu) or not np.isfinite(mu) or not 0.0 <= mu <= 1.0:
+        raise ValueError("mu mora biti konacan skalar iz [0, 1].")
+    mu = float(mu)
+    return lambda X: (1.0 - mu) * np.asarray(X).prod(axis=0) + mu * np.maximum(
+        np.asarray(X).sum(axis=0) - (np.asarray(X).shape[0] - 1), 0
+    )
+
+
+def nary_wd(v):
+    """Direktna n-arna mesavina W_n i drasticnog preseka D_n."""
+    if not np.isscalar(v) or not np.isfinite(v) or not 0.0 <= v <= 1.0:
+        raise ValueError("v mora biti konacan skalar iz [0, 1].")
+    v = float(v)
+
+    def T(X):
+        X = np.asarray(X, dtype=float)
+        if X.ndim != 2 or X.shape[0] < 1:
+            raise ValueError("X mora biti matrica oblika (n, N), sa n >= 1.")
+        n = X.shape[0]
+        W = np.maximum(X.sum(axis=0) - (n - 1), 0.0)
+        cnt_lt1 = (X < 1).sum(axis=0)
+        D = np.where(cnt_lt1 <= 1, X.min(axis=0), 0.0)
+        return (1.0 - v) * W + v * D
+    return T
+
+
 def atoms(Tn, X):
+    """Vraca Mobiusove atome za skup ulaza X oblika (n,N).
+
+    Svaka kolona mora pripadati [0,1]^n. Funkcija racuna preseke po svim
+    nadskupovima i zatim primenjuje Mobiusovu inverziju.
+    """
+    X = np.asarray(X, dtype=float)
+    if X.ndim != 2 or X.shape[0] < 1 or X.shape[1] < 1:
+        raise ValueError("X mora biti neprazna matrica oblika (n, N).")
+    if not np.all(np.isfinite(X)):
+        raise ValueError("X mora sadrzati samo konacne vrednosti.")
+    if np.any((X < 0.0) | (X > 1.0)):
+        raise ValueError("Sve koordinate X moraju pripadati [0, 1].")
+
     n, N = X.shape
-    I = np.empty((2 ** n, N))
+    I = np.empty((2 ** n, N), dtype=float)
     for m in range(2 ** n):
         Y = np.ones_like(X)
         for i in range(n):
-            if m >> i & 1: Y[i] = X[i]
+            if m >> i & 1:
+                Y[i] = X[i]
         I[m] = Tn(Y)
-    for i in range(n):              # Mobijusova inverzija po nadskupovima
+    for i in range(n):
         b = 1 << i
         for m in range(2 ** n):
             if not m & b:
                 I[m] -= I[m | b]
-    return I                         # I[m] = atom za skup m
+    return I
+
 
 def points(n, N, rng):
     X = rng.random((n, N))
-    d = np.tile(np.linspace(0.01, 0.99, 99), (n, 1))       # dijagonala
+    d = np.tile(np.linspace(0.01, 0.99, 99), (n, 1))
     return np.concatenate([X, d], axis=1)
+
 
 if __name__ == "__main__":
     rng = np.random.default_rng(7)
@@ -62,23 +124,24 @@ if __name__ == "__main__":
             for name, Tn in cand.items():
                 for n, X in PTS.items():
                     At = atoms(Tn, X)
-                    mn = At.min(0)
+                    mn = At.min(axis=0)
                     rows.append(dict(interval=iv, t=t, alpha=a, operator=name, n=n,
                                      min_atom=float(mn.min()), udeo_neg=float(np.mean(mn < -1e-10))))
         print(iv, "gotovo", flush=True)
     df = pd.DataFrame(rows)
     df.to_csv(OVDE / "rezultati_n_arno.csv", index=False)
 
-    # prag detekcije na uzorku: najveci mu za koji na OVOM uzorku nije nadjen negativan atom.
-    # Teorijski prag za direktnu mesavinu P i W je tacno nula za svako n >= 3 (Stav 5).
+    # Ovaj prag je prag detekcije na konkretnom uzorku, ne analiticka granica.
     mu_prag_detekcije_na_uzorku = {}
     for n in (3, 4, 5, 6):
         X = points(n, 200_000, rng)
         lo, hi = 0.0, 1.0
         for _ in range(40):
             m = (lo + hi) / 2
-            if atoms(nary_pw(m), X).min() < -1e-13: hi = m
-            else: lo = m
+            if atoms(nary_pw(m), X).min() < -1e-13:
+                hi = m
+            else:
+                lo = m
         mu_prag_detekcije_na_uzorku[n] = lo
     print("mu_prag_detekcije_na_uzorku po n:", mu_prag_detekcije_na_uzorku)
     pd.Series(mu_prag_detekcije_na_uzorku).to_csv(OVDE / "mu_prag_detekcije_na_uzorku.csv")
