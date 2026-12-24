@@ -39,6 +39,13 @@ nenegativne. Ovo nije iteracija binarne LHC operacije.
 
 `granice.py` implementira izracunavanje kandidovanih granica za Schweizer–Sklar,
 Frank i Hamacher familije preko rekurzivnih polinoma i racionalnog polovljenja.
+`granice.py` racuna koeficijente polinoma celobrojno, izoluje korene racionalnim
+polovljenjem i koristi Sturmov niz sa `Fraction` koeficijentima da tacno prebroji
+pozitivne korene do gornjeg kraja intervala. Time se racunarski sertifikuje da je
+izolovani koren prvi pozitivan koren za dimenzije koje modul racuna. Decimalne
+vrednosti u `R` su float aproksimacije; `python -m granice` regenerise CSV sa
+racionalnim krajevima izolacionih intervala.
+
 Za naucnu tvrdnju o tacnoj granici, dokaz iz rukopisa mora da opravda:
 - vezu atoma sa pravougaonim zapreminama odgovarajuce kopule;
 - znak relevantnog izvoda / polinoma;
