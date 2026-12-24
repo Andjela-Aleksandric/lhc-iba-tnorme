@@ -136,7 +136,7 @@ FAM = {
                   to_p=_exp_tan_parameter,
                   special={"D": 0.0, "W": 1.0, "M": np.inf}),
     "Dombi": dict(f=dombi, sym="T^{D}_{\\lambda}",
-                  to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),
+                  to_p=_exp_tan_parameter,
                   special={"D": 0.0, "M": np.inf}),
     "Sugeno-Weber": dict(f=sugeno_weber, sym="T^{SW}_{\\lambda}",
                          to_p=lambda u: -1 + u / (1 - u),               # (-1, inf)
