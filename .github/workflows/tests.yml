@@ -44,7 +44,7 @@ jobs:
             experiments/wine/cena_dopustivosti.csv
             experiments/wine/trojke.csv
             experiments/wine/trojke_detaljno_seed2026.csv
-          |-
+            experiments/wine/podele.csv
             experiments/wine/podele_parovi_sirovo.csv
             experiments/wine/podele_trojke_sirovo.csv
             experiments/wine/podele_parovi_detaljno.csv
