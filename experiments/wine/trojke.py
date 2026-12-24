@@ -162,10 +162,6 @@ def trojke(seme, return_details=False):
     return (result, details) if return_details else result
 
 
-def data_feature_name(index):
-    # Feature labels are loaded from the bundled scikit-learn Wine dataset.
-    return str(load_wine().feature_names[index])
-
 def cena(seme):
     tr, te = podela(seme)
     Q = np.quantile(tr, (0.25, 0.5, 0.75), axis=0)
