@@ -82,7 +82,12 @@ def best_parameter(operator, x, y, observed, bounds, grid_size=1025):
     if not np.all(np.isfinite(x)) or not np.all(np.isfinite(y)) or not np.all(np.isfinite(observed)):
         raise ValueError("Calibration arrays must be finite.")
 
-    grid = np.linspace(lo, hi, int(grid_size), dtype=float)
+    grid = np.unique(np.concatenate([
+        np.linspace(lo, hi, int(grid_size), dtype=float),
+        np.linspace(max(lo, -4.0), min(hi, 4.0), int(grid_size), dtype=float),
+        np.asarray([lo, hi, 0.0]),
+    ]))
+    grid = grid[(grid >= lo) & (grid <= hi)]
     predictions = np.asarray([operator(x, y, z) for z in grid], dtype=float)
     if predictions.shape != (len(grid),) + observed.shape:
         raise ValueError("Operator returned an unexpected shape during grid fitting.")
