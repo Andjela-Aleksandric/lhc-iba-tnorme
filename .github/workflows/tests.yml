@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: ["**"]
 
+# Keep the latest branch validation run; older commits should not occupy runners.
+concurrency:
+  group: research-validation-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   pytest:
     runs-on: ubuntu-latest
