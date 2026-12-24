@@ -92,6 +92,7 @@ U `luk_min/prag_greska.py`:
 
 ## Pokretanje
 
+Koristiti Python 3.12 (NumPy 2.5.3 u `requirements.txt` zahteva Python >=3.12).
 Instalirati zavisnosti iz `requirements.txt`, pa iz korena repozitorijuma:
 
 `python -m pytest -q`
@@ -102,6 +103,8 @@ Instalirati zavisnosti iz `requirements.txt`, pa iz korena repozitorijuma:
 
 `python -m experiments.wine.trojke`
 
+Workflow `.github/workflows/tests.yml` automatski pokrece pytest, regenerise tabelu
+parametarskih granica i izvrsava Wine parni i trojni eksperiment za seed 2026.
 Eksperimente pokretati u cistom okruzenju. Rezultate navoditi zajedno sa verzijama
 Python-a i biblioteka, random seed vrednostima i Git commit SHA.
 
