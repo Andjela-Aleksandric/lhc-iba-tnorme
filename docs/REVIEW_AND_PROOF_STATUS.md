@@ -135,7 +135,7 @@ da se maksimum uzima preko svih podskupova atoma (svih Bulovih formula u toj rep
 
 Trenutno praceni fajl `experiments/wine/podele.csv` je legacy agregat za 40 ponovljenih
 stratifikovanih holdout podela (semena 0–39), izracunat prethodnom verzijom fitovanja.
-Novi `podele.py` cuva sirove metrike po seedu, detalje po paru i trojci i metadata JSON.
+Novi `podele.py` cuva sirove metrike po seedu u tidy long-form CSV formatu, detalje po paru i trojci i metadata JSON.
 Ponavljanja dele originalna opažanja i nisu nezavisni eksperimenti.
 
 Deskriptivni MAE u procentnim poenima:
