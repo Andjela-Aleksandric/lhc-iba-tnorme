@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import brentq, minimize_scalar
+from scipy.optimize import brentq
 from scipy.stats import spearmanr
 from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
@@ -65,50 +65,34 @@ def rank_parameter(operator, target, bounds):
     return brentq(lambda z: rho_at(z)-target, lo, hi, xtol=1e-11, rtol=1e-11)
 
 
-def best_parameter(operator, x, y, observed, bounds, grid_size=513):
-    """Grid-assisted bounded optimization; does not assume a unimodal loss."""
+def best_parameter(operator, x, y, observed, bounds, grid_size=1025):
+    """Find the exact minimizer on a declared finite parameter grid.
+
+    This is a global minimum over the grid, not a certificate for the continuous
+    parameter interval. The grid and its resolution are recorded with the results.
+    """
     lo, hi = map(float, bounds)
-    if not lo < hi:
-        raise ValueError("Parameter bounds must satisfy lo < hi.")
+    if not lo < hi or int(grid_size) < 2:
+        raise ValueError("Require lo < hi and grid_size >= 2.")
     x = np.asarray(x, dtype=float)
     y = np.asarray(y, dtype=float)
     observed = np.asarray(observed, dtype=float)
     if x.shape != y.shape or x.shape != observed.shape:
         raise ValueError("x, y and observed must have identical shapes.")
+    if not np.all(np.isfinite(x)) or not np.all(np.isfinite(y)) or not np.all(np.isfinite(observed)):
+        raise ValueError("Calibration arrays must be finite.")
 
-    def loss(z):
-        prediction = np.asarray(operator(x, y, z), dtype=float)
-        if prediction.shape != observed.shape or not np.all(np.isfinite(prediction)):
-            return np.inf
-        value = float(np.mean((prediction - observed) ** 2))
-        return value if np.isfinite(value) else np.inf
-
-    grid = np.unique(np.concatenate([
-        np.linspace(lo, hi, int(grid_size)),
-        np.linspace(max(lo, -4.0), min(hi, 4.0), 129),
-        np.asarray([lo, hi, 0.0]),
-    ]))
-    grid = grid[(grid >= lo) & (grid <= hi)]
-    values = np.asarray([loss(z) for z in grid])
-    if not np.isfinite(values).any():
-        raise RuntimeError("Loss is non-finite over the entire parameter grid.")
-
-    if np.max(values) - np.min(values) <= 1e-14:
-        return float(grid[int(np.argmin(values))])
-
-    candidates = [(float(values[0]), lo), (float(values[-1]), hi)]
-    local_minima = [i for i in range(1, len(grid)-1)
-                    if values[i] <= values[i-1] and values[i] <= values[i+1]
-                    and (values[i] < values[i-1] or values[i] < values[i+1])]
-    for i in local_minima:
-        result = minimize_scalar(
-            loss, bounds=(float(grid[i-1]), float(grid[i+1])),
-            method="bounded", options={"xatol": 1e-10}
-        )
-        if result.success and np.isfinite(result.fun):
-            candidates.append((float(result.fun), float(result.x)))
-        candidates.append((float(values[i]), float(grid[i])))
-    return min(candidates, key=lambda item: (item[0], item[1]))[1]
+    grid = np.linspace(lo, hi, int(grid_size), dtype=float)
+    predictions = np.asarray([operator(x, y, z) for z in grid], dtype=float)
+    if predictions.shape != (len(grid),) + observed.shape:
+        raise ValueError("Operator returned an unexpected shape during grid fitting.")
+    if not np.all(np.isfinite(predictions)):
+        raise ValueError("Operator returned non-finite predictions during grid fitting.")
+    losses = np.mean((predictions-observed[None, :])**2, axis=1)
+    if not np.all(np.isfinite(losses)):
+        raise ValueError("Non-finite loss encountered during grid fitting.")
+    # np.argmin deterministically chooses the first (smallest) parameter on ties.
+    return float(grid[int(np.argmin(losses))])
 
 
 def frank_log(x, y, z):
