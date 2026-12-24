@@ -86,23 +86,96 @@ p <= 1/(n-1)
 
 je analiticki uslov za n-kopulu i nenegativnost svih n-arnih atoma. Racunarski testovi u repozitorijumu sluze kao nezavisne regresione provere formule, ne kao zamena za ovaj dokaz.
 
-## 4. Frank i Hamacher: sta sertifikat korena zaista potvrdjuje
+## 4. Frank i Hamacher granice: analiticki izvod
 
-Za Frankovu granicu kod se oslanja na rekurzivne polinome
+Granice Frankove i Hamacherove familije mogu se izvesti iz n-monotonosti njihovih Archimedeovih generatora. Zajednicka polinomska sekvenca u kodu nije slucajna: ona je transformisana sekvenca Eulerovih polinoma.
+
+Neka su \(A_m(x)\) Eulerovi polinomi, definisani rekurzijom
 
 ~~~
-Q_2(z) = 1
+A_1(x) = 1
+A_(m+1)(x) = (1+m*x) A_m(x) + x(1-x) A'_m(x).
+~~~
+
+Vazi \(Q_n(z)=A_{n-1}(-z)\), uz \(Q_1=Q_2=1\). Zamenom \(x=-z\) dobija se upravo rekurzija implementirana u granice.py:
+
+~~~
 Q_(k+1)(z) = (1-(k-1)z) Q_k(z) + z(1+z) Q'_k(z).
 ~~~
 
-Rekurzija se dobija diferenciranjem izraza
-\(zQ_k(z)/(1+z)^k\). Modul granice.py racuna racionalne koeficijente, gradi Sturm-ov niz nad racionalnim brojevima i proverava da interval \((0,b)\) sadrzi tacno jedan pozitivan koren. Zato su izolacioni intervali za izracunate dimenzije tacni racunarski sertifikati, a ne samo decimalni aproksimati.
+Eulerovi polinomi imaju jednostavne negativne nule koje se strogo preplicu izmedju uzastopnih stepena. To se dobija indukcijom iz njihove rekurzije: u svakoj prostoj nuli \(A_m\), vrednost \(A_{m+1}\) ima znak odredjen izvodom \(A'_m\), pa se znak smenjuje izmedju susednih nula; dodatna nula nalazi se sa svake spoljne strane. Zato su nule jednostavne i realne, a najmanja pozitivna nula \(r_n\) polinoma \(Q_n\) strogo opada sa n.
 
-Za Hamacherovu familiju koristi se pomerena sekvenca korena. Medjutim, sam Sturm-ov sertifikat dokazuje samo lokaciju i redosled izolovanog korena za konkretan polinom. Ne dokazuje sam po sebi da je uslov \(s\leq1+r_n\), odnosno \(p\leq1+r_{n+1}\), nuzan i dovoljan uslov za n-monotonost odgovarajuceg generatora.
+### Frankova familija
 
-Zato se Frank i Hamacher granice u ovom repozitorijumu trenutno oznacavaju kao **kandidati sa tacno izolovanim korenom**, a ne kao potpuno dokazane karakterizacije. Za takvu tvrdnju potreban je jos kompletan izvod uslova n-monotonosti generatora, dokaz da su svi nizi uslovi zadovoljeni do iste granice i dokaz nuznosti izvan nje. Dok se taj izvod ne doda i nezavisno proveri, u radu ne treba koristiti formulaciju „dokazana nuzna i dovoljna granica” za ove dve familije.
+Za \(s>0\), inverzni Archimedeov generator Frankove familije moze se zapisati kao
 
-Isti oprez vazi za Yager, Dombi, Aczél–Alsina, Sugeno–Weber, Mayor–Torrens i interpolacione osnove: numericki prag ili lokalni kontraprimer nije potpuna karakterizacija na kontinuiranom domenu. granice.parametar zato vraca eksplicitan status porekla svake vrednosti.
+~~~
+psi_s(t) = log(1 + (s-1) exp(-t)) / log(s).
+~~~
+
+Za \(0<s<1\), razvojem logaritma dobijamo
+
+~~~
+psi_s(t) = sum_(m>=1) ((1-s)^m / (m*(-log(s)))) exp(-m*t).
+~~~
+
+To je pozitivna mesavina eksponencijalnih funkcija, pa je generator potpuno monoton. Slucaj \(s=1\) je granicni slucaj proizvoda.
+
+Za \(s>1\), stavimo \(z=(s-1)e^{-t}\) i oznacimo \(D=z\,d/dz\). Direktnim diferenciranjem sledi
+
+~~~
+(-1)^k psi_s^(k)(t) = z Q_k(z) / ((1+z)^k log(s)).
+~~~
+
+N-arna Archimedeova konstrukcija je n-kopula ako i samo ako je generator n-monoton. Za glatki generator to zahteva odgovarajuce smenjivanje znakova izvoda do reda n; poslednji uslov je ekvivalentan opadajucem i konveksnom poslednjem izvodenom izrazu. Kako su najmanje pozitivne nule \(r_k\) strogo opadajuce, svi polinomi \(Q_k\), \(k\\leq n\), ostaju nenegativni na intervalu \(0\\leq z\\leq r_n\). Ako je \(s-1\\leq r_n\), onda je \(z\\leq r_n\) za svaki \(t\\geq0\), pa su svi potrebni izvodi odgovarajuceg znaka. Obrnuto, ako je \(s-1>r_n\), interval vrednosti z sadrzi tacke neposredno iza jednostavne prve nule \(r_n\), gde je \(Q_n(z)<0\); uslov n-monotonosti tada pada.
+
+Prema tome, za \(n\\geq3\),
+
+~~~
+s <= 1 + r_n
+~~~
+
+je nuzan i dovoljan uslov za n-monotonost Frankovog generatora, odnosno za n-kopulu dobijenu iteracijom Frankove t-norme.
+
+### Hamacherova familija
+
+Za parametar \(p>0\), inverzni generator Hamacherove familije je
+
+~~~
+psi_p(t) = p / (exp(t) + p - 1).
+~~~
+
+Ako je \(0<p<1\), mozemo ga razviti u red
+
+~~~
+psi_p(t) = p * sum_(m>=1) (1-p)^(m-1) exp(-m*t).
+~~~
+
+To je pozitivna mesavina eksponencijalnih funkcija, pa je potpuno monoton. Za \(p=1\) dobijamo proizvod. Za \(p=0\), granicni Hamacherov proizvod ima inverzni generator \(1/(1+t)\), koji je takodje potpuno monoton.
+
+Za \(p>1\), stavimo \(z=(p-1)e^{-t}\). Tada je
+\(\psi_p(t)=\\frac{p}{p-1}\\frac{z}{1+z}\). Posto je
+\(z/(1+z)=D\\log(1+z)\), diferenciranjem dobijamo
+
+~~~
+(-1)^k psi_p^(k)(t)
+  = (p/(p-1)) * z Q_(k+1)(z) / (1+z)^(k+1).
+~~~
+
+N-monotonost zato zahteva da \(Q_{k+1}(z)\) bude nenegativan za sve potrebne redove \(k\\leq n\). Zbog strogog opadanja prvih pozitivnih nula, to je ekvivalentno uslovu \(z\\leq r_{n+1}\) na celom domenu \(t\\geq0\), odnosno \(p-1\\leq r_{n+1}\). Ako je \(p-1>r_{n+1}\), polinom \(Q_{n+1}\) menja znak neposredno posle svoje prve jednostavne nule, pa n-monotonost nije zadovoljena.
+
+Dakle, za \(n\\geq2\),
+
+~~~
+p <= 1 + r_(n+1)
+~~~
+
+je nuzan i dovoljan uslov za n-monotonost Hamacherovog generatora i n-kopulu dobijenu iteracijom Hamacherove t-norme.
+
+### Sta kod tacno sertifikuje
+
+Analiticki dokaz koristi svojstvo Eulerovih polinoma i interlacing njihovih nula. Kod ne pokusava da zameni taj dokaz numerickom pretragom: Sturm-ov niz nad racionalnim brojevima daje tacne izolacione intervale za \(r_n\) u dimenzijama koje su potrebne u eksperimentima (trenutno \(n=3,\ldots,13\)). Time su decimalne granice koje se koriste u racunanju povezane sa tacno izolovanim korenima.
+
 
 ## 5. Fitovanje parametara: tacan minimum na konacnoj mrezi
 
