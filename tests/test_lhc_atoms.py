@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 
-from n_arno import atoms, nary_lhc
+from n_arno import atoms, nary_lhc, nary_lhc_atoms_closed_form
 
 
 def explicit_lhc_atom(X, mask, lam):
@@ -31,8 +31,10 @@ def test_all_lhc_atoms_match_independent_closed_form(n, lam):
     rng = np.random.default_rng(20261224 + n)
     X = rng.random((n, 257))
     calculated = atoms(nary_lhc(lam), X)
+    closed_form = nary_lhc_atoms_closed_form(X, lam)
     expected = np.vstack([explicit_lhc_atom(X, mask, lam)
                           for mask in range(2**n)])
+    assert np.allclose(calculated, closed_form, atol=2e-12, rtol=0)
     assert np.allclose(calculated, expected, atol=2e-12, rtol=0)
     assert calculated.min() >= -2e-12
     assert np.allclose(calculated.sum(axis=0), 1.0, atol=2e-12, rtol=0)
