@@ -163,9 +163,9 @@ a ne kao potpuna karakterizacija trodimenzionalne zavisnosti.
   potrebna je studija konvergencije na guscoj mrezi ili adaptivna kvadratura.
 - `experiments/wine/run.py`: `best_parameter` sada koristi mrezu i refiniranje svakog pronadjenog
   lokalnog minimuma. Ovo je robusnije od jednog bounded poziva, ali nije sertifikovani globalni minimum.
-- `experiments/wine/trojke.py`: poziv sa `return_details=True` sada cuva parametre, korelacioni status
-  i MAE po trojci za seed 2026 u `trojke_detaljno_seed2026.csv`. Skripta `podele.py` jos uvek
-  agregira metrike kroz podele, pa za punu replikaciju treba prosiriti detaljno cuvanje na svaki seed.
+- `experiments/wine/trojke.py`: poziv sa `return_details=True` cuva parametre, korelacioni status
+  i MAE po trojci. `experiments/wine/podele.py` sada cuva sirove metrike po seedu, detalje
+  po paru i po trojci, kao i metadata JSON sa verzijama, seed-ovima i Git commit SHA.
 - `experiments/wine/podele.py`: ponovljeni holdout nije osnov za obican test znacajnosti;
   intervali pouzdanosti zahtevaju zaseban dizajn i bootstrap na nivou opažanja.
 
