@@ -88,9 +88,9 @@ je analiticki uslov za n-kopulu i nenegativnost svih n-arnih atoma. Racunarski t
 
 ## 4. Frank i Hamacher granice: analiticki izvod
 
-Granice Frankove i Hamacherove familije mogu se izvesti iz n-monotonosti njihovih Archimedeovih generatora. Zajednicka polinomska sekvenca u kodu nije slucajna: ona je transformisana sekvenca Eulerovih polinoma.
+Granice Frankove i Hamacherove familije mogu se izvesti iz n-monotonosti njihovih Archimedeovih generatora. Zajednicka polinomska sekvenca u kodu nije slucajna: ona je transformisana sekvenca Eulerijanskih polinoma.
 
-Neka su \(A_m(x)\) Eulerovi polinomi, definisani rekurzijom
+Neka su \(A_m(x)\) Eulerijanski polinomi, definisani rekurzijom
 
 ~~~
 A_1(x) = 1
@@ -103,7 +103,9 @@ Vazi \(Q_n(z)=A_{n-1}(-z)\), uz \(Q_1=Q_2=1\). Zamenom \(x=-z\) dobija se upravo
 Q_(k+1)(z) = (1-(k-1)z) Q_k(z) + z(1+z) Q'_k(z).
 ~~~
 
-Eulerovi polinomi imaju jednostavne negativne nule koje se strogo preplicu izmedju uzastopnih stepena. To se dobija indukcijom iz njihove rekurzije: u svakoj prostoj nuli \(A_m\), vrednost \(A_{m+1}\) ima znak odredjen izvodom \(A'_m\), pa se znak smenjuje izmedju susednih nula; dodatna nula nalazi se sa svake spoljne strane. Zato su nule jednostavne i realne, a najmanja pozitivna nula \(r_n\) polinoma \(Q_n\) strogo opada sa n.
+Eulerijanski polinomi imaju jednostavne negativne nule koje se strogo preplicu izmedju uzastopnih stepena. To se moze videti indukcijom. Pretpostavimo da su nule \(A_m\) jednostavne i poredjane kao \(\alpha_1<\cdots<\alpha_{m-1}<0\). U svakoj od njih rekurzija daje
+\(A_{m+1}(\alpha_i)=\alpha_i(1-\alpha_i)A'_m(\alpha_i)\).
+Faktor \(\alpha_i(1-\alpha_i)\) je negativan, a znak izvoda se smenjuje izmedju uzastopnih prostih nula. Zato se znakovi vrednosti \(A_{m+1}(\alpha_i)\) smenjuju. Pored toga, \(A_{m+1}(0)=1>0\), a vodeci clan je \(x^m\), pa znak na \(-\infty\) suprotstavljen znaku u prvoj nuli. Te promene znaka daju po jednu nulu levo od \(\alpha_1\), izmedju svaka dva susedna \(\alpha_i\), i izmedju \(\alpha_{m-1}\) i nule. To je ukupno m nula, koliko je stepen polinoma \(A_{m+1}\), pa su sve proste i negativne. Time se dobija interlacing, a za transformisane polinome \(Q_n(z)=A_{n-1}(-z)\) sledi da najmanja pozitivna nula \(r_n\) strogo opada sa n.
 
 ### Frankova familija
 
@@ -127,7 +129,7 @@ Za \(s>1\), stavimo \(z=(s-1)e^{-t}\) i oznacimo \(D=z\,d/dz\). Direktnim difere
 (-1)^k psi_s^(k)(t) = z Q_k(z) / ((1+z)^k log(s)).
 ~~~
 
-N-arna Archimedeova konstrukcija je n-kopula ako i samo ako je generator n-monoton. Za glatki generator to zahteva odgovarajuce smenjivanje znakova izvoda do reda n; poslednji uslov je ekvivalentan opadajucem i konveksnom poslednjem izvodenom izrazu. Kako su najmanje pozitivne nule \(r_k\) strogo opadajuce, svi polinomi \(Q_k\), \(k\\leq n\), ostaju nenegativni na intervalu \(0\\leq z\\leq r_n\). Ako je \(s-1\\leq r_n\), onda je \(z\\leq r_n\) za svaki \(t\\geq0\), pa su svi potrebni izvodi odgovarajuceg znaka. Obrnuto, ako je \(s-1>r_n\), interval vrednosti z sadrzi tacke neposredno iza jednostavne prve nule \(r_n\), gde je \(Q_n(z)<0\); uslov n-monotonosti tada pada.
+N-arna Archimedeova konstrukcija je n-kopula ako i samo ako je generator n-monoton. Za glatki generator to znaci da je \((-1)^k\psi^{(k)}(t)\geq0\) za \(k=0,\ldots,n-2\), a da je \((-1)^{n-2}\psi^{(n-2)}\) neopadajuca? Ne — ona mora biti neopadajuca u smeru opadanja, odnosno ne-rastuca, i konveksna. U glatkom slucaju to daje i potrebne znakove izvoda reda \(n-1\) i \(n\). Kako su najmanje pozitivne nule \(r_k\) strogo opadajuce, svi polinomi \(Q_k\), \(k\\leq n\), ostaju nenegativni na intervalu \(0\\leq z\\leq r_n\). Ako je \(s-1\\leq r_n\), onda je \(z\\leq r_n\) za svaki \(t\\geq0\), pa su svi potrebni izvodi odgovarajuceg znaka. Obrnuto, ako je \(s-1>r_n\), interval vrednosti z sadrzi tacke neposredno iza jednostavne prve nule \(r_n\), gde je \(Q_n(z)<0\); uslov n-monotonosti tada pada.
 
 Prema tome, za \(n\\geq3\),
 
@@ -174,7 +176,7 @@ je nuzan i dovoljan uslov za n-monotonost Hamacherovog generatora i n-kopulu dob
 
 ### Sta kod tacno sertifikuje
 
-Analiticki dokaz koristi svojstvo Eulerovih polinoma i interlacing njihovih nula. Kod ne pokusava da zameni taj dokaz numerickom pretragom: Sturm-ov niz nad racionalnim brojevima daje tacne izolacione intervale za \(r_n\) u dimenzijama koje su potrebne u eksperimentima (trenutno \(n=3,\ldots,13\)). Time su decimalne granice koje se koriste u racunanju povezane sa tacno izolovanim korenima.
+Analiticki dokaz koristi svojstvo Eulerijanskih polinoma i interlacing njihovih nula. Kod ne pokusava da zameni taj dokaz numerickom pretragom: Sturm-ov niz nad racionalnim brojevima daje tacne izolacione intervale za \(r_n\) u dimenzijama koje su potrebne u eksperimentima (trenutno \(n=3,\ldots,13\)). Time su decimalne granice koje se koriste u racunanju povezane sa tacno izolovanim korenima.
 
 
 ## 5. Fitovanje parametara: tacan minimum na konacnoj mrezi
@@ -220,4 +222,4 @@ Racunarski su sertifikovani:
 3. ponovljivost 40 stratifikovanih holdout podela kada se zavrsi puni workflow;
 4. stabilnost izabranih fit-parametara pri rafiniranju deklarisane mreze, u meri koju pokazuju sacuvani rezultati.
 
-Frank i Hamacher granice sada imaju analiticki izvod preko n-monotonosti generatora i interlacing svojstva Eulerovih polinoma; Sturm-ovi intervali daju tacne racunarske vrednosti korena za dimenzije izracunate u tabeli. Pragovi Yager, Dombi, Aczél–Alsina, Sugeno–Weber, Mayor–Torrens i interpolacionih osnova ostaju kandidati tamo gde nije dodat potpun dokaz. To razgranicenje treba zadrzati i u prezentaciji i u abstract-u.
+Frank i Hamacher granice sada imaju analiticki izvod preko n-monotonosti generatora i interlacing svojstva Eulerijanskih polinoma; Sturm-ovi intervali daju tacne racunarske vrednosti korena za dimenzije izracunate u tabeli. Pragovi Yager, Dombi, Aczél–Alsina, Sugeno–Weber, Mayor–Torrens i interpolacionih osnova ostaju kandidati tamo gde nije dodat potpun dokaz. To razgranicenje treba zadrzati i u prezentaciji i u abstract-u.
