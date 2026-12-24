@@ -1,7 +1,7 @@
 """Rational sign-isolation checks for the Frank/Hamacher root sequence."""
 from fractions import Fraction
 
-from granice import R_INTERVALI, polinomi, vrednost
+from granice import R_INTERVALI, polinomi, vrednost, sturm_root_count
 
 
 def test_each_reported_interval_has_rational_opposite_signs():
@@ -26,3 +26,11 @@ def test_decimal_root_approximations_lie_inside_sign_brackets():
     for n, (lower, upper) in R_INTERVALI.items():
         root = Fraction.from_float(float(R[n]))
         assert lower <= root <= upper or abs(float(root - (lower+upper)/2)) < 1e-15
+
+
+
+def test_sturm_count_certifies_first_positive_root():
+    Q = polinomi(13)
+    for n, (lower, upper) in R_INTERVALI.items():
+        assert sturm_root_count(Q[n], Fraction(0), upper) == 1
+        assert sturm_root_count(Q[n], lower, upper) == 1
