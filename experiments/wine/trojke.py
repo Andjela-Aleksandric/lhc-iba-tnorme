@@ -30,7 +30,7 @@ S = schweizer_sklar
 def lhc2(u, v, l): return (1 - l) * np.minimum(u, v) + l * u * v
 def rho(op, z): return 12 * np.sum(AREA * op(U, V, z)) - 3
 
-def uci(loss, lo, hi, grid_size=2049):
+def uci(loss, lo, hi, grid_size=1025):
     """Return the global minimum on a declared finite parameter grid.
 
     The result is exact for the evaluated grid only; it is not presented as a
