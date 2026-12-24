@@ -151,7 +151,9 @@ a ne kao potpuna karakterizacija trodimenzionalne zavisnosti.
 ## 9. Poznati racunarski problemi
 
 - `luk_min/prag_greska.py`: ispravljena je indeksna greska kada je prva tacka vec iznad
-  tolerancije. Funkcija sada vraca i status pragova van opsega.
+  tolerancije. `prag_sr` vraca status za prag van opsega i proverava monotonost uzorka;
+  `prag_max` prvo proverava grub alpha-grid i primenjuje polovljenje samo kada je
+  pronadjena monotonost na tom gridu. I dalje je rec o heuristici, ne globalnom sertifikatu.
 - `najveca_masa` ostaje heuristicka lokalna pretraga; njena vrednost je pronadjena donja
   ocena maksimuma, ne sertifikovana gornja granica.
 - `poredjenje.py`: integrali se sada racunaju simetrijski prilagodjenom Gauss-Legendre kvadraturom na trouglu, reda 1000; raniji CSV rezultati poređenja su legacy i moraju se regenerisati;
@@ -172,5 +174,5 @@ To nije tvrdnja da su svi eksperimenti ponovo izvrseni. Pre spajanja u main potr
 1. uspesno pokrenuti ceo pytest paket u CI;
 2. dopuniti potpune dokaze za svaku karakterizaciju parametarske granice;
 3. uraditi studiju konvergencije kvadrature;
-4. sacuvati parametre i dijagnostiku saturacije po trojci i podeli;
+4. prosiriti cuvanje per-triad parametara/saturacije sa seed 2026 na sve seed-ove u `podele.py`;
 5. validirati metod na spoljnim skupovima podataka;\n6. ponovo generisati `rezultati_poredjenja.csv`, `granice.csv` i sve Wine CSV izlaze nakon promena kvadrature i optimizatora.
