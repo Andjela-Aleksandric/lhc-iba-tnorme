@@ -144,7 +144,7 @@ Deskriptivni MAE u procentnim poenima:
   Schweizer–Sklar-fit 4.195756, LHC-korelacija 4.440562, LHC-fit 4.387438,
   proizvod 5.205079.
 
-Ovo su vec pohranjeni rezultati; u ovoj grani nisu ponovo izracunati.
+Ovo su vec pohranjeni rezultati iz prethodne verzije optimizatora/kvadrature; nisu ponovo izracunati nakon izmena u ovoj grani i ne treba ih tretirati kao finalne rezultate ove verzije.
 Za trojke se prosek tri parne Spearman korelacije koristi kao heuristika za jedan parametar,
 a ne kao potpuna karakterizacija trodimenzionalne zavisnosti.
 
@@ -154,7 +154,7 @@ a ne kao potpuna karakterizacija trodimenzionalne zavisnosti.
   tolerancije. Funkcija sada vraca i status pragova van opsega.
 - `najveca_masa` ostaje heuristicka lokalna pretraga; njena vrednost je pronadjena donja
   ocena maksimuma, ne sertifikovana gornja granica.
-- `poredjenje.py`: integrali se aproksimiraju midpoint kvadraturom 1000x1000;
+- `poredjenje.py`: integrali se sada racunaju simetrijski prilagodjenom Gauss-Legendre kvadraturom na trouglu, reda 1000; raniji CSV rezultati poređenja su legacy i moraju se regenerisati;
   potrebna je studija konvergencije na guscoj mrezi ili adaptivna kvadratura.
 - `experiments/wine/run.py`: `best_parameter` koristi bounded scalar optimizer;
   to ne garantuje globalni minimum ako ciljna funkcija nije unimodalna.
@@ -172,4 +172,4 @@ To nije tvrdnja da su svi eksperimenti ponovo izvrseni. Pre spajanja u main potr
 2. dopuniti potpune dokaze za svaku karakterizaciju parametarske granice;
 3. uraditi studiju konvergencije kvadrature;
 4. sacuvati parametre i dijagnostiku saturacije po trojci i podeli;
-5. validirati metod na spoljnim skupovima podataka.
+5. validirati metod na spoljnim skupovima podataka;\n6. ponovo generisati `rezultati_poredjenja.csv`, `granice.csv` i sve Wine CSV izlaze nakon promena kvadrature i optimizatora.
