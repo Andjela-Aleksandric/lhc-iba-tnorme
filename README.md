@@ -114,9 +114,9 @@ Instalirati zavisnosti iz `requirements.txt`, pa iz korena repozitorijuma:
 
 `python -m experiments.wine.trojke`
 
-Komanda `podele.py` cuva sirove metrike po seedu, detaljne parne i trojne
-rezultate, kalibracione parametre i `podele_metadata.json`; zato se agregati mogu
-nezavisno ponovo izracunati, a ne samo preuzeti kao gotov CSV.
+Komanda `podele.py` cuva sirove metrike po seedu u tidy long-form CSV formatu,
+detaljne parne i trojne rezultate, kalibracione parametre i `podele_metadata.json`;
+zato se agregati mogu nezavisno ponovo izracunati, a ne samo preuzeti kao gotov CSV.
 
 Workflow `.github/workflows/tests.yml` automatski pokrece pytest, regenerise tabelu
 parametarskih granica i izvrsava Wine eksperimente i smoke test dve ponovljene podele.
