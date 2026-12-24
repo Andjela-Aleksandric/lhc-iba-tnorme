@@ -16,9 +16,14 @@ from granice import R
 from tnorme import frank, schweizer_sklar
 
 L2 = np.log(2.0)
+# Symmetry-adapted triangle quadrature avoids integrating across the diagonal kink
+# of the comonotone/min copula.
 nod, w = np.polynomial.legendre.leggauss(64)
-U, V = np.meshgrid((nod + 1) / 2, (nod + 1) / 2)
-AREA = np.outer(w, w) / 4
+unit_nodes = (nod + 1) / 2
+unit_weights = w / 2
+U, S_GRID = np.meshgrid(unit_nodes, unit_nodes, indexing="ij")
+V = U + (1.0-U)*S_GRID
+AREA = 2.0 * np.outer(unit_weights, unit_weights) * (1.0-U)
 F = lambda x, y, z: frank(x, y, np.exp(z))
 S = schweizer_sklar
 
