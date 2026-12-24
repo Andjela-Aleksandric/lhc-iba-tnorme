@@ -28,6 +28,8 @@ jobs:
         run: python -m experiments.wine.run
       - name: Run Wine triad experiment smoke test
         run: python -m experiments.wine.trojke
+      - name: Run repeated-holdout pipeline smoke test
+        run: python -m experiments.wine.podele 2
       - name: Upload regenerated scientific outputs
         if: success()
         uses: actions/upload-artifact@v4
@@ -42,3 +44,9 @@ jobs:
             experiments/wine/cena_dopustivosti.csv
             experiments/wine/trojke.csv
             experiments/wine/trojke_detaljno_seed2026.csv
+          |-
+            experiments/wine/podele_parovi_sirovo.csv
+            experiments/wine/podele_trojke_sirovo.csv
+            experiments/wine/podele_parovi_detaljno.csv
+            experiments/wine/podele_trojke_detaljno.csv
+            experiments/wine/podele_metadata.json
