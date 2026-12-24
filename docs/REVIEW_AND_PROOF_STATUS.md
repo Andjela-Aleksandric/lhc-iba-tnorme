@@ -9,7 +9,7 @@ Ovaj pregled je napisan da se iz njega jasno vidi sta je dokazano, sta je racuna
 - Direktna n-arna LHC konstrukcija je konveksna kombinacija komonotone i nezavisne n-kopule. Zato je n-kopula za svako \(n\geq2\) i \(\lambda\in[0,1]\), pa su svi njeni atomi nenegativni.
 - Binarna LHC nije asocijativna za unutrasnje vrednosti parametra. Kontraprimer i tacan defekt su navedeni u docs/MATHEMATICAL_SCOPE.md.
 - Schweizer–Sklar granica \(p\leq1/(n-1)\) obrazlozena je preko n-monotonosti Archimedeovog generatora.
-- Frank i Hamacher granice izvedene su iz n-monotonosti njihovih generatora i interlacing svojstva Eulerovih polinoma. Za dimenzije koje se koriste u racunanju, prvi pozitivni koreni dodatno su izolovani Sturm-ovim postupkom nad racionalnim brojevima. Detaljan izvod je u docs/MATHEMATICAL_SCOPE.md.
+- Frank i Hamacher granice izvedene su iz n-monotonosti njihovih generatora i interlacing svojstva Eulerijanskih polinoma. Za dimenzije koje se koriste u racunanju, prvi pozitivni koreni dodatno su izolovani Sturm-ovim postupkom nad racionalnim brojevima. Detaljan izvod je u docs/MATHEMATICAL_SCOPE.md.
 
 ## Sta racunarski sertifikujemo
 
