@@ -62,12 +62,17 @@ def uci(loss, lo, hi, grid_size=513):
 def iz_korelacije(op, cilj, lo, hi):
     """Return parameter and saturation status for a target Spearman coefficient.
 
+    The monotonicity needed by brentq is checked on a diagnostic grid.
     A target outside the admissible family subrange is clipped to the closest
-    endpoint, but that event is explicitly returned to the caller.
+    endpoint and explicitly labelled as saturated.
     """
-    a, b = float(rho(op, lo)), float(rho(op, hi))
-    if not np.isfinite([a, b, cilj]).all():
+    grid = np.linspace(float(lo), float(hi), 65)
+    values = np.asarray([rho(op, z) for z in grid], dtype=float)
+    if not np.isfinite(values).all() or not np.isfinite(cilj):
         raise ValueError("Spearman calibration received non-finite values.")
+    if np.any(np.diff(values) > 1e-8):
+        raise ValueError("Spearman coefficient is not non-increasing on calibration grid.")
+    a, b = float(values[0]), float(values[-1])
     if cilj >= a:
         return float(lo), "gornja_korelaciona_granica"
     if cilj <= b:
@@ -78,6 +83,9 @@ def iz_korelacije(op, cilj, lo, hi):
 def podela(seme):
     d = load_wine()
     return train_test_split(d.data, test_size=0.3, random_state=seme, stratify=d.target)
+
+FEATURE_NAMES = tuple(load_wine().feature_names)
+
 
 def trojke(seme, return_details=False):
     tr, te = podela(seme)
@@ -140,9 +148,9 @@ def trojke(seme, return_details=False):
         red.append(errors)
         detail = {
             "seed": int(seme),
-            "feature_1": data_feature_name(i),
-            "feature_2": data_feature_name(j),
-            "feature_3": data_feature_name(k),
+            "feature_1": FEATURE_NAMES[i],
+            "feature_2": FEATURE_NAMES[j],
+            "feature_3": FEATURE_NAMES[k],
             "rho_mean_pairwise": rs,
             **parameters,
             **{f"mae_pp_{name}": value for name, value in errors.items()},
