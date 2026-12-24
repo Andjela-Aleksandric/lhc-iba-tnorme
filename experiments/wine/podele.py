@@ -75,6 +75,7 @@ def parovi(seme, return_details=False, grid_size=1025):
                 "parameter": parameter,
                 "parameter_type": parameter_type,
                 "mae_percentage_points": error_pp,
+                "mse_train": float(np.mean((prediction-h)**2)),
                 "n_train": int(len(tr)),
                 "n_test": int(len(te)),
             })
