@@ -114,6 +114,12 @@ def mix_WD(x, y, nu):          # (1-nu) W + nu D     na intervalu W-D
     return (1 - nu) * TL(x, y) + nu * TD(x, y)
 
 
+def _exp_tan_parameter(u):
+    """Stable monotone map (0,1)->[0,infinity], allowing endpoint under/overflow."""
+    with np.errstate(over="ignore", under="ignore", invalid="ignore"):
+        return np.exp(np.tan(np.pi * (u - 0.5)))
+
+
 # Familije: ime, funkcija, preslikavanje u in (0,1) -> parametar (monotono),
 # vrednosti parametra u krajevima, i tacke u kojima se dobijaju M, P, W, D.
 FAM = {
@@ -124,7 +130,7 @@ FAM = {
                      to_p=lambda u: u / (1 - u),                        # (0, inf)
                      special={"P": 1.0, "D": np.inf}),
     "Frank": dict(f=frank, sym="T^{F}_{\\lambda}",
-                  to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),     # (0, inf)
+                  to_p=_exp_tan_parameter,     # (0, inf)
                   special={"M": 0.0, "P": 1.0, "W": np.inf}),
     "Yager": dict(f=yager, sym="T^{Y}_{\\lambda}",
                   to_p=lambda u: np.exp(np.tan(np.pi * (u - 0.5))),
