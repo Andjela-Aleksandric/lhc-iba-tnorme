@@ -23,20 +23,39 @@ def vrednost(q, z):
     for c in reversed(q): v = v * z + c
     return v
 
-def koreni(nmax, koraka=60):
-    """r_n za n = 3..nmax. Koreni se preplicu, pa je r_{n+1} jedini koren u (0, r_n)."""
-    r, hi = {}, Fraction(2)
-    for n, q in polinomi(nmax).items():
-        if n == 2: continue
-        lo, h = Fraction(0), hi
-        for _ in range(koraka):
-            m = (lo + h) / 2
-            if vrednost(q, m) >= 0: lo = m
-            else: h = m
-        r[n] = float((lo + h) / 2); hi = h
-    return r
+def koreni_intervali(nmax, koraka=80):
+    """Racionalni intervali koji izoluju znak-promenu za svaki racunati koren.
 
-R = koreni(13)
+    Za svaki n>=3 vraca (a,b) sa Q_n(a)>=0 i Q_n(b)<0.
+    Ovaj postupak sertifikuje postojanje korena u intervalu, ali ne dokazuje
+    jedinstvenost korena niti da je izolovani koren prvi pozitivan bez
+    zasebnog argumenta interlacing-a / lokacije svih pozitivnih korena.
+    """
+    intervals, hi = {}, Fraction(2)
+    for n, q in polinomi(nmax).items():
+        if n == 2:
+            continue
+        lo, upper = Fraction(0), hi
+        for _ in range(koraka):
+            mid = (lo + upper) / 2
+            if vrednost(q, mid) >= 0:
+                lo = mid
+            else:
+                upper = mid
+        intervals[n] = (lo, upper)
+        # Sledeci koren se izoluje u intervalu [0, gornja granica prethodnog].
+        hi = upper
+    return intervals
+
+
+R_INTERVALI = koreni_intervali(13)
+R = {n: float((a+b)/2) for n, (a,b) in R_INTERVALI.items()}
+
+
+def koreni(nmax, koraka=80):
+    """Kompatibilni decimalni prikaz sredina racionalnih izolacionih intervala."""
+    intervals = koreni_intervali(nmax, koraka)
+    return {n: float((a+b)/2) for n, (a,b) in intervals.items()}
 
 def parametar(fam, n):
     """(parametar na granici, osnov) ili (None, "samo M"); osnov je "dokaz" ili "dokaz neophodnosti".
@@ -57,6 +76,20 @@ def parametar(fam, n):
     raise KeyError(fam)
 
 if __name__ == "__main__":
-    d = pd.DataFrame([dict(n=n, frank_s=1 + R[n], hamacher_p=1 + R[n + 1], schweizer_sklar_p=1 / (n - 1)) for n in range(3, 13)])
-    d.to_csv(Path(__file__).resolve().parent / "granice.csv", index=False, float_format="%.12g")
+    rows = []
+    for n in range(3, 13):
+        rlo, rhi = R_INTERVALI[n]
+        hlo, hhi = R_INTERVALI[n+1]
+        rows.append(dict(
+            n=n,
+            frank_s=1 + R[n],
+            frank_r_lower=str(rlo),
+            frank_r_upper=str(rhi),
+            hamacher_p=1 + R[n+1],
+            hamacher_r_lower=str(hlo),
+            hamacher_r_upper=str(hhi),
+            schweizer_sklar_p=1 / (n-1),
+        ))
+    d = pd.DataFrame(rows)
+    d.to_csv(Path(__file__).resolve().parent / "granice.csv", index=False, float_format="%.15g")
     print(d.to_string(index=False))
