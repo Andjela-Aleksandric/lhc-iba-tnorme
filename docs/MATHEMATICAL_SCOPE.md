@@ -220,4 +220,4 @@ Racunarski su sertifikovani:
 3. ponovljivost 40 stratifikovanih holdout podela kada se zavrsi puni workflow;
 4. stabilnost izabranih fit-parametara pri rafiniranju deklarisane mreze, u meri koju pokazuju sacuvani rezultati.
 
-Frank/Hamacher karakterizacije i pragovi ostalih familija ostaju van skupa potpunih teorema dok se ne dopune analitickim dokazima. To ogranicenje treba zadrzati i u prezentaciji i u abstract-u.
+Frank i Hamacher granice sada imaju analiticki izvod preko n-monotonosti generatora i interlacing svojstva Eulerovih polinoma; Sturm-ovi intervali daju tacne racunarske vrednosti korena za dimenzije izracunate u tabeli. Pragovi Yager, Dombi, Aczél–Alsina, Sugeno–Weber, Mayor–Torrens i interpolacionih osnova ostaju kandidati tamo gde nije dodat potpun dokaz. To razgranicenje treba zadrzati i u prezentaciji i u abstract-u.
