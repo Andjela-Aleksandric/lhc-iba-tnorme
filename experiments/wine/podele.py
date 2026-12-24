@@ -22,17 +22,9 @@ from scipy.stats import spearmanr
 from experiments.wine import run as W
 from experiments.wine.trojke import podela, trojke
 
+FEATURE_NAMES = tuple(W.load_wine().feature_names)
+
 OUT = Path(__file__).resolve().parent
-
-
-def _param_value(name, coordinate):
-    if name.startswith("Frank_"):
-        return float(np.exp(coordinate)), "Frank_s"
-    if name.startswith("SS_"):
-        return float(coordinate), "Schweizer-Sklar_p"
-    if name.startswith("LHC_"):
-        return float(coordinate), "LHC_lambda"
-    return np.nan, "none"
 
 
 def parovi(seme, return_details=False):
@@ -44,8 +36,8 @@ def parovi(seme, return_details=False):
         target = counts / len(te)
         rho = float(spearmanr(tr[:, i], tr[:, j]).statistic)
         group = "poz" if rho >= 0 else "neg"
-        feature_i = str(W.load_wine().feature_names[i])
-        feature_j = str(W.load_wine().feature_names[j])
+        feature_i = FEATURE_NAMES[i]
+        feature_j = FEATURE_NAMES[j]
 
         models = [("proizvod", np.nan, x*y, "none")]
         if rho >= 0:
