@@ -79,8 +79,9 @@ Q_2(z)=1
 Q_(k+1)(z) = [1-(k-1)z]Q_k(z) + z(1+z)Q'_k(z).
 ```
 
-Koeficijenti se racunaju nad celim brojevima, a vrednovanje i polovljenje korena
-koriste racionalnu aritmetiku (`Fraction`). Ipak, funkcija `koreni` vraca float,
+Koeficijenti, racunanje Sturmovog niza, brojanje korena i izolacioni intervali
+koriste racionalnu aritmetiku (`Fraction`). Sturmov teorem u kodu proverava da je
+u intervalu od nule do gornjeg kraja tacno jedan pozitivan koren. Ipak, funkcija `koreni` vraca float,
 pa CSV decimale nisu egzaktni koreni. Za proverljiv numericki sertifikat treba sacuvati
 racionalne intervale [a,b] sa dokazanim suprotnim znacima na krajevima, uz poseban
 argument jedinstvenosti korena u tom intervalu.
