@@ -28,3 +28,17 @@ jobs:
         run: python -m experiments.wine.run
       - name: Run Wine triad experiment smoke test
         run: python -m experiments.wine.trojke
+      - name: Upload regenerated scientific outputs
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reproducible-results-python312
+          if-no-files-found: error
+          path: |
+            granice.csv
+            experiments/wine/pairs.csv
+            experiments/wine/events.csv
+            experiments/wine/summary.csv
+            experiments/wine/cena_dopustivosti.csv
+            experiments/wine/trojke.csv
+            experiments/wine/trojke_detaljno_seed2026.csv
