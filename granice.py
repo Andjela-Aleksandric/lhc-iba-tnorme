@@ -7,7 +7,7 @@ Formule koje ovaj modul kodira:
 
 Racunska konstrukcija je uparena sa analitickim izvodom u
 docs/MATHEMATICAL_SCOPE.md. Frank/Hamacher granice slede iz n-monotonosti
-generatora i interlacing svojstva Eulerovih polinoma; Sturm-ov niz zatim tacno
+generatora i interlacing svojstva Eulerijanskih polinoma; Sturm-ov niz zatim tacno
 izoluje prvi pozitivan koren za dimenzije izracunate u ovom modulu.
 
 Racionalno polovljenje daje interval [a,b] sa Q_n(a)>=0 i Q_n(b)<0.
