@@ -2,7 +2,10 @@
 import numpy as np
 import pytest
 
-from n_arno import (atoms, nary_lhc, nary_lhc_atoms_closed_form,\n                    nary_assoc, nary_pw, nary_wd)
+from n_arno import (
+    atoms, nary_lhc, nary_lhc_atoms_closed_form,
+    nary_assoc, nary_pw, nary_wd,
+)
 
 
 def explicit_lhc_atom(X, mask, lam):
