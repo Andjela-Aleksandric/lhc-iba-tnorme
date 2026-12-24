@@ -39,3 +39,10 @@ def test_pair_calibration_rejects_out_of_range_target():
     operator = lambda u, v, z: (1-z)*np.minimum(u, v) + z*u*v
     with pytest.raises(ValueError):
         rank_parameter(operator, -0.2, (0.0, 1.0))
+
+
+
+def test_pair_calibration_rejects_non_monotone_or_wrong_direction_rho_map():
+    operator = lambda u, v, z: np.minimum(u, v) + 0.01*z
+    with pytest.raises(ValueError, match="non-increasing"):
+        rank_parameter(operator, 0.35, (0.0, 1.0))
