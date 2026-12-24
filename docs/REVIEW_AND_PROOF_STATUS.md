@@ -24,7 +24,7 @@ Ovo je tacna algebarska ekvivalencija.
 
 ## 2. UGCD tabela
 
-Prema definicijama operatora i enumeraciji u `tests/test_kod.py`:
+Prema centralizovanim definicijama u `ugcd.py` i enumeraciji u `tests/test_kod.py`:
 
 - komutativnost: 17/17;
 - asocijativnost: 6/17 — CC, CP, C, D, DP, DD;
@@ -36,7 +36,7 @@ Prema definicijama operatora i enumeraciji u `tests/test_kod.py`:
 Ispravka: za drasticnu t-normu CC vazi CC(x,1)=x, pa CC zadovoljava neutralni element 1.
 CC ne zadovoljava nenegativnost atoma za sve parove.
 
-Postojeci test `test_ugcd_tabela` je enumeracija na konacnoj mrezi racionalnih tacaka
+Test `test_ugcd_tabela` je enumeracija na konacnoj mrezi racionalnih tacaka
 sa korakom 1/16. To je regression test, ali samo po sebi nije dokaz univerzalnih
 svojstava na celom kontinuiranom domenu. Za naucnu tvrdnju treba prikazati analiticko
 obrazlozenje za svaki operator.
