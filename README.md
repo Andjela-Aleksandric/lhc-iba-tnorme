@@ -27,6 +27,10 @@ Njihova nenegativnost ekvivalentna je Frešeovim granicama
 
 `max(0, x+y-1) <= T(x,y) <= min(x,y)`.
 
+`ugcd.py` sadrzi ponovljive definicije svih 17 analiziranih UGCD operatora. Parametri
+HC, TC i HHC koji se koriste u studiji fiksirani su u modulu i dokumentovani u njegovom
+docstring-u.
+
 Direktna n-arna LHC konstrukcija u `n_arno.py` je
 
 `H_n(x) = (1-lambda) min_i x_i + lambda prod_i x_i`.
