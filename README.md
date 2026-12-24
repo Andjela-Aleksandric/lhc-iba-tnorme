@@ -115,7 +115,10 @@ rezultate, kalibracione parametre i `podele_metadata.json`; zato se agregati mog
 nezavisno ponovo izracunati, a ne samo preuzeti kao gotov CSV.
 
 Workflow `.github/workflows/tests.yml` automatski pokrece pytest, regenerise tabelu
-parametarskih granica i izvrsava Wine parni i trojni eksperiment za seed 2026.
+parametarskih granica i izvrsava Wine eksperimente i smoke test dve ponovljene podele.
+Puni ponovljeni eksperiment pokrece se u GitHub Actions kroz workflow
+`.github/workflows/full-repeated-wine-validation.yml` (Actions → Full repeated Wine validation
+→ Run workflow; podrazumevano 40 seed-ova).
 Eksperimente pokretati u cistom okruzenju. Rezultate navoditi zajedno sa verzijama
 Python-a i biblioteka, random seed vrednostima i Git commit SHA.
 
