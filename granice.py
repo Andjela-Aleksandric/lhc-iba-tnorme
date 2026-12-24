@@ -30,27 +30,118 @@ def vrednost(q, z):
     for c in reversed(q): v = v * z + c
     return v
 
-def koreni_intervali(nmax, koraka=60):
-    """Racionalni intervali koji izoluju znak-promenu za svaki racunati koren.
+def _trim(poly):
+    poly = list(poly)
+    while len(poly) > 1 and poly[-1] == 0:
+        poly.pop()
+    return poly
 
-    Za svaki n>=3 vraca (a,b) sa Q_n(a)>=0 i Q_n(b)<0.
-    Ovaj postupak sertifikuje postojanje korena u intervalu, ali ne dokazuje
-    jedinstvenost korena niti da je izolovani koren prvi pozitivan bez
-    zasebnog argumenta interlacing-a / lokacije svih pozitivnih korena.
+
+def _derivative(poly):
+    if len(poly) <= 1:
+        return [Fraction(0)]
+    return _trim([Fraction(i) * poly[i] for i in range(1, len(poly))])
+
+
+def _remainder(dividend, divisor):
+    """Exact polynomial remainder; coefficient order is increasing degree."""
+    rem = _trim(dividend)
+    divisor = _trim(divisor)
+    if divisor == [0]:
+        raise ZeroDivisionError("Polynomial division by zero.")
+    while rem != [0] and len(rem) >= len(divisor):
+        factor = rem[-1] / divisor[-1]
+        shift = len(rem) - len(divisor)
+        for i, coefficient in enumerate(divisor):
+            rem[shift+i] -= factor * coefficient
+        rem = _trim(rem)
+    return rem
+
+
+def sturm_sequence(poly):
+    """Build an exact Sturm sequence over rational coefficients."""
+    p0 = _trim([Fraction(x) for x in poly])
+    p1 = _derivative(p0)
+    if p1 == [0]:
+        return [p0]
+    sequence = [p0, p1]
+    while True:
+        rem = _remainder(sequence[-2], sequence[-1])
+        if rem == [0]:
+            break
+        sequence.append([-x for x in rem])
+    return sequence
+
+
+def _sign_variations_at(sequence, x):
+    signs = []
+    for poly in sequence:
+        value = vrednost(poly, x)
+        if value > 0:
+            signs.append(1)
+        elif value < 0:
+            signs.append(-1)
+    return sum(left != right for left, right in zip(signs, signs[1:]))
+
+
+def sturm_root_count(poly, left, right):
+    """Exact number of distinct real roots in (left,right), endpoints not roots."""
+    left, right = Fraction(left), Fraction(right)
+    if not left < right:
+        raise ValueError("Require left < right.")
+    if vrednost(poly, left) == 0 or vrednost(poly, right) == 0:
+        raise ValueError("Sturm interval endpoints must not be roots.")
+    sequence = sturm_sequence(poly)
+    return (_sign_variations_at(sequence, left)
+            - _sign_variations_at(sequence, right))
+
+
+def koreni_intervali(nmax, koraka=60):
+    """Rational isolating intervals, certified by exact Sturm root counts.
+
+    For each n>=3 returns (a,b) with Q_n(a)>0, Q_n(b)<0 and exactly
+    one root of Q_n in (0,b); hence the isolated root is the first positive root.
+    All polynomial arithmetic and endpoint evaluations use Fraction.
     """
     intervals, hi = {}, Fraction(2)
     for n, q in polinomi(nmax).items():
         if n == 2:
             continue
         lo, upper = Fraction(0), hi
+        exact_root = None
         for _ in range(koraka):
             mid = (lo + upper) / 2
-            if vrednost(q, mid) >= 0:
+            value = vrednost(q, mid)
+            if value == 0:
+                exact_root = mid
+                break
+            if value > 0:
                 lo = mid
             else:
                 upper = mid
+
+        if exact_root is not None:
+            delta = Fraction(1, 2**(koraka+1))
+            lower = exact_root - delta
+            upper = exact_root + delta
+            while (lower <= lo or upper >= hi
+                   or vrednost(q, lower) <= 0
+                   or vrednost(q, upper) >= 0):
+                delta /= 2
+                lower = exact_root - delta
+                upper = exact_root + delta
+            lo = lower
+
+        if not (vrednost(q, lo) > 0 and vrednost(q, upper) < 0):
+            raise ArithmeticError(f"Could not isolate the sign-changing root for Q_{n}.")
+
+        # Sturm's theorem certifies that there is exactly one positive root up to upper.
+        if sturm_root_count(q, Fraction(0), upper) != 1:
+            raise ArithmeticError(f"Q_{n} does not have exactly one positive root in (0,b).")
+        if sturm_root_count(q, lo, upper) != 1:
+            raise ArithmeticError(f"Root interval for Q_{n} is not isolating.")
+
         intervals[n] = (lo, upper)
-        # Sledeci koren se izoluje u intervalu [0, gornja granica prethodnog].
         hi = upper
     return intervals
 
