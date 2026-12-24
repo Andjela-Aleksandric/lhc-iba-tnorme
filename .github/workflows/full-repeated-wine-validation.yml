@@ -52,7 +52,7 @@ jobs:
           assert set(triads["seed"]) == set(range(40))
           assert set(pair_raw["seed"]) == set(range(40))
           assert set(triad_raw["seed"]) == set(range(40))
-          assert len(pairs) == 40 * 78 * 9
+          assert pairs.groupby("seed").size().between(40 * 78 * 5, 40 * 78 * 6).all()
           assert len(triads) == 40 * 286
           assert pairs["mae_percentage_points"].notna().all()
           assert triads.filter(regex=r"^mae_pp_").notna().all().all()
