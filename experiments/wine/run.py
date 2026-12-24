@@ -31,18 +31,64 @@ def thresholds(train, test, i, j):
 
 
 def rank_parameter(operator, target, bounds):
+    """Calibrate parameter to Spearman rho, rejecting targets outside the family range."""
+    lo, hi = map(float, bounds)
+
     def residual(z):
-        return 12 * np.sum(AREA * operator(U, V, z)) - 3 - target
-    return brentq(residual, *bounds)
+        return float(12 * np.sum(AREA * operator(U, V, z)) - 3 - target)
+
+    f_lo, f_hi = residual(lo), residual(hi)
+    if not np.isfinite([f_lo, f_hi]).all():
+        raise ValueError("Non-finite endpoint in Spearman calibration.")
+    tol = 1e-10
+    if abs(f_lo) <= tol:
+        return lo
+    if abs(f_hi) <= tol:
+        return hi
+    if f_lo * f_hi > 0:
+        rho_lo, rho_hi = f_lo + target, f_hi + target
+        raise ValueError(
+            f"Target Spearman rho={target:.8g} is outside the calibrated range "
+            f"[{min(rho_lo, rho_hi):.8g}, {max(rho_lo, rho_hi):.8g}]."
+        )
+    return brentq(residual, lo, hi, xtol=1e-11, rtol=1e-11)
 
 
-def best_parameter(operator, x, y, observed, bounds):
+def best_parameter(operator, x, y, observed, bounds, grid_size=513):
+    """Grid-assisted bounded optimization; does not assume a unimodal loss."""
+    lo, hi = map(float, bounds)
+    if not lo < hi:
+        raise ValueError("Parameter bounds must satisfy lo < hi.")
+    x = np.asarray(x, dtype=float)
+    y = np.asarray(y, dtype=float)
+    observed = np.asarray(observed, dtype=float)
+    if x.shape != y.shape or x.shape != observed.shape:
+        raise ValueError("x, y and observed must have identical shapes.")
+
     def loss(z):
-        return np.mean((operator(x, y, z) - observed) ** 2)
-    result = minimize_scalar(loss, bounds=bounds, method="bounded")
-    if not result.success:
-        raise RuntimeError(result.message)
-    return min([*bounds, result.x], key=loss)
+        prediction = np.asarray(operator(x, y, z), dtype=float)
+        if prediction.shape != observed.shape or not np.all(np.isfinite(prediction)):
+            return np.inf
+        value = float(np.mean((prediction - observed) ** 2))
+        return value if np.isfinite(value) else np.inf
+
+    grid = np.linspace(lo, hi, int(grid_size))
+    values = np.asarray([loss(z) for z in grid])
+    if not np.isfinite(values).any():
+        raise RuntimeError("Loss is non-finite over the entire parameter grid.")
+
+    candidates = [(float(values[0]), lo), (float(values[-1]), hi)]
+    local_minima = [i for i in range(1, len(grid)-1)
+                    if values[i] <= values[i-1] and values[i] <= values[i+1]]
+    for i in local_minima:
+        result = minimize_scalar(
+            loss, bounds=(float(grid[i-1]), float(grid[i+1])),
+            method="bounded", options={"xatol": 1e-10}
+        )
+        if result.success and np.isfinite(result.fun):
+            candidates.append((float(result.fun), float(result.x)))
+        candidates.append((float(values[i]), float(grid[i])))
+    return min(candidates, key=lambda item: (item[0], item[1]))[1]
 
 
 def frank_log(x, y, z):
