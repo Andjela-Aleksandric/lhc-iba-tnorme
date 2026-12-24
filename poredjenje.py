@@ -12,14 +12,28 @@ from tnorme import *
 OVDE = Path(__file__).resolve().parent
 
 def postavi_mrezu(G=1000):
-    """Mreza G x G sredisnjih tacaka za integral V."""
-    global GX, GY
-    g = (np.arange(G) + 0.5) / G
-    GX, GY = (z.ravel() for z in np.meshgrid(g, g))
+    """Symmetry-adapted Gauss-Legendre quadrature on 0 <= x <= y <= 1.
+
+    For symmetric operators, the square integral is twice the integral over
+    the triangle x<=y. The map y=x+(1-x)s has Jacobian (1-x), moving the
+    diagonal kink of minimum-based operators to the boundary.
+    """
+    global GX, GY, GW
+    nodes, weights = np.polynomial.legendre.leggauss(int(G))
+    g = (nodes + 1.0) / 2.0
+    w = weights / 2.0
+    X, S = np.meshgrid(g, g, indexing="ij")
+    Y = X + (1.0-X)*S
+    W = 2.0 * np.outer(w, w) * (1.0-X)
+    GX, GY, GW = X.ravel(), Y.ravel(), W.ravel()
 
 postavi_mrezu()
 
-def V(f, p):  return float(np.mean(f(GX, GY, p)))
+def V(f, p):
+    values = np.asarray(f(GX, GY, p), dtype=float)
+    if values.shape != GX.shape or not np.all(np.isfinite(values)):
+        raise ValueError("Operator returned invalid values during integration.")
+    return float(np.dot(GW, values))
 def andness(f, p): return 2.0 - 3.0 * V(f, p)
 
 N = 1_000_000                              # broj agregacija po vrednosti parametra

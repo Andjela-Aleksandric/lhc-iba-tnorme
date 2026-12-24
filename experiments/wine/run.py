@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import brentq, minimize_scalar
+from scipy.optimize import brentq
 from scipy.stats import spearmanr
 from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
@@ -12,9 +12,14 @@ from tnorme import frank, lhc, schweizer_sklar
 
 OUT = Path(__file__).resolve().parent
 LEVELS = (0.25, 0.50, 0.75)
+# Symmetry reduces the square integral to twice the triangle 0 <= u <= v <= 1.
+# The map v = u + (1-u)s removes the min-copula kink from the integration interior.
 nodes, weights = np.polynomial.legendre.leggauss(64)
-U, V = np.meshgrid((nodes + 1) / 2, (nodes + 1) / 2)
-AREA = np.outer(weights, weights) / 4
+unit_nodes = (nodes + 1) / 2
+unit_weights = weights / 2
+U, S = np.meshgrid(unit_nodes, unit_nodes, indexing="ij")
+V = U + (1.0-U)*S
+AREA = 2.0 * np.outer(unit_weights, unit_weights) * (1.0-U)
 
 
 def thresholds(train, test, i, j):
@@ -31,18 +36,68 @@ def thresholds(train, test, i, j):
 
 
 def rank_parameter(operator, target, bounds):
-    def residual(z):
-        return 12 * np.sum(AREA * operator(U, V, z)) - 3 - target
-    return brentq(residual, *bounds)
+    """Calibrate to Spearman rho after checking range and sampled monotonicity."""
+    lo, hi = map(float, bounds)
+    if not lo < hi or not np.isfinite([lo, hi, target]).all():
+        raise ValueError("Invalid parameter interval or Spearman target.")
+
+    def rho_at(z):
+        return float(12 * np.sum(AREA * operator(U, V, z)) - 3)
+
+    grid = np.linspace(lo, hi, 65)
+    rho_grid = np.asarray([rho_at(z) for z in grid], dtype=float)
+    if not np.all(np.isfinite(rho_grid)):
+        raise ValueError("Non-finite value in Spearman calibration grid.")
+    if np.any(np.diff(rho_grid) > 1e-8):
+        raise ValueError("Spearman coefficient is not non-increasing on calibration grid.")
+
+    rho_lo, rho_hi = float(rho_grid[0]), float(rho_grid[-1])
+    tol = 1e-10
+    if abs(rho_lo-target) <= tol:
+        return lo
+    if abs(rho_hi-target) <= tol:
+        return hi
+    if target > rho_lo + tol or target < rho_hi - tol:
+        raise ValueError(
+            f"Target Spearman rho={target:.8g} is outside the calibrated range "
+            f"[{min(rho_lo, rho_hi):.8g}, {max(rho_lo, rho_hi):.8g}]."
+        )
+    return brentq(lambda z: rho_at(z)-target, lo, hi, xtol=1e-11, rtol=1e-11)
 
 
-def best_parameter(operator, x, y, observed, bounds):
-    def loss(z):
-        return np.mean((operator(x, y, z) - observed) ** 2)
-    result = minimize_scalar(loss, bounds=bounds, method="bounded")
-    if not result.success:
-        raise RuntimeError(result.message)
-    return min([*bounds, result.x], key=loss)
+def best_parameter(operator, x, y, observed, bounds, grid_size=1025):
+    """Find the exact minimizer on a declared finite parameter grid.
+
+    This is a global minimum over the grid, not a certificate for the continuous
+    parameter interval. The grid and its resolution are recorded with the results.
+    """
+    lo, hi = map(float, bounds)
+    if not lo < hi or int(grid_size) < 2:
+        raise ValueError("Require lo < hi and grid_size >= 2.")
+    x = np.asarray(x, dtype=float)
+    y = np.asarray(y, dtype=float)
+    observed = np.asarray(observed, dtype=float)
+    if x.shape != y.shape or x.shape != observed.shape:
+        raise ValueError("x, y and observed must have identical shapes.")
+    if not np.all(np.isfinite(x)) or not np.all(np.isfinite(y)) or not np.all(np.isfinite(observed)):
+        raise ValueError("Calibration arrays must be finite.")
+
+    grid = np.unique(np.concatenate([
+        np.linspace(lo, hi, int(grid_size), dtype=float),
+        np.linspace(max(lo, -4.0), min(hi, 4.0), int(grid_size), dtype=float),
+        np.asarray([lo, hi, 0.0]),
+    ]))
+    grid = grid[(grid >= lo) & (grid <= hi)]
+    predictions = np.asarray([operator(x, y, z) for z in grid], dtype=float)
+    if predictions.shape != (len(grid),) + observed.shape:
+        raise ValueError("Operator returned an unexpected shape during grid fitting.")
+    if not np.all(np.isfinite(predictions)):
+        raise ValueError("Operator returned non-finite predictions during grid fitting.")
+    losses = np.mean((predictions-observed[None, :])**2, axis=1)
+    if not np.all(np.isfinite(losses)):
+        raise ValueError("Non-finite loss encountered during grid fitting.")
+    # np.argmin deterministically chooses the first (smallest) parameter on ties.
+    return float(grid[int(np.argmin(losses))])
 
 
 def frank_log(x, y, z):

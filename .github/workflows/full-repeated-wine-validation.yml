@@ -1,0 +1,70 @@
+name: full-repeated-wine-validation
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: full-wine-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  repeated-holdout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      PYTHONHASHSEED: "0"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install the project dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run all 40 stratified holdout splits
+        run: python -m experiments.wine.podele 40
+      - name: Check that all seeds and detailed records are present
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          import pandas as pd
+
+          root = Path("experiments/wine")
+          metadata = json.loads((root / "podele_metadata.json").read_text())
+          assert metadata["n_splits"] == 40
+          assert metadata["seeds"] == list(range(40))
+          assert len(metadata["dataset_sha256_data_then_target"]) == 64
+          pairs = pd.read_csv(root / "podele_parovi_detaljno.csv")
+          triads = pd.read_csv(root / "podele_trojke_detaljno.csv")
+          pair_raw = pd.read_csv(root / "podele_parovi_sirovo.csv")
+          triad_raw = pd.read_csv(root / "podele_trojke_sirovo.csv")
+          assert set(pairs["seed"]) == set(range(40))
+          assert set(triads["seed"]) == set(range(40))
+          assert set(pair_raw["seed"]) == set(range(40))
+          assert set(triad_raw["seed"]) == set(range(40))
+          assert pairs.groupby("seed").size().between(40 * 78 * 5, 40 * 78 * 6).all()
+          assert len(triads) == 40 * 286
+          assert pairs["mae_percentage_points"].notna().all()
+          assert triads.filter(regex=r"^mae_pp_").notna().all().all()
+          print("Verified 40 seeds, 3,120 pairs, 11,440 triads and complete raw outputs.")
+          PY
+      - name: Upload the complete reproducibility package
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wine-repeated-holdout-40-seeds
+          if-no-files-found: error
+          path: |
+            experiments/wine/podele.csv
+            experiments/wine/podele_parovi_sirovo.csv
+            experiments/wine/podele_trojke_sirovo.csv
+            experiments/wine/podele_parovi_detaljno.csv
+            experiments/wine/podele_trojke_detaljno.csv
+            experiments/wine/podele_metadata.json

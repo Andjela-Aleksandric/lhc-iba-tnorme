@@ -15,6 +15,7 @@ from tnorme import FAM, TM, TP, TL, TD
 from n_arno import atoms, nary_assoc, nary_lhc, nary_pw
 import poredjenje as por
 import granice
+from ugcd import UGCD
 mp.dps = 50
 RNG = np.random.default_rng(11)
 X, Y, Z = RNG.random((3, 4000))
@@ -100,19 +101,6 @@ def test_mesavina_p_w():
         assert atoms(nary_pw(t), np.array([[1-e], [1-e], [1.5*e]]))[0, 0] <= -t*t/16 + 1e-15
 
 # ----- UGCD: tabela uslova t1 do t5 -----
-R_TC = -0.7201
-def pm(r):
-    def f(x, y):
-        with np.errstate(all="ignore"):
-            v = ((x**r + y**r)/2)**(1/r)
-        return np.where((x == 0) | (y == 0), 0., v)
-    return f
-def dual(F): return lambda x, y: 1 - F(1-x, 1-y)
-cc = TD; cp = TP; c_ = TM; ar = lambda x, y: (x+y)/2
-hhc = lambda x, y: (x*y)**1.6; lh = lambda x, y: .5*TM(x, y) + .5*x*y
-hc, tc = pm(-2.), pm(R_TC); sc = lambda x, y: .5*ar(x, y) + .5*tc(x, y)
-UGCD = dict(CC=cc, HHC=hhc, CP=cp, LHC=lh, C=c_, HC=hc, TC=tc, SC=sc, A=ar, SD=dual(sc), TD=dual(tc), HD=dual(hc),
-            D=dual(c_), LHD=dual(lh), DP=dual(cp), HHD=dual(hhc), DD=dual(cc))
 OCEK = {"t1": set(UGCD), "t2": {"CC", "CP", "C", "D", "DP", "DD"}, "t3": set(UGCD),
         "t4": {"CC", "CP", "LHC", "C"}, "t5": {"CP", "LHC", "C"}}
 
@@ -141,12 +129,12 @@ def test_koreni_granica():
 def prazan(psi, n, h): return sum((-1)**j * mp.binomial(n, j) * psi(j*h) for j in range(n+1))
 
 @pytest.mark.parametrize("n", [3, 4, 5, 6])
-def test_granica_frank_ss_hamaher(n):
+def test_local_finite_difference_checks_for_frank_and_hamacher_candidates(n):
     h = mpf("1e-5")
     frank = lambda s: (lambda t: log(1 + (s-1)*exp(-t))/log(s))
     ham = lambda p: (lambda t: p/(exp(t) + p - 1))
     ss = lambda p: (lambda t: max(1 - p*t, mpf(0))**(1/p))
-    # u okolini jedinice odlucuje znak izvoda reda n
+    # Ovo je lokalna numericka provera znaka, a ne dokaz cele karakterizacije.
     for psi, g in ((lambda q: frank(1+q), mpf(KOREN[n])), (lambda q: ham(1+q), mpf(KOREN[n+1]))):
         assert prazan(psi(g*mpf("0.99")), n, h) > 0 > prazan(psi(g*mpf("1.01")), n, h)
     P = np.concatenate([RNG.random((n, 20000)), np.tile(np.linspace(.001, .999, 999), (n, 1))], 1)
@@ -160,7 +148,7 @@ def test_sugeno_veber_n3_nedopustiv_za_svako_konacno():
         x = np.array([[psi(1-h)], [psi(h)], [psi(h)]])
         assert atoms(nary_assoc(tn.sugeno_weber, l), x)[0, 0] < -1/(5*(1+l)**2)
 
-def test_jager_major_torens_n3_tacna_granica():
+def test_yager_mayor_torrens_n3_candidate_has_local_sign_change():
     l0 = np.log(2)/np.log(1.5)
     f = lambda l: atoms(nary_assoc(tn.yager, l), np.full((3, 1), 1 - .5**(1/l)))[0, 0]
     assert f(l0*1.0001) > 0 > f(l0*.9999)
