@@ -156,23 +156,44 @@ def koreni(nmax, koraka=60):
     return {n: float((a+b)/2) for n, (a,b) in intervals.items()}
 
 def parametar(fam, n):
-    """Vraca kodiranu granicnu vrednost i istorijsku oznaku porekla rezultata.
+    """Return a candidate boundary and an honest statement of its proof status.
 
-    Oznake "dokaz" i "dokaz neophodnosti" poticu iz ranije evidencije projekta;
-    one nisu masinski provereni dokaz. Pre objavljivanja je neophodno uporediti
-    svaku oznaku sa potpunim dokazom u rukopisu. Za "dokaz neophodnosti" dovoljnost
-    nije dokazana u ovom modulu.
+    A numerical root certificate is not the same thing as a proof that the
+    corresponding operator is n-increasing. Only the Schweizer–Sklar bound has
+    its analytic argument written out in docs/MATHEMATICAL_SCOPE.md.
     """
-    if fam == "Schweizer-Sklar": return 1.0 / (n - 1), "dokaz"
-    if fam == "Frank":           return (np.inf if n == 2 else 1 + R[n]), "dokaz"
-    if fam == "Hamacher":        return 1 + R[n + 1], "dokaz"
-    if fam in ("Dombi", "Aczel-Alsina"): return 1.0, "dokaz"
-    if fam == "Sugeno-Weber":    return (0.0 if n == 2 else np.inf), "dokaz"
-    if n >= 4 and fam in ("Yager", "Mayor-Torrens", "osnova"): return None, "samo M"
-    if fam == "osnova":          return {2: 1.0, 3: 0.5}[n], "dokaz"
-    if fam == "Yager":           return {2: 1.0, 3: np.log(2) / np.log(1.5)}[n], "dokaz" if n == 2 else "dokaz neophodnosti"
-    if fam == "Mayor-Torrens":   return {2: 1.0, 3: 2 / 3}[n], "dokaz" if n == 2 else "dokaz neophodnosti"
+    if n < 2:
+        raise ValueError("The number of attributes must be at least two.")
+    if fam == "Schweizer-Sklar":
+        return 1.0 / (n - 1), "analiticki_dokaz"
+    if fam == "Frank":
+        return (np.inf if n == 2 else 1 + R[n]), "izolovan_koren; karakterizacija zahteva dokaz"
+    if fam == "Hamacher":
+        return 1 + R[n + 1], "izolovan_koren; karakterizacija zahteva dokaz"
+    if fam in ("Dombi", "Aczel-Alsina"):
+        return 1.0, "kandidat; potpuni dokaz nije ukljucen"
+    if fam == "Sugeno-Weber":
+        return (0.0 if n == 2 else np.inf), "kandidat; potpuni dokaz nije ukljucen"
+    if fam == "osnova":
+        if n == 2:
+            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
+        if n == 3:
+            return 0.5, "kandidat; potpuni dokaz nije ukljucen"
+        return None, "samo M; numericki/analiticki status nije razradjen"
+    if fam == "Yager":
+        if n == 2:
+            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
+        if n == 3:
+            return np.log(2) / np.log(1.5), "lokalna numericka provera; karakterizacija nije dokazana"
+        return None, "samo M; potpuni dokaz nije ukljucen"
+    if fam == "Mayor-Torrens":
+        if n == 2:
+            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
+        if n == 3:
+            return 2 / 3, "lokalna numericka provera; karakterizacija nije dokazana"
+        return None, "samo M; potpuni dokaz nije ukljucen"
     raise KeyError(fam)
+
 
 if __name__ == "__main__":
     rows = []
