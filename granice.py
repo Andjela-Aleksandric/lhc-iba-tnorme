@@ -1,10 +1,17 @@
-"""Tacne granice parametra za koje su svi atomi nenegativni za n atributa.
+"""Parametarske granice i racionalna izolacija korena.
 
-Frank:            s <= 1 + r_n
-Hamaher:          p <= 1 + r_{n+1}     (inverzni generator je izvod Frankovog, do mnozioca)
-Svajcer-Sklar:    p <= 1 / (n - 1)
-r_n je prvi pozitivan koren polinoma Q_n: Q_2 = 1, Q_{k+1} = [1 - (k-1)z] Q_k + z(1+z) Q_k'.
-Koreni se odredjuju polovljenjem nad razlomcima, bez zaokruzivanja.
+Formule koje ovaj modul kodira:
+- Frank: s <= 1 + r_n;
+- Hamacher: p <= 1 + r_(n+1);
+- Schweizer–Sklar: p <= 1/(n-1).
+
+Ovde je implementirana racunarska konstrukcija granicnih vrednosti, a ne potpun
+matematicki dokaz karakterizacije. Dokaz dovoljnosti, neophodnosti, kao i tvrdnja
+da je izolovani koren prvi pozitivan koren, moraju biti obrazlozeni u teorijskom tekstu.
+
+Racionalno polovljenje daje interval [a,b] sa Q_n(a)>=0 i Q_n(b)<0.
+Decimalni parametar R[n] je float aproksimacija sredine tog intervala i nije
+egzaktan koren.
 """
 from fractions import Fraction
 from pathlib import Path
@@ -58,11 +65,12 @@ def koreni(nmax, koraka=60):
     return {n: float((a+b)/2) for n, (a,b) in intervals.items()}
 
 def parametar(fam, n):
-    """(parametar na granici, osnov) ili (None, "samo M"); osnov je "dokaz" ili "dokaz neophodnosti".
+    """Vraca kodiranu granicnu vrednost i istorijsku oznaku porekla rezultata.
 
-    Za n >= 4 Jager, Major-Torens i osnova dopustaju samo minimum, a Sugeno-Veber za n >= 3
-    samo proizvod. "Dokaz neophodnosti": iznad granice postoji negativan atom, a da ga ispod nema
-    provereno je numericki.
+    Oznake "dokaz" i "dokaz neophodnosti" poticu iz ranije evidencije projekta;
+    one nisu masinski provereni dokaz. Pre objavljivanja je neophodno uporediti
+    svaku oznaku sa potpunim dokazom u rukopisu. Za "dokaz neophodnosti" dovoljnost
+    nije dokazana u ovom modulu.
     """
     if fam == "Schweizer-Sklar": return 1.0 / (n - 1), "dokaz"
     if fam == "Frank":           return (np.inf if n == 2 else 1 + R[n]), "dokaz"
