@@ -144,9 +144,15 @@ def trojke(seme, return_details=False):
             z_fit = uci(lambda z: np.mean((iterated(op, z)-cilj)**2), lo, hi)
             models[name + "_kor"] = iterated(op, z_corr)
             models[name + "_trojke"] = iterated(op, z_fit)
-            parameters[name + "_parameter_corr"] = z_corr
+            parameters[name + "_calibration_coordinate_corr"] = z_corr
             parameters[name + "_corr_status"] = corr_status
-            parameters[name + "_parameter_fit"] = z_fit
+            parameters[name + "_calibration_coordinate_fit"] = z_fit
+            if name == "Frank":
+                parameters[name + "_s_corr"] = float(np.exp(z_corr))
+                parameters[name + "_s_fit"] = float(np.exp(z_fit))
+            else:
+                parameters[name + "_p_corr"] = float(z_corr)
+                parameters[name + "_p_fit"] = float(z_fit)
 
         errors = {name: float(100*np.mean(np.abs(pred-test_intersection)))
                   for name, pred in models.items()}
