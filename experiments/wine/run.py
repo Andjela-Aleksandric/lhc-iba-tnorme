@@ -77,7 +77,12 @@ def best_parameter(operator, x, y, observed, bounds, grid_size=513):
         value = float(np.mean((prediction - observed) ** 2))
         return value if np.isfinite(value) else np.inf
 
-    grid = np.linspace(lo, hi, int(grid_size))
+    grid = np.unique(np.concatenate([
+        np.linspace(lo, hi, int(grid_size)),
+        np.linspace(max(lo, -4.0), min(hi, 4.0), 129),
+        np.asarray([lo, hi, 0.0]),
+    ]))
+    grid = grid[(grid >= lo) & (grid <= hi)]
     values = np.asarray([loss(z) for z in grid])
     if not np.isfinite(values).any():
         raise RuntimeError("Loss is non-finite over the entire parameter grid.")
