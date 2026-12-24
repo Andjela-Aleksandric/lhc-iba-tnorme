@@ -156,10 +156,11 @@ a ne kao potpuna karakterizacija trodimenzionalne zavisnosti.
   ocena maksimuma, ne sertifikovana gornja granica.
 - `poredjenje.py`: integrali se sada racunaju simetrijski prilagodjenom Gauss-Legendre kvadraturom na trouglu, reda 1000; raniji CSV rezultati poređenja su legacy i moraju se regenerisati;
   potrebna je studija konvergencije na guscoj mrezi ili adaptivna kvadratura.
-- `experiments/wine/run.py`: `best_parameter` koristi bounded scalar optimizer;
-  to ne garantuje globalni minimum ako ciljna funkcija nije unimodalna.
-- `experiments/wine/trojke.py`: parametri po trojkama i saturacija na granicama nisu
-  sacuvani u izlazu; treba ih dodati radi dijagnostike kalibracije.
+- `experiments/wine/run.py`: `best_parameter` sada koristi mrezu i refiniranje svakog pronadjenog
+  lokalnog minimuma. Ovo je robusnije od jednog bounded poziva, ali nije sertifikovani globalni minimum.
+- `experiments/wine/trojke.py`: poziv sa `return_details=True` sada cuva parametre, korelacioni status
+  i MAE po trojci za seed 2026 u `trojke_detaljno_seed2026.csv`. Skripta `podele.py` jos uvek
+  agregira metrike kroz podele, pa za punu replikaciju treba prosiriti detaljno cuvanje na svaki seed.
 - `experiments/wine/podele.py`: ponovljeni holdout nije osnov za obican test znacajnosti;
   intervali pouzdanosti zahtevaju zaseban dizajn i bootstrap na nivou opažanja.
 
