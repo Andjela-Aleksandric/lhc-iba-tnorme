@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 
-from n_arno import atoms, nary_lhc, nary_lhc_atoms_closed_form
+from n_arno import (atoms, nary_lhc, nary_lhc_atoms_closed_form,\n                    nary_assoc, nary_pw, nary_wd)
 
 
 def explicit_lhc_atom(X, mask, lam):
@@ -55,3 +55,28 @@ def test_nary_lhc_rejects_invalid_parameter(bad):
 def test_atoms_reject_invalid_input(bad):
     with pytest.raises(ValueError):
         atoms(nary_lhc(0.5), bad)
+
+
+
+@pytest.mark.parametrize("operator", [
+    nary_lhc(0.5),
+    nary_pw(0.5),
+    nary_wd(0.5),
+    nary_assoc(lambda x, y, p: x*y, None),
+])
+@pytest.mark.parametrize("bad", [
+    np.array([0.2, 0.3]),
+    np.array([[0.2, np.nan]]),
+    np.array([[-0.01], [0.5]]),
+    np.array([[0.2], [1.01]]),
+])
+def test_all_public_nary_operators_reject_invalid_input(operator, bad):
+    with pytest.raises(ValueError):
+        operator(bad)
+
+
+@pytest.mark.parametrize("factory", [nary_pw, nary_wd])
+@pytest.mark.parametrize("bad", [-1.0, 1.00001, np.nan, np.inf, -np.inf])
+def test_other_direct_nary_mixtures_reject_invalid_parameters(factory, bad):
+    with pytest.raises(ValueError):
+        factory(bad)
