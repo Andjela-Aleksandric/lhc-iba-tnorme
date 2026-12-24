@@ -102,6 +102,40 @@ def atoms(Tn, X):
     return I
 
 
+def nary_lhc_atoms_closed_form(X, lam):
+    """Closed form of every atom of the direct n-ary LHC.
+
+    Independent of the Mobius-inversion implementation in atoms().
+    Row m corresponds to the subset encoded by the bits of integer m.
+    """
+    X = np.asarray(X, dtype=float)
+    if X.ndim != 2 or X.shape[0] < 1 or X.shape[1] < 1:
+        raise ValueError("X mora biti neprazna matrica oblika (n, N).")
+    if not np.all(np.isfinite(X)) or np.any((X < 0.0) | (X > 1.0)):
+        raise ValueError("Sve koordinate X moraju biti konacne i u [0, 1].")
+    if not np.isscalar(lam) or not np.isfinite(lam) or not 0.0 <= lam <= 1.0:
+        raise ValueError("lam mora biti konacan skalar iz [0, 1].")
+    lam = float(lam)
+    n, N = X.shape
+    result = np.empty((2**n, N), dtype=float)
+    for mask in range(2**n):
+        selected = [i for i in range(n) if (mask >> i) & 1]
+        complement = [i for i in range(n) if not ((mask >> i) & 1)]
+        if selected:
+            min_selected = X[selected].min(axis=0)
+            product_selected = X[selected].prod(axis=0)
+        else:
+            min_selected = np.ones(N)
+            product_selected = np.ones(N)
+        if complement:
+            max_complement = X[complement].max(axis=0)
+            product_complement = (1.0-X[complement]).prod(axis=0)
+        else:
+            max_complement = np.zeros(N)
+            product_complement = np.ones(N)
+        result[mask] = ((1.0-lam) * np.maximum(min_selected-max_complement, 0.0)
+                        + lam * product_selected*product_complement)
+    return result
 def points(n, N, rng):
     X = rng.random((n, N))
     d = np.tile(np.linspace(0.01, 0.99, 99), (n, 1))
