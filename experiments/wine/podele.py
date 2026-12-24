@@ -112,12 +112,44 @@ if __name__ == "__main__":
     pair_means.index = pd.Index(seeds, name="seed")
     triad_means.index = pd.Index(seeds, name="seed")
 
-    # Preserve raw per-seed metrics; the summary alone is not sufficient for reanalysis.
-    pair_means.to_csv(OUT / "podele_parovi_sirovo.csv", float_format="%.10g")
-    triad_means.to_csv(OUT / "podele_trojke_sirovo.csv", float_format="%.10g")
-
+    # Preserve detailed records and tidy per-seed aggregates. This avoids CSVs
+    # with pandas MultiIndex header rows, which are awkward to re-read reliably.
     pair_details = pd.concat([item[2] for item in results], ignore_index=True)
     triad_details = pd.concat([item[3] for item in results], ignore_index=True)
+
+    pair_raw = (
+        pair_details.groupby(
+            ["seed", "correlation_group", "model"], as_index=False
+        )
+        .agg(
+            mae_percentage_points=("mae_percentage_points", "mean"),
+            n_pairs=("feature_1", "size"),
+        )
+        .sort_values(["seed", "correlation_group", "model"])
+    )
+    triad_value_columns = [
+        column for column in triad_details.columns if column.startswith("mae_pp_")
+    ]
+    triad_raw = (
+        triad_details.melt(
+            id_vars=["seed", "feature_1", "feature_2", "feature_3"],
+            value_vars=triad_value_columns,
+            var_name="metric",
+            value_name="mae_percentage_points",
+        )
+        .assign(model=lambda frame: frame["metric"].str.removeprefix("mae_pp_"))
+        .groupby(["seed", "model"], as_index=False)
+        .agg(
+            mae_percentage_points=("mae_percentage_points", "mean"),
+            n_triads=("feature_1", "size"),
+        )
+        .sort_values(["seed", "model"])
+    )
+
+    pair_raw.to_csv(OUT / "podele_parovi_sirovo.csv", index=False,
+                    float_format="%.10g")
+    triad_raw.to_csv(OUT / "podele_trojke_sirovo.csv", index=False,
+                     float_format="%.10g")
     pair_details.to_csv(OUT / "podele_parovi_detaljno.csv", index=False,
                         float_format="%.10g")
     triad_details.to_csv(OUT / "podele_trojke_detaljno.csv", index=False,
