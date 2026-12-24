@@ -8,7 +8,7 @@ from pathlib import Path
 from itertools import combinations, product
 import numpy as np
 import pandas as pd
-from scipy.optimize import brentq, minimize_scalar
+from scipy.optimize import brentq
 from scipy.stats import spearmanr
 from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
@@ -30,38 +30,26 @@ S = schweizer_sklar
 def lhc2(u, v, l): return (1 - l) * np.minimum(u, v) + l * u * v
 def rho(op, z): return 12 * np.sum(AREA * op(U, V, z)) - 3
 
-def uci(loss, lo, hi, grid_size=513):
-    """Grid-assisted one-dimensional minimization; avoids a unimodality assumption."""
+def uci(loss, lo, hi, grid_size=2049):
+    """Return the global minimum on a declared finite parameter grid.
+
+    The result is exact for the evaluated grid only; it is not presented as a
+    certified minimizer over the full continuous interval.
+    """
     lo, hi = float(lo), float(hi)
-    if not lo < hi:
-        raise ValueError("Parameter bounds must satisfy lo < hi.")
+    if not lo < hi or int(grid_size) < 2:
+        raise ValueError("Require lo < hi and grid_size >= 2.")
     grid = np.unique(np.concatenate([
         np.linspace(lo, hi, int(grid_size)),
-        np.linspace(max(lo, -4.0), min(hi, 4.0), 129),
-        np.array([lo, hi, 0.0]),
+        np.linspace(max(lo, -4.0), min(hi, 4.0), int(grid_size)),
+        np.asarray([lo, hi, 0.0]),
     ]))
     grid = grid[(grid >= lo) & (grid <= hi)]
     values = np.asarray([loss(float(z)) for z in grid], dtype=float)
-    if not np.isfinite(values).any():
-        raise RuntimeError("Loss is non-finite throughout the parameter interval.")
-
-    best_index = int(np.nanargmin(values))
-    candidates = [(float(values[best_index]), float(grid[best_index]))]
-    if np.nanmax(values) - np.nanmin(values) <= 1e-14:
-        return float(grid[best_index])
-
-    minima = [i for i in range(1, len(grid)-1)
-              if np.isfinite(values[i])
-              and values[i] <= values[i-1] and values[i] <= values[i+1]
-              and (values[i] < values[i-1] or values[i] < values[i+1])]
-    for i in minima:
-        result = minimize_scalar(
-            loss, bounds=(float(grid[i-1]), float(grid[i+1])),
-            method="bounded", options={"xatol": 1e-10}
-        )
-        if result.success and np.isfinite(result.fun):
-            candidates.append((float(result.fun), float(result.x)))
-    return min(candidates, key=lambda item: (item[0], item[1]))[1]
+    if values.shape != grid.shape or not np.isfinite(values).all():
+        raise ValueError("Every grid point must produce one finite loss value.")
+    # Ties are resolved deterministically in favour of the smallest parameter.
+    return float(grid[int(np.argmin(values))])
 
 
 def iz_korelacije(op, cilj, lo, hi):
