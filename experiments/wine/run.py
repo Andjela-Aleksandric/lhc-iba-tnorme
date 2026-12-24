@@ -12,9 +12,14 @@ from tnorme import frank, lhc, schweizer_sklar
 
 OUT = Path(__file__).resolve().parent
 LEVELS = (0.25, 0.50, 0.75)
+# Symmetry reduces the square integral to twice the triangle 0 <= u <= v <= 1.
+# The map v = u + (1-u)s removes the min-copula kink from the integration interior.
 nodes, weights = np.polynomial.legendre.leggauss(64)
-U, V = np.meshgrid((nodes + 1) / 2, (nodes + 1) / 2)
-AREA = np.outer(weights, weights) / 4
+unit_nodes = (nodes + 1) / 2
+unit_weights = weights / 2
+U, S = np.meshgrid(unit_nodes, unit_nodes, indexing="ij")
+V = U + (1.0-U)*S
+AREA = 2.0 * np.outer(unit_weights, unit_weights) * (1.0-U)
 
 
 def thresholds(train, test, i, j):
