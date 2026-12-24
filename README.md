@@ -67,6 +67,11 @@ tretirajuci 40 podela kao nezavisne jedinice.
 Za trojke se koristi srednja vrednost tri parne Spearman korelacije kao jedno-parametarska
 kalibraciona heuristika. Ona nije potpuna karakterizacija trodimenzionalne zavisnosti.
 
+Korelaciona kalibracija koristi simetrijski prilagodjenu Gauss-Legendre kvadraturu na
+trouglu, cime se izbegava numericko integrisanje preko dijagonalnog preloma minimum-kopule.
+Postojeci CSV izlazi iz prethodne verzije algoritma nisu finalni: nakon izmena fitovanja i
+kvadrature potrebno je ponovo pokrenuti eksperimente pre koriscenja brojeva u rukopisu.
+
 ### Pretrage minimuma atoma
 
 `luk_min/eksperiment1.py`, `zajednicko.py` i `pragovi.py` koriste slucajne tacke,
