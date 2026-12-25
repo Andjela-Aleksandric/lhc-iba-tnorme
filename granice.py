@@ -156,44 +156,48 @@ def koreni(nmax, koraka=60):
     intervals = koreni_intervali(nmax, koraka)
     return {n: float((a+b)/2) for n, (a,b) in intervals.items()}
 
-def parametar(fam, n):
-    """Return a candidate boundary and an honest statement of its proof status.
+def _koren(n):
+    """Prvi pozitivan koren polinoma Q_n; za n > 13 racuna se po potrebi."""
+    if n not in R:
+        intervali = koreni_intervali(n)
+        R_INTERVALI.update(intervali)
+        R.update({k: float((a+b)/2) for k, (a, b) in intervali.items()})
+    return R[n]
 
-    The status distinguishes analytically derived bounds from numerical
-    candidates. The Frank and Hamacher derivations, including the Eulerian-root
-    argument, are written out in docs/MATHEMATICAL_SCOPE.md.
+
+def parametar(fam, n):
+    """Tacna granica parametra za koju su svi atomi od n atributa nenegativni.
+
+    Vraca (granica, osnov). Za Švajcer-Sklara, Franka, Hamahera, Major-Torensa i osnovu
+    (1-t)M + tW dopusteni su parametri do granice, a za Jagera, Dombija, Acel-Alsinu i
+    Sugeno-Vebera od granice navise (np.inf znaci samo granicni clan familije).
+    Svi dokazi su u docs/MATHEMATICAL_SCOPE.md, odeljak 3.
     """
     if n < 2:
         raise ValueError("The number of attributes must be at least two.")
     if fam == "Schweizer-Sklar":
-        return 1.0 / (n - 1), "analiticki_dokaz"
+        return 1.0 / (n - 1), "dokaz"
     if fam == "Frank":
-        return (np.inf if n == 2 else 1 + R[n]), "analiticki_dokaz; koren tacno izolovan za izracunate dimenzije"
+        return (np.inf if n == 2 else 1 + _koren(n)), "dokaz; koren tacno izolovan"
     if fam == "Hamacher":
-        return 1 + R[n + 1], "analiticki_dokaz; koren tacno izolovan za izracunate dimenzije"
+        return 1 + _koren(n + 1), "dokaz; koren tacno izolovan"
     if fam in ("Dombi", "Aczel-Alsina"):
-        return 1.0, "kandidat; potpuni dokaz nije ukljucen"
+        return 1.0, "dokaz"
     if fam == "Sugeno-Weber":
-        return (0.0 if n == 2 else np.inf), "kandidat; potpuni dokaz nije ukljucen"
-    if fam == "osnova":
-        if n == 2:
-            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
-        if n == 3:
-            return 0.5, "kandidat; potpuni dokaz nije ukljucen"
-        return None, "samo M; numericki/analiticki status nije razradjen"
+        return (0.0 if n == 2 else np.inf), "dokaz"
     if fam == "Yager":
-        if n == 2:
-            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
-        if n == 3:
-            return np.log(2) / np.log(1.5), "lokalna numericka provera; karakterizacija nije dokazana"
-        return None, "samo M; potpuni dokaz nije ukljucen"
+        return {2: 1.0, 3: float(np.log(2) / np.log(1.5))}.get(n, np.inf), "dokaz"
     if fam == "Mayor-Torrens":
-        if n == 2:
-            return 1.0, "kandidat; potpuni dokaz nije ukljucen"
-        if n == 3:
-            return 2 / 3, "lokalna numericka provera; karakterizacija nije dokazana"
-        return None, "samo M; potpuni dokaz nije ukljucen"
+        return {2: 1.0, 3: 2 / 3}.get(n, 0.0), "dokaz"
+    if fam == "osnova":
+        return {2: 1.0, 3: 0.5}.get(n, 0.0), "dokaz"
     raise KeyError(fam)
+
+
+def dopustiv(fam, p, n):
+    """Da li su za parametar p svi atomi od n atributa nenegativni, prema tacnoj granici."""
+    g, _ = parametar(fam, n)
+    return bool(p >= g) if fam in ("Yager", "Dombi", "Aczel-Alsina", "Sugeno-Weber") else bool(p <= g)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,3001 @@
+skup,seme,grupa,model,mae,slucajeva
+Wine,0,parovi rho < 0,Frank,5.0676816,28
+Wine,0,parovi rho < 0,SS,4.947496,28
+Wine,0,parovi rho < 0,linearni,5.2954303,28
+Wine,0,parovi rho < 0,proizvod,4.4676006,28
+Wine,0,parovi rho < 0,ucestalost,4.9758444,28
+Wine,0,parovi rho >= 0,Frank,5.0158047,50
+Wine,0,parovi rho >= 0,SS,5.1350497,50
+Wine,0,parovi rho >= 0,linearni,5.1506736,50
+Wine,0,parovi rho >= 0,proizvod,8.0828409,50
+Wine,0,parovi rho >= 0,ucestalost,4.7236825,50
+Wine,0,trojke rho < 0,Frank,4.236747,108
+Wine,0,trojke rho < 0,SS,4.330958,108
+Wine,0,trojke rho < 0,linearni,4.0154464,108
+Wine,0,trojke rho < 0,proizvod,4.0154464,108
+Wine,0,trojke rho < 0,ucestalost,4.0430952,108
+Wine,0,trojke rho >= 0,Frank,4.7235846,178
+Wine,0,trojke rho >= 0,SS,4.8454074,178
+Wine,0,trojke rho >= 0,linearni,4.8594334,178
+Wine,0,trojke rho >= 0,proizvod,7.539596,178
+Wine,0,trojke rho >= 0,ucestalost,4.0968366,178
+Wine,1,parovi rho < 0,Frank,4.4481215,29
+Wine,1,parovi rho < 0,SS,4.3949308,29
+Wine,1,parovi rho < 0,linearni,4.5353396,29
+Wine,1,parovi rho < 0,proizvod,5.0686176,29
+Wine,1,parovi rho < 0,ucestalost,4.1281579,29
+Wine,1,parovi rho >= 0,Frank,4.4447344,49
+Wine,1,parovi rho >= 0,SS,4.4941342,49
+Wine,1,parovi rho >= 0,linearni,4.6260745,49
+Wine,1,parovi rho >= 0,proizvod,6.1168963,49
+Wine,1,parovi rho >= 0,ucestalost,4.1825492,49
+Wine,1,trojke rho < 0,Frank,3.6310416,101
+Wine,1,trojke rho < 0,SS,3.5683684,101
+Wine,1,trojke rho < 0,linearni,3.9599467,101
+Wine,1,trojke rho < 0,proizvod,3.9599467,101
+Wine,1,trojke rho < 0,ucestalost,3.2416224,101
+Wine,1,trojke rho >= 0,Frank,4.202972,185
+Wine,1,trojke rho >= 0,SS,4.3770114,185
+Wine,1,trojke rho >= 0,linearni,4.5200777,185
+Wine,1,trojke rho >= 0,proizvod,5.6194277,185
+Wine,1,trojke rho >= 0,ucestalost,3.5619849,185
+Wine,2,parovi rho < 0,Frank,4.424571,26
+Wine,2,parovi rho < 0,SS,4.3617819,26
+Wine,2,parovi rho < 0,linearni,4.5799442,26
+Wine,2,parovi rho < 0,proizvod,5.0496828,26
+Wine,2,parovi rho < 0,ucestalost,4.3146055,26
+Wine,2,parovi rho >= 0,Frank,4.7102855,52
+Wine,2,parovi rho >= 0,SS,4.651502,52
+Wine,2,parovi rho >= 0,linearni,4.944311,52
+Wine,2,parovi rho >= 0,proizvod,5.6502979,52
+Wine,2,parovi rho >= 0,ucestalost,4.7320635,52
+Wine,2,trojke rho < 0,Frank,3.7848532,101
+Wine,2,trojke rho < 0,SS,3.6985267,101
+Wine,2,trojke rho < 0,linearni,4.0718267,101
+Wine,2,trojke rho < 0,proizvod,4.0718267,101
+Wine,2,trojke rho < 0,ucestalost,3.3207682,101
+Wine,2,trojke rho >= 0,Frank,4.3713641,185
+Wine,2,trojke rho >= 0,SS,4.5142757,185
+Wine,2,trojke rho >= 0,linearni,4.7671497,185
+Wine,2,trojke rho >= 0,proizvod,4.8693363,185
+Wine,2,trojke rho >= 0,ucestalost,4.0863922,185
+Wine,3,parovi rho < 0,Frank,4.7132791,29
+Wine,3,parovi rho < 0,SS,4.8233801,29
+Wine,3,parovi rho < 0,linearni,4.7619133,29
+Wine,3,parovi rho < 0,proizvod,6.7499508,29
+Wine,3,parovi rho < 0,ucestalost,4.2414526,29
+Wine,3,parovi rho >= 0,Frank,4.1408158,49
+Wine,3,parovi rho >= 0,SS,4.1179349,49
+Wine,3,parovi rho >= 0,linearni,4.3319129,49
+Wine,3,parovi rho >= 0,proizvod,5.8859889,49
+Wine,3,parovi rho >= 0,ucestalost,4.0254174,49
+Wine,3,trojke rho < 0,Frank,3.7711573,109
+Wine,3,trojke rho < 0,SS,3.6241709,109
+Wine,3,trojke rho < 0,linearni,4.5114823,109
+Wine,3,trojke rho < 0,proizvod,4.5114823,109
+Wine,3,trojke rho < 0,ucestalost,3.1339172,109
+Wine,3,trojke rho >= 0,Frank,4.0324526,177
+Wine,3,trojke rho >= 0,SS,4.1455633,177
+Wine,3,trojke rho >= 0,linearni,4.3243392,177
+Wine,3,trojke rho >= 0,proizvod,5.7617674,177
+Wine,3,trojke rho >= 0,ucestalost,3.6688539,177
+Wine,4,parovi rho < 0,Frank,4.5068877,29
+Wine,4,parovi rho < 0,SS,4.7727051,29
+Wine,4,parovi rho < 0,linearni,4.7043113,29
+Wine,4,parovi rho < 0,proizvod,6.1402964,29
+Wine,4,parovi rho < 0,ucestalost,4.0245907,29
+Wine,4,parovi rho >= 0,Frank,3.8868649,49
+Wine,4,parovi rho >= 0,SS,3.7682007,49
+Wine,4,parovi rho >= 0,linearni,4.2475547,49
+Wine,4,parovi rho >= 0,proizvod,5.2771082,49
+Wine,4,parovi rho >= 0,ucestalost,3.7733971,49
+Wine,4,trojke rho < 0,Frank,3.3321107,105
+Wine,4,trojke rho < 0,SS,3.2813316,105
+Wine,4,trojke rho < 0,linearni,4.0064156,105
+Wine,4,trojke rho < 0,proizvod,4.0064156,105
+Wine,4,trojke rho < 0,ucestalost,3.0128071,105
+Wine,4,trojke rho >= 0,Frank,3.7249019,181
+Wine,4,trojke rho >= 0,SS,3.8613748,181
+Wine,4,trojke rho >= 0,linearni,4.1416708,181
+Wine,4,trojke rho >= 0,proizvod,5.1240741,181
+Wine,4,trojke rho >= 0,ucestalost,3.406497,181
+Wine,5,parovi rho < 0,Frank,4.0329212,30
+Wine,5,parovi rho < 0,SS,4.0984436,30
+Wine,5,parovi rho < 0,linearni,4.1887068,30
+Wine,5,parovi rho < 0,proizvod,5.6572416,30
+Wine,5,parovi rho < 0,ucestalost,4.1275056,30
+Wine,5,parovi rho >= 0,Frank,4.0208554,48
+Wine,5,parovi rho >= 0,SS,4.0621416,48
+Wine,5,parovi rho >= 0,linearni,4.2292007,48
+Wine,5,parovi rho >= 0,proizvod,6.1281197,48
+Wine,5,parovi rho >= 0,ucestalost,3.9659526,48
+Wine,5,trojke rho < 0,Frank,3.8257045,104
+Wine,5,trojke rho < 0,SS,3.6326918,104
+Wine,5,trojke rho < 0,linearni,4.4324148,104
+Wine,5,trojke rho < 0,proizvod,4.4324148,104
+Wine,5,trojke rho < 0,ucestalost,3.2410811,104
+Wine,5,trojke rho >= 0,Frank,3.7515596,182
+Wine,5,trojke rho >= 0,SS,3.8910307,182
+Wine,5,trojke rho >= 0,linearni,4.0100763,182
+Wine,5,trojke rho >= 0,proizvod,5.8216642,182
+Wine,5,trojke rho >= 0,ucestalost,3.4782063,182
+Wine,6,parovi rho < 0,Frank,4.7105764,29
+Wine,6,parovi rho < 0,SS,4.9823819,29
+Wine,6,parovi rho < 0,linearni,4.787984,29
+Wine,6,parovi rho < 0,proizvod,7.3521509,29
+Wine,6,parovi rho < 0,ucestalost,4.4408053,29
+Wine,6,parovi rho >= 0,Frank,6.078433,49
+Wine,6,parovi rho >= 0,SS,6.0275352,49
+Wine,6,parovi rho >= 0,linearni,6.3358944,49
+Wine,6,parovi rho >= 0,proizvod,5.6188671,49
+Wine,6,parovi rho >= 0,ucestalost,5.9905802,49
+Wine,6,trojke rho < 0,Frank,4.1406399,109
+Wine,6,trojke rho < 0,SS,3.9016409,109
+Wine,6,trojke rho < 0,linearni,5.1655068,109
+Wine,6,trojke rho < 0,proizvod,5.1655068,109
+Wine,6,trojke rho < 0,ucestalost,3.6638789,109
+Wine,6,trojke rho >= 0,Frank,5.2683172,177
+Wine,6,trojke rho >= 0,SS,5.480725,177
+Wine,6,trojke rho >= 0,linearni,5.7847059,177
+Wine,6,trojke rho >= 0,proizvod,4.6885176,177
+Wine,6,trojke rho >= 0,ucestalost,4.9597527,177
+Wine,7,parovi rho < 0,Frank,6.0158677,32
+Wine,7,parovi rho < 0,SS,6.0000728,32
+Wine,7,parovi rho < 0,linearni,6.2056947,32
+Wine,7,parovi rho < 0,proizvod,6.2193001,32
+Wine,7,parovi rho < 0,ucestalost,5.9037112,32
+Wine,7,parovi rho >= 0,Frank,4.5036435,46
+Wine,7,parovi rho >= 0,SS,4.6283558,46
+Wine,7,parovi rho >= 0,linearni,4.7365757,46
+Wine,7,parovi rho >= 0,proizvod,7.277085,46
+Wine,7,parovi rho >= 0,ucestalost,4.1459607,46
+Wine,7,trojke rho < 0,Frank,4.6974066,112
+Wine,7,trojke rho < 0,SS,4.7185601,112
+Wine,7,trojke rho < 0,linearni,4.7619615,112
+Wine,7,trojke rho < 0,proizvod,4.7619615,112
+Wine,7,trojke rho < 0,ucestalost,4.4095958,112
+Wine,7,trojke rho >= 0,Frank,4.4813913,174
+Wine,7,trojke rho >= 0,SS,4.6523677,174
+Wine,7,trojke rho >= 0,linearni,4.6641705,174
+Wine,7,trojke rho >= 0,proizvod,7.1762047,174
+Wine,7,trojke rho >= 0,ucestalost,3.8583044,174
+Wine,8,parovi rho < 0,Frank,4.5811165,31
+Wine,8,parovi rho < 0,SS,4.7089077,31
+Wine,8,parovi rho < 0,linearni,4.6745301,31
+Wine,8,parovi rho < 0,proizvod,6.4321477,31
+Wine,8,parovi rho < 0,ucestalost,4.935274,31
+Wine,8,parovi rho >= 0,Frank,4.6916162,47
+Wine,8,parovi rho >= 0,SS,4.6173743,47
+Wine,8,parovi rho >= 0,linearni,4.9611682,47
+Wine,8,parovi rho >= 0,proizvod,6.1222807,47
+Wine,8,parovi rho >= 0,ucestalost,4.6654296,47
+Wine,8,trojke rho < 0,Frank,3.4617525,103
+Wine,8,trojke rho < 0,SS,3.3057787,103
+Wine,8,trojke rho < 0,linearni,4.2352535,103
+Wine,8,trojke rho < 0,proizvod,4.2352535,103
+Wine,8,trojke rho < 0,ucestalost,3.4739165,103
+Wine,8,trojke rho >= 0,Frank,4.2660559,183
+Wine,8,trojke rho >= 0,SS,4.3823276,183
+Wine,8,trojke rho >= 0,linearni,4.5648828,183
+Wine,8,trojke rho >= 0,proizvod,5.6597321,183
+Wine,8,trojke rho >= 0,ucestalost,4.2493115,183
+Wine,9,parovi rho < 0,Frank,3.9171471,30
+Wine,9,parovi rho < 0,SS,4.0905326,30
+Wine,9,parovi rho < 0,linearni,4.0366878,30
+Wine,9,parovi rho < 0,proizvod,6.0718948,30
+Wine,9,parovi rho < 0,ucestalost,3.7427541,30
+Wine,9,parovi rho >= 0,Frank,4.1635674,48
+Wine,9,parovi rho >= 0,SS,4.0892058,48
+Wine,9,parovi rho >= 0,linearni,4.3976178,48
+Wine,9,parovi rho >= 0,proizvod,5.2963706,48
+Wine,9,parovi rho >= 0,ucestalost,4.3155256,48
+Wine,9,trojke rho < 0,Frank,3.3767683,106
+Wine,9,trojke rho < 0,SS,3.2128078,106
+Wine,9,trojke rho < 0,linearni,4.1520206,106
+Wine,9,trojke rho < 0,proizvod,4.1520206,106
+Wine,9,trojke rho < 0,ucestalost,2.7882871,106
+Wine,9,trojke rho >= 0,Frank,3.8426153,180
+Wine,9,trojke rho >= 0,SS,3.9624686,180
+Wine,9,trojke rho >= 0,linearni,4.1553732,180
+Wine,9,trojke rho >= 0,proizvod,4.9942353,180
+Wine,9,trojke rho >= 0,ucestalost,3.7554882,180
+Wine,10,parovi rho < 0,Frank,5.2789861,30
+Wine,10,parovi rho < 0,SS,5.3455378,30
+Wine,10,parovi rho < 0,linearni,5.2675931,30
+Wine,10,parovi rho < 0,proizvod,7.3556156,30
+Wine,10,parovi rho < 0,ucestalost,4.9697995,30
+Wine,10,parovi rho >= 0,Frank,4.8351878,48
+Wine,10,parovi rho >= 0,SS,4.8013421,48
+Wine,10,parovi rho >= 0,linearni,5.0144537,48
+Wine,10,parovi rho >= 0,proizvod,4.9112601,48
+Wine,10,parovi rho >= 0,ucestalost,4.8941601,48
+Wine,10,trojke rho < 0,Frank,4.3119655,110
+Wine,10,trojke rho < 0,SS,4.1012773,110
+Wine,10,trojke rho < 0,linearni,5.0918632,110
+Wine,10,trojke rho < 0,proizvod,5.0918632,110
+Wine,10,trojke rho < 0,ucestalost,3.8429396,110
+Wine,10,trojke rho >= 0,Frank,4.4635127,176
+Wine,10,trojke rho >= 0,SS,4.6543686,176
+Wine,10,trojke rho >= 0,linearni,4.8530932,176
+Wine,10,trojke rho >= 0,proizvod,4.8825301,176
+Wine,10,trojke rho >= 0,ucestalost,4.1759755,176
+Wine,11,parovi rho < 0,Frank,4.7553921,29
+Wine,11,parovi rho < 0,SS,4.8922922,29
+Wine,11,parovi rho < 0,linearni,4.876989,29
+Wine,11,parovi rho < 0,proizvod,5.9098891,29
+Wine,11,parovi rho < 0,ucestalost,4.6028509,29
+Wine,11,parovi rho >= 0,Frank,4.9525947,49
+Wine,11,parovi rho >= 0,SS,5.1158391,49
+Wine,11,parovi rho >= 0,linearni,4.981387,49
+Wine,11,parovi rho >= 0,proizvod,7.3152422,49
+Wine,11,parovi rho >= 0,ucestalost,4.9193074,49
+Wine,11,trojke rho < 0,Frank,3.7246867,125
+Wine,11,trojke rho < 0,SS,3.7676843,125
+Wine,11,trojke rho < 0,linearni,4.0677566,125
+Wine,11,trojke rho < 0,proizvod,4.0677566,125
+Wine,11,trojke rho < 0,ucestalost,3.2989778,125
+Wine,11,trojke rho >= 0,Frank,4.5530491,161
+Wine,11,trojke rho >= 0,SS,4.7296073,161
+Wine,11,trojke rho >= 0,linearni,4.6502647,161
+Wine,11,trojke rho >= 0,proizvod,7.2429948,161
+Wine,11,trojke rho >= 0,ucestalost,4.1643545,161
+Wine,12,parovi rho < 0,Frank,4.6323164,31
+Wine,12,parovi rho < 0,SS,4.8278796,31
+Wine,12,parovi rho < 0,linearni,4.7548637,31
+Wine,12,parovi rho < 0,proizvod,6.25616,31
+Wine,12,parovi rho < 0,ucestalost,4.3678781,31
+Wine,12,parovi rho >= 0,Frank,4.5947322,47
+Wine,12,parovi rho >= 0,SS,4.6459233,47
+Wine,12,parovi rho >= 0,linearni,4.8548057,47
+Wine,12,parovi rho >= 0,proizvod,5.7968059,47
+Wine,12,parovi rho >= 0,ucestalost,4.320917,47
+Wine,12,trojke rho < 0,Frank,3.3963371,119
+Wine,12,trojke rho < 0,SS,3.3043252,119
+Wine,12,trojke rho < 0,linearni,3.9985808,119
+Wine,12,trojke rho < 0,proizvod,3.9985808,119
+Wine,12,trojke rho < 0,ucestalost,3.0427371,119
+Wine,12,trojke rho >= 0,Frank,4.3524523,167
+Wine,12,trojke rho >= 0,SS,4.6073672,167
+Wine,12,trojke rho >= 0,linearni,4.7529649,167
+Wine,12,trojke rho >= 0,proizvod,5.5992389,167
+Wine,12,trojke rho >= 0,ucestalost,3.8834054,167
+Wine,13,parovi rho < 0,Frank,4.8810945,29
+Wine,13,parovi rho < 0,SS,4.8418697,29
+Wine,13,parovi rho < 0,linearni,4.982141,29
+Wine,13,parovi rho < 0,proizvod,4.9216807,29
+Wine,13,parovi rho < 0,ucestalost,4.8688071,29
+Wine,13,parovi rho >= 0,Frank,4.7871566,49
+Wine,13,parovi rho >= 0,SS,4.7900316,49
+Wine,13,parovi rho >= 0,linearni,5.0207504,49
+Wine,13,parovi rho >= 0,proizvod,6.0678456,49
+Wine,13,parovi rho >= 0,ucestalost,4.7496458,49
+Wine,13,trojke rho < 0,Frank,4.3555041,112
+Wine,13,trojke rho < 0,SS,4.5794581,112
+Wine,13,trojke rho < 0,linearni,4.20418,112
+Wine,13,trojke rho < 0,proizvod,4.20418,112
+Wine,13,trojke rho < 0,ucestalost,4.279543,112
+Wine,13,trojke rho >= 0,Frank,4.1923026,174
+Wine,13,trojke rho >= 0,SS,4.3191059,174
+Wine,13,trojke rho >= 0,linearni,4.5201439,174
+Wine,13,trojke rho >= 0,proizvod,5.566834,174
+Wine,13,trojke rho >= 0,ucestalost,3.9738306,174
+Wine,14,parovi rho < 0,Frank,4.9956748,28
+Wine,14,parovi rho < 0,SS,4.8759785,28
+Wine,14,parovi rho < 0,linearni,5.2524465,28
+Wine,14,parovi rho < 0,proizvod,4.7694971,28
+Wine,14,parovi rho < 0,ucestalost,5.2646925,28
+Wine,14,parovi rho >= 0,Frank,4.1814269,50
+Wine,14,parovi rho >= 0,SS,4.305537,50
+Wine,14,parovi rho >= 0,linearni,4.317807,50
+Wine,14,parovi rho >= 0,proizvod,6.5403349,50
+Wine,14,parovi rho >= 0,ucestalost,3.8533121,50
+Wine,14,trojke rho < 0,Frank,3.9389605,120
+Wine,14,trojke rho < 0,SS,4.0026752,120
+Wine,14,trojke rho < 0,linearni,3.8616841,120
+Wine,14,trojke rho < 0,proizvod,3.8616841,120
+Wine,14,trojke rho < 0,ucestalost,3.7118254,120
+Wine,14,trojke rho >= 0,Frank,4.2616253,166
+Wine,14,trojke rho >= 0,SS,4.4373375,166
+Wine,14,trojke rho >= 0,linearni,4.4709037,166
+Wine,14,trojke rho >= 0,proizvod,6.6848279,166
+Wine,14,trojke rho >= 0,ucestalost,3.5481232,166
+Wine,15,parovi rho < 0,Frank,4.0778952,30
+Wine,15,parovi rho < 0,SS,4.0179137,30
+Wine,15,parovi rho < 0,linearni,4.2372417,30
+Wine,15,parovi rho < 0,proizvod,4.82865,30
+Wine,15,parovi rho < 0,ucestalost,3.7231736,30
+Wine,15,parovi rho >= 0,Frank,4.1400424,48
+Wine,15,parovi rho >= 0,SS,4.3777396,48
+Wine,15,parovi rho >= 0,linearni,4.2704241,48
+Wine,15,parovi rho >= 0,proizvod,6.6094784,48
+Wine,15,parovi rho >= 0,ucestalost,3.9949915,48
+Wine,15,trojke rho < 0,Frank,3.4533985,112
+Wine,15,trojke rho < 0,SS,3.3381963,112
+Wine,15,trojke rho < 0,linearni,3.7220637,112
+Wine,15,trojke rho < 0,proizvod,3.7220637,112
+Wine,15,trojke rho < 0,ucestalost,2.8949112,112
+Wine,15,trojke rho >= 0,Frank,4.1062507,174
+Wine,15,trojke rho >= 0,SS,4.3925988,174
+Wine,15,trojke rho >= 0,linearni,4.3294294,174
+Wine,15,trojke rho >= 0,proizvod,6.7109269,174
+Wine,15,trojke rho >= 0,ucestalost,3.592113,174
+Wine,16,parovi rho < 0,Frank,4.6513177,29
+Wine,16,parovi rho < 0,SS,4.7751623,29
+Wine,16,parovi rho < 0,linearni,4.7445586,29
+Wine,16,parovi rho < 0,proizvod,5.9510826,29
+Wine,16,parovi rho < 0,ucestalost,4.4662107,29
+Wine,16,parovi rho >= 0,Frank,5.0676927,49
+Wine,16,parovi rho >= 0,SS,5.0937401,49
+Wine,16,parovi rho >= 0,linearni,5.2175659,49
+Wine,16,parovi rho >= 0,proizvod,6.6093029,49
+Wine,16,parovi rho >= 0,ucestalost,5.0316702,49
+Wine,16,trojke rho < 0,Frank,3.5685835,122
+Wine,16,trojke rho < 0,SS,3.518692,122
+Wine,16,trojke rho < 0,linearni,3.8718114,122
+Wine,16,trojke rho < 0,proizvod,3.8718114,122
+Wine,16,trojke rho < 0,ucestalost,3.0348797,122
+Wine,16,trojke rho >= 0,Frank,4.6351693,164
+Wine,16,trojke rho >= 0,SS,4.7315087,164
+Wine,16,trojke rho >= 0,linearni,4.8542953,164
+Wine,16,trojke rho >= 0,proizvod,6.5030643,164
+Wine,16,trojke rho >= 0,ucestalost,4.130363,164
+Wine,17,parovi rho < 0,Frank,4.3474978,29
+Wine,17,parovi rho < 0,SS,4.4802716,29
+Wine,17,parovi rho < 0,linearni,4.4128458,29
+Wine,17,parovi rho < 0,proizvod,6.1087601,29
+Wine,17,parovi rho < 0,ucestalost,4.0786059,29
+Wine,17,parovi rho >= 0,Frank,4.4689857,49
+Wine,17,parovi rho >= 0,SS,4.3935845,49
+Wine,17,parovi rho >= 0,linearni,4.7683342,49
+Wine,17,parovi rho >= 0,proizvod,4.4679791,49
+Wine,17,parovi rho >= 0,ucestalost,4.5784264,49
+Wine,17,trojke rho < 0,Frank,3.4396014,111
+Wine,17,trojke rho < 0,SS,3.3246216,111
+Wine,17,trojke rho < 0,linearni,4.0342597,111
+Wine,17,trojke rho < 0,proizvod,4.0342597,111
+Wine,17,trojke rho < 0,ucestalost,3.0559034,111
+Wine,17,trojke rho >= 0,Frank,3.9748898,175
+Wine,17,trojke rho >= 0,SS,4.1417779,175
+Wine,17,trojke rho >= 0,linearni,4.4475936,175
+Wine,17,trojke rho >= 0,proizvod,4.4816462,175
+Wine,17,trojke rho >= 0,ucestalost,3.7092855,175
+Wine,18,parovi rho < 0,Frank,5.0732701,28
+Wine,18,parovi rho < 0,SS,5.0965129,28
+Wine,18,parovi rho < 0,linearni,5.1927456,28
+Wine,18,parovi rho < 0,proizvod,5.6760354,28
+Wine,18,parovi rho < 0,ucestalost,5.164775,28
+Wine,18,parovi rho >= 0,Frank,5.180066,50
+Wine,18,parovi rho >= 0,SS,5.0787733,50
+Wine,18,parovi rho >= 0,linearni,5.457328,50
+Wine,18,parovi rho >= 0,proizvod,6.2614887,50
+Wine,18,parovi rho >= 0,ucestalost,5.2988185,50
+Wine,18,trojke rho < 0,Frank,3.8908699,102
+Wine,18,trojke rho < 0,SS,3.8730223,102
+Wine,18,trojke rho < 0,linearni,4.0498516,102
+Wine,18,trojke rho < 0,proizvod,4.0498516,102
+Wine,18,trojke rho < 0,ucestalost,3.9473918,102
+Wine,18,trojke rho >= 0,Frank,4.4659629,184
+Wine,18,trojke rho >= 0,SS,4.5683007,184
+Wine,18,trojke rho >= 0,linearni,4.8738804,184
+Wine,18,trojke rho >= 0,proizvod,5.2046285,184
+Wine,18,trojke rho >= 0,ucestalost,4.4420011,184
+Wine,19,parovi rho < 0,Frank,4.2110375,27
+Wine,19,parovi rho < 0,SS,4.4479565,27
+Wine,19,parovi rho < 0,linearni,4.3595586,27
+Wine,19,parovi rho < 0,proizvod,6.3190857,27
+Wine,19,parovi rho < 0,ucestalost,4.0215644,27
+Wine,19,parovi rho >= 0,Frank,5.0210291,51
+Wine,19,parovi rho >= 0,SS,4.9743166,51
+Wine,19,parovi rho >= 0,linearni,5.2622347,51
+Wine,19,parovi rho >= 0,proizvod,5.5087533,51
+Wine,19,parovi rho >= 0,ucestalost,4.7997959,51
+Wine,19,trojke rho < 0,Frank,3.4817128,108
+Wine,19,trojke rho < 0,SS,3.3090515,108
+Wine,19,trojke rho < 0,linearni,4.1573191,108
+Wine,19,trojke rho < 0,proizvod,4.1573191,108
+Wine,19,trojke rho < 0,ucestalost,2.9866018,108
+Wine,19,trojke rho >= 0,Frank,4.2691484,178
+Wine,19,trojke rho >= 0,SS,4.4781102,178
+Wine,19,trojke rho >= 0,linearni,4.7025515,178
+Wine,19,trojke rho >= 0,proizvod,4.9398234,178
+Wine,19,trojke rho >= 0,ucestalost,3.8477329,178
+Wine,20,parovi rho < 0,Frank,6.3520041,32
+Wine,20,parovi rho < 0,SS,6.1289829,32
+Wine,20,parovi rho < 0,linearni,6.4853316,32
+Wine,20,parovi rho < 0,proizvod,5.6204289,32
+Wine,20,parovi rho < 0,ucestalost,6.2397327,32
+Wine,20,parovi rho >= 0,Frank,5.183221,46
+Wine,20,parovi rho >= 0,SS,5.3282074,46
+Wine,20,parovi rho >= 0,linearni,5.2655613,46
+Wine,20,parovi rho >= 0,proizvod,7.2166892,46
+Wine,20,parovi rho >= 0,ucestalost,4.9177099,46
+Wine,20,trojke rho < 0,Frank,4.7085168,118
+Wine,20,trojke rho < 0,SS,4.7823836,118
+Wine,20,trojke rho < 0,linearni,4.4347964,118
+Wine,20,trojke rho < 0,proizvod,4.4347964,118
+Wine,20,trojke rho < 0,ucestalost,4.5779268,118
+Wine,20,trojke rho >= 0,Frank,4.9864994,168
+Wine,20,trojke rho >= 0,SS,5.1745322,168
+Wine,20,trojke rho >= 0,linearni,5.144618,168
+Wine,20,trojke rho >= 0,proizvod,7.0550398,168
+Wine,20,trojke rho >= 0,ucestalost,4.5660009,168
+Wine,21,parovi rho < 0,Frank,3.7486999,33
+Wine,21,parovi rho < 0,SS,3.9046649,33
+Wine,21,parovi rho < 0,linearni,3.8799664,33
+Wine,21,parovi rho < 0,proizvod,5.2716167,33
+Wine,21,parovi rho < 0,ucestalost,3.8398722,33
+Wine,21,parovi rho >= 0,Frank,4.189057,45
+Wine,21,parovi rho >= 0,SS,4.262811,45
+Wine,21,parovi rho >= 0,linearni,4.382969,45
+Wine,21,parovi rho >= 0,proizvod,5.9719784,45
+Wine,21,parovi rho >= 0,ucestalost,3.8223668,45
+Wine,21,trojke rho < 0,Frank,3.0376126,119
+Wine,21,trojke rho < 0,SS,3.0362599,119
+Wine,21,trojke rho < 0,linearni,3.4279918,119
+Wine,21,trojke rho < 0,proizvod,3.4279918,119
+Wine,21,trojke rho < 0,ucestalost,2.8383516,119
+Wine,21,trojke rho >= 0,Frank,4.0320151,167
+Wine,21,trojke rho >= 0,SS,4.2064159,167
+Wine,21,trojke rho >= 0,linearni,4.2691658,167
+Wine,21,trojke rho >= 0,proizvod,5.7879109,167
+Wine,21,trojke rho >= 0,ucestalost,3.5476439,167
+Wine,22,parovi rho < 0,Frank,5.3541578,30
+Wine,22,parovi rho < 0,SS,5.0330789,30
+Wine,22,parovi rho < 0,linearni,5.502158,30
+Wine,22,parovi rho < 0,proizvod,4.510993,30
+Wine,22,parovi rho < 0,ucestalost,5.4097526,30
+Wine,22,parovi rho >= 0,Frank,5.4800661,48
+Wine,22,parovi rho >= 0,SS,5.6706761,48
+Wine,22,parovi rho >= 0,linearni,5.5558703,48
+Wine,22,parovi rho >= 0,proizvod,7.6969533,48
+Wine,22,parovi rho >= 0,ucestalost,5.1274393,48
+Wine,22,trojke rho < 0,Frank,4.3729276,112
+Wine,22,trojke rho < 0,SS,4.5301259,112
+Wine,22,trojke rho < 0,linearni,4.061414,112
+Wine,22,trojke rho < 0,proizvod,4.061414,112
+Wine,22,trojke rho < 0,ucestalost,4.581834,112
+Wine,22,trojke rho >= 0,Frank,4.7567674,174
+Wine,22,trojke rho >= 0,SS,4.9850379,174
+Wine,22,trojke rho >= 0,linearni,4.9201419,174
+Wine,22,trojke rho >= 0,proizvod,6.92465,174
+Wine,22,trojke rho >= 0,ucestalost,4.1856381,174
+Wine,23,parovi rho < 0,Frank,5.2531445,28
+Wine,23,parovi rho < 0,SS,5.2248193,28
+Wine,23,parovi rho < 0,linearni,5.4553512,28
+Wine,23,parovi rho < 0,proizvod,5.3793168,28
+Wine,23,parovi rho < 0,ucestalost,5.2222602,28
+Wine,23,parovi rho >= 0,Frank,4.5110518,50
+Wine,23,parovi rho >= 0,SS,4.5029411,50
+Wine,23,parovi rho >= 0,linearni,4.7180428,50
+Wine,23,parovi rho >= 0,proizvod,6.0236037,50
+Wine,23,parovi rho >= 0,ucestalost,4.6404487,50
+Wine,23,trojke rho < 0,Frank,4.2348906,111
+Wine,23,trojke rho < 0,SS,4.2690355,111
+Wine,23,trojke rho < 0,linearni,4.2253508,111
+Wine,23,trojke rho < 0,proizvod,4.2253508,111
+Wine,23,trojke rho < 0,ucestalost,3.9881678,111
+Wine,23,trojke rho >= 0,Frank,4.2154279,175
+Wine,23,trojke rho >= 0,SS,4.3371529,175
+Wine,23,trojke rho >= 0,linearni,4.5715609,175
+Wine,23,trojke rho >= 0,proizvod,5.6451826,175
+Wine,23,trojke rho >= 0,ucestalost,3.9976232,175
+Wine,24,parovi rho < 0,Frank,5.3410358,29
+Wine,24,parovi rho < 0,SS,5.2203289,29
+Wine,24,parovi rho < 0,linearni,5.4281985,29
+Wine,24,parovi rho < 0,proizvod,6.0517224,29
+Wine,24,parovi rho < 0,ucestalost,5.0879578,29
+Wine,24,parovi rho >= 0,Frank,5.0677946,49
+Wine,24,parovi rho >= 0,SS,5.201346,49
+Wine,24,parovi rho >= 0,linearni,5.1842491,49
+Wine,24,parovi rho >= 0,proizvod,7.1985322,49
+Wine,24,parovi rho >= 0,ucestalost,4.6483229,49
+Wine,24,trojke rho < 0,Frank,4.4778383,106
+Wine,24,trojke rho < 0,SS,4.3311075,106
+Wine,24,trojke rho < 0,linearni,4.7466997,106
+Wine,24,trojke rho < 0,proizvod,4.7466997,106
+Wine,24,trojke rho < 0,ucestalost,3.8429547,106
+Wine,24,trojke rho >= 0,Frank,4.8856482,180
+Wine,24,trojke rho >= 0,SS,5.0758192,180
+Wine,24,trojke rho >= 0,linearni,5.0996221,180
+Wine,24,trojke rho >= 0,proizvod,6.6253186,180
+Wine,24,trojke rho >= 0,ucestalost,4.0050936,180
+Wine,25,parovi rho < 0,Frank,6.3377843,31
+Wine,25,parovi rho < 0,SS,6.5095864,31
+Wine,25,parovi rho < 0,linearni,6.4361343,31
+Wine,25,parovi rho < 0,proizvod,7.3774007,31
+Wine,25,parovi rho < 0,ucestalost,6.4279536,31
+Wine,25,parovi rho >= 0,Frank,5.2174622,47
+Wine,25,parovi rho >= 0,SS,5.2825421,47
+Wine,25,parovi rho >= 0,linearni,5.3644369,47
+Wine,25,parovi rho >= 0,proizvod,6.3912004,47
+Wine,25,parovi rho >= 0,ucestalost,5.1080918,47
+Wine,25,trojke rho < 0,Frank,4.0128439,109
+Wine,25,trojke rho < 0,SS,3.9926626,109
+Wine,25,trojke rho < 0,linearni,4.4304171,109
+Wine,25,trojke rho < 0,proizvod,4.4304171,109
+Wine,25,trojke rho < 0,ucestalost,4.2924993,109
+Wine,25,trojke rho >= 0,Frank,5.2035971,177
+Wine,25,trojke rho >= 0,SS,5.4390994,177
+Wine,25,trojke rho >= 0,linearni,5.4975751,177
+Wine,25,trojke rho >= 0,proizvod,6.2637233,177
+Wine,25,trojke rho >= 0,ucestalost,5.0059837,177
+Wine,26,parovi rho < 0,Frank,4.1798608,31
+Wine,26,parovi rho < 0,SS,4.1790602,31
+Wine,26,parovi rho < 0,linearni,4.2808363,31
+Wine,26,parovi rho < 0,proizvod,5.7474436,31
+Wine,26,parovi rho < 0,ucestalost,4.4294352,31
+Wine,26,parovi rho >= 0,Frank,5.3816742,47
+Wine,26,parovi rho >= 0,SS,5.510157,47
+Wine,26,parovi rho >= 0,linearni,5.4275746,47
+Wine,26,parovi rho >= 0,proizvod,6.7172418,47
+Wine,26,parovi rho >= 0,ucestalost,5.1652869,47
+Wine,26,trojke rho < 0,Frank,3.6690241,124
+Wine,26,trojke rho < 0,SS,3.5665003,124
+Wine,26,trojke rho < 0,linearni,4.1862703,124
+Wine,26,trojke rho < 0,proizvod,4.1862703,124
+Wine,26,trojke rho < 0,ucestalost,3.3541664,124
+Wine,26,trojke rho >= 0,Frank,4.3880003,162
+Wine,26,trojke rho >= 0,SS,4.639128,162
+Wine,26,trojke rho >= 0,linearni,4.6508626,162
+Wine,26,trojke rho >= 0,proizvod,5.8559663,162
+Wine,26,trojke rho >= 0,ucestalost,3.9476919,162
+Wine,27,parovi rho < 0,Frank,5.8113256,30
+Wine,27,parovi rho < 0,SS,6.1104775,30
+Wine,27,parovi rho < 0,linearni,5.7607308,30
+Wine,27,parovi rho < 0,proizvod,9.0580219,30
+Wine,27,parovi rho < 0,ucestalost,5.5681667,30
+Wine,27,parovi rho >= 0,Frank,4.666982,48
+Wine,27,parovi rho >= 0,SS,4.5304989,48
+Wine,27,parovi rho >= 0,linearni,4.9007212,48
+Wine,27,parovi rho >= 0,proizvod,4.6871069,48
+Wine,27,parovi rho >= 0,ucestalost,4.702296,48
+Wine,27,trojke rho < 0,Frank,4.5927379,116
+Wine,27,trojke rho < 0,SS,4.2294936,116
+Wine,27,trojke rho < 0,linearni,5.7453719,116
+Wine,27,trojke rho < 0,proizvod,5.7453719,116
+Wine,27,trojke rho < 0,ucestalost,3.9248189,116
+Wine,27,trojke rho >= 0,Frank,3.999147,170
+Wine,27,trojke rho >= 0,SS,4.0982543,170
+Wine,27,trojke rho >= 0,linearni,4.3983919,170
+Wine,27,trojke rho >= 0,proizvod,4.6103451,170
+Wine,27,trojke rho >= 0,ucestalost,3.7681847,170
+Wine,28,parovi rho < 0,Frank,3.6322967,30
+Wine,28,parovi rho < 0,SS,3.7269905,30
+Wine,28,parovi rho < 0,linearni,3.808281,30
+Wine,28,parovi rho < 0,proizvod,5.594225,30
+Wine,28,parovi rho < 0,ucestalost,3.5429665,30
+Wine,28,parovi rho >= 0,Frank,3.7579483,48
+Wine,28,parovi rho >= 0,SS,3.8117722,48
+Wine,28,parovi rho >= 0,linearni,4.0354642,48
+Wine,28,parovi rho >= 0,proizvod,5.5065323,48
+Wine,28,parovi rho >= 0,ucestalost,3.759569,48
+Wine,28,trojke rho < 0,Frank,3.2328582,106
+Wine,28,trojke rho < 0,SS,3.0628127,106
+Wine,28,trojke rho < 0,linearni,3.9225028,106
+Wine,28,trojke rho < 0,proizvod,3.9225028,106
+Wine,28,trojke rho < 0,ucestalost,2.7788631,106
+Wine,28,trojke rho >= 0,Frank,3.5973539,180
+Wine,28,trojke rho >= 0,SS,3.8259171,180
+Wine,28,trojke rho >= 0,linearni,3.9561223,180
+Wine,28,trojke rho >= 0,proizvod,5.2577036,180
+Wine,28,trojke rho >= 0,ucestalost,3.2663564,180
+Wine,29,parovi rho < 0,Frank,4.7286536,28
+Wine,29,parovi rho < 0,SS,4.8169725,28
+Wine,29,parovi rho < 0,linearni,4.7671606,28
+Wine,29,parovi rho < 0,proizvod,6.3708106,28
+Wine,29,parovi rho < 0,ucestalost,4.2684806,28
+Wine,29,parovi rho >= 0,Frank,4.3902909,50
+Wine,29,parovi rho >= 0,SS,4.515327,50
+Wine,29,parovi rho >= 0,linearni,4.5821732,50
+Wine,29,parovi rho >= 0,proizvod,6.4303243,50
+Wine,29,parovi rho >= 0,ucestalost,4.3205894,50
+Wine,29,trojke rho < 0,Frank,3.84356,107
+Wine,29,trojke rho < 0,SS,3.6930763,107
+Wine,29,trojke rho < 0,linearni,4.3874628,107
+Wine,29,trojke rho < 0,proizvod,4.3874628,107
+Wine,29,trojke rho < 0,ucestalost,3.1237426,107
+Wine,29,trojke rho >= 0,Frank,4.3351874,179
+Wine,29,trojke rho >= 0,SS,4.5268402,179
+Wine,29,trojke rho >= 0,linearni,4.5696603,179
+Wine,29,trojke rho >= 0,proizvod,6.2222865,179
+Wine,29,trojke rho >= 0,ucestalost,3.9264357,179
+Wine,30,parovi rho < 0,Frank,4.7203746,31
+Wine,30,parovi rho < 0,SS,4.7466307,31
+Wine,30,parovi rho < 0,linearni,4.8426291,31
+Wine,30,parovi rho < 0,proizvod,6.1415593,31
+Wine,30,parovi rho < 0,ucestalost,4.2053674,31
+Wine,30,parovi rho >= 0,Frank,4.3232582,47
+Wine,30,parovi rho >= 0,SS,4.4369698,47
+Wine,30,parovi rho >= 0,linearni,4.5047714,47
+Wine,30,parovi rho >= 0,proizvod,5.6624138,47
+Wine,30,parovi rho >= 0,ucestalost,4.1367628,47
+Wine,30,trojke rho < 0,Frank,4.042619,107
+Wine,30,trojke rho < 0,SS,3.9487364,107
+Wine,30,trojke rho < 0,linearni,4.4877044,107
+Wine,30,trojke rho < 0,proizvod,4.4877044,107
+Wine,30,trojke rho < 0,ucestalost,3.4151602,107
+Wine,30,trojke rho >= 0,Frank,4.138717,179
+Wine,30,trojke rho >= 0,SS,4.3840411,179
+Wine,30,trojke rho >= 0,linearni,4.4739849,179
+Wine,30,trojke rho >= 0,proizvod,5.5686597,179
+Wine,30,trojke rho >= 0,ucestalost,3.6518895,179
+Wine,31,parovi rho < 0,Frank,4.0227627,29
+Wine,31,parovi rho < 0,SS,4.1030437,29
+Wine,31,parovi rho < 0,linearni,4.2529464,29
+Wine,31,parovi rho < 0,proizvod,5.1034708,29
+Wine,31,parovi rho < 0,ucestalost,3.915187,29
+Wine,31,parovi rho >= 0,Frank,4.0024297,49
+Wine,31,parovi rho >= 0,SS,3.9687352,49
+Wine,31,parovi rho >= 0,linearni,4.3165883,49
+Wine,31,parovi rho >= 0,proizvod,5.1373976,49
+Wine,31,parovi rho >= 0,ucestalost,3.9188794,49
+Wine,31,trojke rho < 0,Frank,3.2425946,104
+Wine,31,trojke rho < 0,SS,3.2328262,104
+Wine,31,trojke rho < 0,linearni,3.5996069,104
+Wine,31,trojke rho < 0,proizvod,3.5996069,104
+Wine,31,trojke rho < 0,ucestalost,3.0799525,104
+Wine,31,trojke rho >= 0,Frank,3.8348198,182
+Wine,31,trojke rho >= 0,SS,3.9862484,182
+Wine,31,trojke rho >= 0,linearni,4.2080166,182
+Wine,31,trojke rho >= 0,proizvod,5.0854528,182
+Wine,31,trojke rho >= 0,ucestalost,3.6820651,182
+Wine,32,parovi rho < 0,Frank,4.9055778,33
+Wine,32,parovi rho < 0,SS,4.9096043,33
+Wine,32,parovi rho < 0,linearni,5.0045166,33
+Wine,32,parovi rho < 0,proizvod,5.4553545,33
+Wine,32,parovi rho < 0,ucestalost,4.8348881,33
+Wine,32,parovi rho >= 0,Frank,5.1411822,45
+Wine,32,parovi rho >= 0,SS,5.3264886,45
+Wine,32,parovi rho >= 0,linearni,5.1296154,45
+Wine,32,parovi rho >= 0,proizvod,7.5544843,45
+Wine,32,parovi rho >= 0,ucestalost,4.9786126,45
+Wine,32,trojke rho < 0,Frank,3.6559818,112
+Wine,32,trojke rho < 0,SS,3.7606813,112
+Wine,32,trojke rho < 0,linearni,3.8063137,112
+Wine,32,trojke rho < 0,proizvod,3.8063137,112
+Wine,32,trojke rho < 0,ucestalost,3.4502554,112
+Wine,32,trojke rho >= 0,Frank,4.5693028,174
+Wine,32,trojke rho >= 0,SS,4.7707872,174
+Wine,32,trojke rho >= 0,linearni,4.6811595,174
+Wine,32,trojke rho >= 0,proizvod,6.7786102,174
+Wine,32,trojke rho >= 0,ucestalost,4.4060603,174
+Wine,33,parovi rho < 0,Frank,3.6412486,31
+Wine,33,parovi rho < 0,SS,3.7726256,31
+Wine,33,parovi rho < 0,linearni,3.7649632,31
+Wine,33,parovi rho < 0,proizvod,5.2436881,31
+Wine,33,parovi rho < 0,ucestalost,3.3261178,31
+Wine,33,parovi rho >= 0,Frank,3.7863162,47
+Wine,33,parovi rho >= 0,SS,3.860516,47
+Wine,33,parovi rho >= 0,linearni,4.013749,47
+Wine,33,parovi rho >= 0,proizvod,5.5194521,47
+Wine,33,parovi rho >= 0,ucestalost,3.5123471,47
+Wine,33,trojke rho < 0,Frank,3.38144,118
+Wine,33,trojke rho < 0,SS,3.315445,118
+Wine,33,trojke rho < 0,linearni,3.892146,118
+Wine,33,trojke rho < 0,proizvod,3.892146,118
+Wine,33,trojke rho < 0,ucestalost,2.8167588,118
+Wine,33,trojke rho >= 0,Frank,3.7382152,168
+Wine,33,trojke rho >= 0,SS,3.9775813,168
+Wine,33,trojke rho >= 0,linearni,4.0284465,168
+Wine,33,trojke rho >= 0,proizvod,5.4855354,168
+Wine,33,trojke rho >= 0,ucestalost,3.0887771,168
+Wine,34,parovi rho < 0,Frank,4.1144076,29
+Wine,34,parovi rho < 0,SS,4.0508025,29
+Wine,34,parovi rho < 0,linearni,4.3539261,29
+Wine,34,parovi rho < 0,proizvod,4.2797195,29
+Wine,34,parovi rho < 0,ucestalost,4.1282724,29
+Wine,34,parovi rho >= 0,Frank,4.574618,49
+Wine,34,parovi rho >= 0,SS,4.767464,49
+Wine,34,parovi rho >= 0,linearni,4.7285383,49
+Wine,34,parovi rho >= 0,proizvod,6.500414,49
+Wine,34,parovi rho >= 0,ucestalost,4.454211,49
+Wine,34,trojke rho < 0,Frank,3.625351,122
+Wine,34,trojke rho < 0,SS,3.6871151,122
+Wine,34,trojke rho < 0,linearni,3.6249556,122
+Wine,34,trojke rho < 0,proizvod,3.6249556,122
+Wine,34,trojke rho < 0,ucestalost,3.3597526,122
+Wine,34,trojke rho >= 0,Frank,4.1586649,164
+Wine,34,trojke rho >= 0,SS,4.470576,164
+Wine,34,trojke rho >= 0,linearni,4.4511498,164
+Wine,34,trojke rho >= 0,proizvod,6.3128243,164
+Wine,34,trojke rho >= 0,ucestalost,3.6478182,164
+Wine,35,parovi rho < 0,Frank,4.7431098,28
+Wine,35,parovi rho < 0,SS,4.8062031,28
+Wine,35,parovi rho < 0,linearni,4.9096685,28
+Wine,35,parovi rho < 0,proizvod,6.6836832,28
+Wine,35,parovi rho < 0,ucestalost,4.5007918,28
+Wine,35,parovi rho >= 0,Frank,4.7617145,50
+Wine,35,parovi rho >= 0,SS,4.8775207,50
+Wine,35,parovi rho >= 0,linearni,4.9655752,50
+Wine,35,parovi rho >= 0,proizvod,7.2515384,50
+Wine,35,parovi rho >= 0,ucestalost,4.4924997,50
+Wine,35,trojke rho < 0,Frank,4.3636257,107
+Wine,35,trojke rho < 0,SS,4.1557477,107
+Wine,35,trojke rho < 0,linearni,5.1134546,107
+Wine,35,trojke rho < 0,proizvod,5.1134546,107
+Wine,35,trojke rho < 0,ucestalost,3.7276275,107
+Wine,35,trojke rho >= 0,Frank,4.3500887,179
+Wine,35,trojke rho >= 0,SS,4.4877694,179
+Wine,35,trojke rho >= 0,linearni,4.5254877,179
+Wine,35,trojke rho >= 0,proizvod,6.7203532,179
+Wine,35,trojke rho >= 0,ucestalost,3.8166765,179
+Wine,36,parovi rho < 0,Frank,4.4636274,29
+Wine,36,parovi rho < 0,SS,4.4138924,29
+Wine,36,parovi rho < 0,linearni,4.6936291,29
+Wine,36,parovi rho < 0,proizvod,5.012333,29
+Wine,36,parovi rho < 0,ucestalost,4.3420444,29
+Wine,36,parovi rho >= 0,Frank,4.4868965,49
+Wine,36,parovi rho >= 0,SS,4.7097393,49
+Wine,36,parovi rho >= 0,linearni,4.5541759,49
+Wine,36,parovi rho >= 0,proizvod,7.0880986,49
+Wine,36,parovi rho >= 0,ucestalost,4.1727962,49
+Wine,36,trojke rho < 0,Frank,3.5565426,102
+Wine,36,trojke rho < 0,SS,3.5855475,102
+Wine,36,trojke rho < 0,linearni,3.7537125,102
+Wine,36,trojke rho < 0,proizvod,3.7537125,102
+Wine,36,trojke rho < 0,ucestalost,3.2432786,102
+Wine,36,trojke rho >= 0,Frank,4.3839457,184
+Wine,36,trojke rho >= 0,SS,4.6564318,184
+Wine,36,trojke rho >= 0,linearni,4.5398045,184
+Wine,36,trojke rho >= 0,proizvod,6.7033544,184
+Wine,36,trojke rho >= 0,ucestalost,3.7238145,184
+Wine,37,parovi rho < 0,Frank,3.5925195,31
+Wine,37,parovi rho < 0,SS,3.7676839,31
+Wine,37,parovi rho < 0,linearni,3.6502282,31
+Wine,37,parovi rho < 0,proizvod,5.2326121,31
+Wine,37,parovi rho < 0,ucestalost,3.8816305,31
+Wine,37,parovi rho >= 0,Frank,3.6000765,47
+Wine,37,parovi rho >= 0,SS,3.5353968,47
+Wine,37,parovi rho >= 0,linearni,3.8157842,47
+Wine,37,parovi rho >= 0,proizvod,4.8578106,47
+Wine,37,parovi rho >= 0,ucestalost,3.4835377,47
+Wine,37,trojke rho < 0,Frank,3.074466,117
+Wine,37,trojke rho < 0,SS,3.0124151,117
+Wine,37,trojke rho < 0,linearni,3.5475764,117
+Wine,37,trojke rho < 0,proizvod,3.5475764,117
+Wine,37,trojke rho < 0,ucestalost,2.8905579,117
+Wine,37,trojke rho >= 0,Frank,3.4004759,169
+Wine,37,trojke rho >= 0,SS,3.568479,169
+Wine,37,trojke rho >= 0,linearni,3.7629565,169
+Wine,37,trojke rho >= 0,proizvod,5.0040307,169
+Wine,37,trojke rho >= 0,ucestalost,3.187677,169
+Wine,38,parovi rho < 0,Frank,4.418863,31
+Wine,38,parovi rho < 0,SS,4.3689365,31
+Wine,38,parovi rho < 0,linearni,4.5129274,31
+Wine,38,parovi rho < 0,proizvod,5.8903407,31
+Wine,38,parovi rho < 0,ucestalost,4.1278589,31
+Wine,38,parovi rho >= 0,Frank,4.6540465,47
+Wine,38,parovi rho >= 0,SS,4.6968605,47
+Wine,38,parovi rho >= 0,linearni,4.7957366,47
+Wine,38,parovi rho >= 0,proizvod,5.5404573,47
+Wine,38,parovi rho >= 0,ucestalost,4.1801887,47
+Wine,38,trojke rho < 0,Frank,3.9563309,118
+Wine,38,trojke rho < 0,SS,3.8647624,118
+Wine,38,trojke rho < 0,linearni,4.3521453,118
+Wine,38,trojke rho < 0,proizvod,4.3521453,118
+Wine,38,trojke rho < 0,ucestalost,3.2523469,118
+Wine,38,trojke rho >= 0,Frank,4.3462734,168
+Wine,38,trojke rho >= 0,SS,4.5736008,168
+Wine,38,trojke rho >= 0,linearni,4.7049137,168
+Wine,38,trojke rho >= 0,proizvod,5.3089049,168
+Wine,38,trojke rho >= 0,ucestalost,3.5574293,168
+Wine,39,parovi rho < 0,Frank,5.9167563,28
+Wine,39,parovi rho < 0,SS,5.9357022,28
+Wine,39,parovi rho < 0,linearni,6.1592403,28
+Wine,39,parovi rho < 0,proizvod,5.0194505,28
+Wine,39,parovi rho < 0,ucestalost,6.0760037,28
+Wine,39,parovi rho >= 0,Frank,4.9743178,50
+Wine,39,parovi rho >= 0,SS,4.8688399,50
+Wine,39,parovi rho >= 0,linearni,5.1707511,50
+Wine,39,parovi rho >= 0,proizvod,6.0827493,50
+Wine,39,parovi rho >= 0,ucestalost,4.7506969,50
+Wine,39,trojke rho < 0,Frank,4.7556564,124
+Wine,39,trojke rho < 0,SS,5.112533,124
+Wine,39,trojke rho < 0,linearni,4.3319159,124
+Wine,39,trojke rho < 0,proizvod,4.3319159,124
+Wine,39,trojke rho < 0,ucestalost,4.9517785,124
+Wine,39,trojke rho >= 0,Frank,4.5221124,162
+Wine,39,trojke rho >= 0,SS,4.5947755,162
+Wine,39,trojke rho >= 0,linearni,4.8892494,162
+Wine,39,trojke rho >= 0,proizvod,5.6745126,162
+Wine,39,trojke rho >= 0,ucestalost,4.3358127,162
+Breast Cancer,0,parovi rho < 0,Frank,2.2311216,46
+Breast Cancer,0,parovi rho < 0,SS,2.1891002,46
+Breast Cancer,0,parovi rho < 0,linearni,2.2853396,46
+Breast Cancer,0,parovi rho < 0,proizvod,3.6808007,46
+Breast Cancer,0,parovi rho < 0,ucestalost,1.9906472,46
+Breast Cancer,0,parovi rho >= 0,Frank,2.8023188,389
+Breast Cancer,0,parovi rho >= 0,SS,3.0431019,389
+Breast Cancer,0,parovi rho >= 0,linearni,3.1761316,389
+Breast Cancer,0,parovi rho >= 0,proizvod,4.9435507,389
+Breast Cancer,0,parovi rho >= 0,ucestalost,2.6302834,389
+Breast Cancer,0,trojke rho < 0,Frank,2.8166169,11
+Breast Cancer,0,trojke rho < 0,SS,2.7359342,11
+Breast Cancer,0,trojke rho < 0,linearni,3.1989753,11
+Breast Cancer,0,trojke rho < 0,proizvod,3.1989753,11
+Breast Cancer,0,trojke rho < 0,ucestalost,1.8102652,11
+Breast Cancer,0,trojke rho >= 0,Frank,2.8444965,275
+Breast Cancer,0,trojke rho >= 0,SS,3.4435808,275
+Breast Cancer,0,trojke rho >= 0,linearni,3.5526753,275
+Breast Cancer,0,trojke rho >= 0,proizvod,6.4570059,275
+Breast Cancer,0,trojke rho >= 0,ucestalost,2.3772324,275
+Breast Cancer,1,parovi rho < 0,Frank,2.4302495,49
+Breast Cancer,1,parovi rho < 0,SS,2.3786891,49
+Breast Cancer,1,parovi rho < 0,linearni,2.5569536,49
+Breast Cancer,1,parovi rho < 0,proizvod,3.3480342,49
+Breast Cancer,1,parovi rho < 0,ucestalost,2.2445141,49
+Breast Cancer,1,parovi rho >= 0,Frank,2.4392051,386
+Breast Cancer,1,parovi rho >= 0,SS,2.7452558,386
+Breast Cancer,1,parovi rho >= 0,linearni,2.7694179,386
+Breast Cancer,1,parovi rho >= 0,proizvod,6.6441532,386
+Breast Cancer,1,parovi rho >= 0,ucestalost,2.2398062,386
+Breast Cancer,1,trojke rho < 0,Frank,2.2964758,9
+Breast Cancer,1,trojke rho < 0,SS,2.2351433,9
+Breast Cancer,1,trojke rho < 0,linearni,2.3734155,9
+Breast Cancer,1,trojke rho < 0,proizvod,2.3734155,9
+Breast Cancer,1,trojke rho < 0,ucestalost,1.5686693,9
+Breast Cancer,1,trojke rho >= 0,Frank,2.5941422,277
+Breast Cancer,1,trojke rho >= 0,SS,3.0794014,277
+Breast Cancer,1,trojke rho >= 0,linearni,3.1628396,277
+Breast Cancer,1,trojke rho >= 0,proizvod,8.110273,277
+Breast Cancer,1,trojke rho >= 0,ucestalost,1.9167989,277
+Breast Cancer,2,parovi rho < 0,Frank,2.5237103,45
+Breast Cancer,2,parovi rho < 0,SS,2.2467528,45
+Breast Cancer,2,parovi rho < 0,linearni,2.5938328,45
+Breast Cancer,2,parovi rho < 0,proizvod,3.1567739,45
+Breast Cancer,2,parovi rho < 0,ucestalost,2.0881862,45
+Breast Cancer,2,parovi rho >= 0,Frank,2.4819837,390
+Breast Cancer,2,parovi rho >= 0,SS,2.8724221,390
+Breast Cancer,2,parovi rho >= 0,linearni,2.7880771,390
+Breast Cancer,2,parovi rho >= 0,proizvod,6.1271231,390
+Breast Cancer,2,parovi rho >= 0,ucestalost,2.3482958,390
+Breast Cancer,2,trojke rho < 0,Frank,2.5678077,11
+Breast Cancer,2,trojke rho < 0,SS,2.4844555,11
+Breast Cancer,2,trojke rho < 0,linearni,2.723796,11
+Breast Cancer,2,trojke rho < 0,proizvod,2.723796,11
+Breast Cancer,2,trojke rho < 0,ucestalost,1.5762353,11
+Breast Cancer,2,trojke rho >= 0,Frank,2.782084,275
+Breast Cancer,2,trojke rho >= 0,SS,3.5047481,275
+Breast Cancer,2,trojke rho >= 0,linearni,3.525958,275
+Breast Cancer,2,trojke rho >= 0,proizvod,7.3315705,275
+Breast Cancer,2,trojke rho >= 0,ucestalost,2.2519659,275
+Breast Cancer,3,parovi rho < 0,Frank,2.0124027,51
+Breast Cancer,3,parovi rho < 0,SS,1.9179638,51
+Breast Cancer,3,parovi rho < 0,linearni,2.0997746,51
+Breast Cancer,3,parovi rho < 0,proizvod,3.1402577,51
+Breast Cancer,3,parovi rho < 0,ucestalost,1.8056398,51
+Breast Cancer,3,parovi rho >= 0,Frank,2.2189844,384
+Breast Cancer,3,parovi rho >= 0,SS,2.3963743,384
+Breast Cancer,3,parovi rho >= 0,linearni,2.6104615,384
+Breast Cancer,3,parovi rho >= 0,proizvod,5.280936,384
+Breast Cancer,3,parovi rho >= 0,ucestalost,2.1164703,384
+Breast Cancer,3,trojke rho < 0,Frank,2.3274251,11
+Breast Cancer,3,trojke rho < 0,SS,2.2060584,11
+Breast Cancer,3,trojke rho < 0,linearni,2.539283,11
+Breast Cancer,3,trojke rho < 0,proizvod,2.539283,11
+Breast Cancer,3,trojke rho < 0,ucestalost,1.6149772,11
+Breast Cancer,3,trojke rho >= 0,Frank,2.3710084,275
+Breast Cancer,3,trojke rho >= 0,SS,2.8827786,275
+Breast Cancer,3,trojke rho >= 0,linearni,3.0019061,275
+Breast Cancer,3,trojke rho >= 0,proizvod,7.1781888,275
+Breast Cancer,3,trojke rho >= 0,ucestalost,1.8353979,275
+Breast Cancer,4,parovi rho < 0,Frank,3.2497636,49
+Breast Cancer,4,parovi rho < 0,SS,2.9614424,49
+Breast Cancer,4,parovi rho < 0,linearni,3.4258143,49
+Breast Cancer,4,parovi rho < 0,proizvod,2.792355,49
+Breast Cancer,4,parovi rho < 0,ucestalost,2.7469667,49
+Breast Cancer,4,parovi rho >= 0,Frank,3.042916,386
+Breast Cancer,4,parovi rho >= 0,SS,3.5451907,386
+Breast Cancer,4,parovi rho >= 0,linearni,3.1729728,386
+Breast Cancer,4,parovi rho >= 0,proizvod,7.7814932,386
+Breast Cancer,4,parovi rho >= 0,ucestalost,2.8715018,386
+Breast Cancer,4,trojke rho < 0,Frank,3.4522952,11
+Breast Cancer,4,trojke rho < 0,SS,3.3912292,11
+Breast Cancer,4,trojke rho < 0,linearni,3.1582739,11
+Breast Cancer,4,trojke rho < 0,proizvod,3.1582739,11
+Breast Cancer,4,trojke rho < 0,ucestalost,2.3994587,11
+Breast Cancer,4,trojke rho >= 0,Frank,3.2937874,275
+Breast Cancer,4,trojke rho >= 0,SS,3.9144178,275
+Breast Cancer,4,trojke rho >= 0,linearni,3.6073043,275
+Breast Cancer,4,trojke rho >= 0,proizvod,9.0724059,275
+Breast Cancer,4,trojke rho >= 0,ucestalost,2.5377942,275
+Breast Cancer,5,parovi rho < 0,Frank,2.7403705,52
+Breast Cancer,5,parovi rho < 0,SS,2.6549229,52
+Breast Cancer,5,parovi rho < 0,linearni,2.8472662,52
+Breast Cancer,5,parovi rho < 0,proizvod,3.8397949,52
+Breast Cancer,5,parovi rho < 0,ucestalost,2.7118932,52
+Breast Cancer,5,parovi rho >= 0,Frank,2.8321222,383
+Breast Cancer,5,parovi rho >= 0,SS,2.9707819,383
+Breast Cancer,5,parovi rho >= 0,linearni,3.2275877,383
+Breast Cancer,5,parovi rho >= 0,proizvod,6.5136328,383
+Breast Cancer,5,parovi rho >= 0,ucestalost,2.8690387,383
+Breast Cancer,5,trojke rho < 0,Frank,1.9944464,11
+Breast Cancer,5,trojke rho < 0,SS,1.9538714,11
+Breast Cancer,5,trojke rho < 0,linearni,2.2176725,11
+Breast Cancer,5,trojke rho < 0,proizvod,2.2176725,11
+Breast Cancer,5,trojke rho < 0,ucestalost,1.5758791,11
+Breast Cancer,5,trojke rho >= 0,Frank,2.7152529,275
+Breast Cancer,5,trojke rho >= 0,SS,3.0617019,275
+Breast Cancer,5,trojke rho >= 0,linearni,3.2349106,275
+Breast Cancer,5,trojke rho >= 0,proizvod,8.0490358,275
+Breast Cancer,5,trojke rho >= 0,ucestalost,2.3697862,275
+Breast Cancer,6,parovi rho < 0,Frank,2.5588428,43
+Breast Cancer,6,parovi rho < 0,SS,2.3837793,43
+Breast Cancer,6,parovi rho < 0,linearni,2.609897,43
+Breast Cancer,6,parovi rho < 0,proizvod,2.9612313,43
+Breast Cancer,6,parovi rho < 0,ucestalost,2.070927,43
+Breast Cancer,6,parovi rho >= 0,Frank,2.6122388,392
+Breast Cancer,6,parovi rho >= 0,SS,2.9304293,392
+Breast Cancer,6,parovi rho >= 0,linearni,2.9577037,392
+Breast Cancer,6,parovi rho >= 0,proizvod,6.3397804,392
+Breast Cancer,6,parovi rho >= 0,ucestalost,2.4840486,392
+Breast Cancer,6,trojke rho < 0,Frank,2.5015163,10
+Breast Cancer,6,trojke rho < 0,SS,2.4311644,10
+Breast Cancer,6,trojke rho < 0,linearni,2.5684922,10
+Breast Cancer,6,trojke rho < 0,proizvod,2.5684922,10
+Breast Cancer,6,trojke rho < 0,ucestalost,1.6420852,10
+Breast Cancer,6,trojke rho >= 0,Frank,2.7284055,276
+Breast Cancer,6,trojke rho >= 0,SS,3.3063472,276
+Breast Cancer,6,trojke rho >= 0,linearni,3.2673025,276
+Breast Cancer,6,trojke rho >= 0,proizvod,7.9212077,276
+Breast Cancer,6,trojke rho >= 0,ucestalost,2.1645917,276
+Breast Cancer,7,parovi rho < 0,Frank,2.3812363,50
+Breast Cancer,7,parovi rho < 0,SS,2.2530293,50
+Breast Cancer,7,parovi rho < 0,linearni,2.6108661,50
+Breast Cancer,7,parovi rho < 0,proizvod,3.1773371,50
+Breast Cancer,7,parovi rho < 0,ucestalost,2.1790238,50
+Breast Cancer,7,parovi rho >= 0,Frank,2.2031949,385
+Breast Cancer,7,parovi rho >= 0,SS,2.4214727,385
+Breast Cancer,7,parovi rho >= 0,linearni,2.6694171,385
+Breast Cancer,7,parovi rho >= 0,proizvod,6.0313669,385
+Breast Cancer,7,parovi rho >= 0,ucestalost,2.1353729,385
+Breast Cancer,7,trojke rho < 0,Frank,2.3096463,11
+Breast Cancer,7,trojke rho < 0,SS,2.2127242,11
+Breast Cancer,7,trojke rho < 0,linearni,2.4328621,11
+Breast Cancer,7,trojke rho < 0,proizvod,2.4328621,11
+Breast Cancer,7,trojke rho < 0,ucestalost,1.3371888,11
+Breast Cancer,7,trojke rho >= 0,Frank,2.5121963,275
+Breast Cancer,7,trojke rho >= 0,SS,3.0267614,275
+Breast Cancer,7,trojke rho >= 0,linearni,3.1223658,275
+Breast Cancer,7,trojke rho >= 0,proizvod,7.6443069,275
+Breast Cancer,7,trojke rho >= 0,ucestalost,2.0109831,275
+Breast Cancer,8,parovi rho < 0,Frank,2.4296766,44
+Breast Cancer,8,parovi rho < 0,SS,2.3874063,44
+Breast Cancer,8,parovi rho < 0,linearni,2.6378193,44
+Breast Cancer,8,parovi rho < 0,proizvod,2.5259906,44
+Breast Cancer,8,parovi rho < 0,ucestalost,2.6323804,44
+Breast Cancer,8,parovi rho >= 0,Frank,2.9167162,391
+Breast Cancer,8,parovi rho >= 0,SS,3.2154366,391
+Breast Cancer,8,parovi rho >= 0,linearni,3.2032235,391
+Breast Cancer,8,parovi rho >= 0,proizvod,8.0376845,391
+Breast Cancer,8,parovi rho >= 0,ucestalost,2.9806389,391
+Breast Cancer,8,trojke rho < 0,Frank,2.5017889,10
+Breast Cancer,8,trojke rho < 0,SS,2.4916406,10
+Breast Cancer,8,trojke rho < 0,linearni,2.3078041,10
+Breast Cancer,8,trojke rho < 0,proizvod,2.3078041,10
+Breast Cancer,8,trojke rho < 0,ucestalost,2.3836042,10
+Breast Cancer,8,trojke rho >= 0,Frank,2.9037655,276
+Breast Cancer,8,trojke rho >= 0,SS,3.2824092,276
+Breast Cancer,8,trojke rho >= 0,linearni,3.3142299,276
+Breast Cancer,8,trojke rho >= 0,proizvod,9.4642643,276
+Breast Cancer,8,trojke rho >= 0,ucestalost,2.6227391,276
+Breast Cancer,9,parovi rho < 0,Frank,3.0072107,48
+Breast Cancer,9,parovi rho < 0,SS,3.0210513,48
+Breast Cancer,9,parovi rho < 0,linearni,3.1955981,48
+Breast Cancer,9,parovi rho < 0,proizvod,3.6136881,48
+Breast Cancer,9,parovi rho < 0,ucestalost,2.7949914,48
+Breast Cancer,9,parovi rho >= 0,Frank,2.6782864,387
+Breast Cancer,9,parovi rho >= 0,SS,2.7042387,387
+Breast Cancer,9,parovi rho >= 0,linearni,3.1089694,387
+Breast Cancer,9,parovi rho >= 0,proizvod,6.4254563,387
+Breast Cancer,9,parovi rho >= 0,ucestalost,2.7068205,387
+Breast Cancer,9,trojke rho < 0,Frank,2.8042184,11
+Breast Cancer,9,trojke rho < 0,SS,2.745851,11
+Breast Cancer,9,trojke rho < 0,linearni,2.7926059,11
+Breast Cancer,9,trojke rho < 0,proizvod,2.7926059,11
+Breast Cancer,9,trojke rho < 0,ucestalost,1.8221634,11
+Breast Cancer,9,trojke rho >= 0,Frank,2.8382417,275
+Breast Cancer,9,trojke rho >= 0,SS,2.9731601,275
+Breast Cancer,9,trojke rho >= 0,linearni,3.2728026,275
+Breast Cancer,9,trojke rho >= 0,proizvod,8.4898564,275
+Breast Cancer,9,trojke rho >= 0,ucestalost,2.4506548,275
+Breast Cancer,10,parovi rho < 0,Frank,2.2352216,48
+Breast Cancer,10,parovi rho < 0,SS,2.1816006,48
+Breast Cancer,10,parovi rho < 0,linearni,2.4236921,48
+Breast Cancer,10,parovi rho < 0,proizvod,2.6826388,48
+Breast Cancer,10,parovi rho < 0,ucestalost,2.0526304,48
+Breast Cancer,10,parovi rho >= 0,Frank,2.4523615,387
+Breast Cancer,10,parovi rho >= 0,SS,2.7969828,387
+Breast Cancer,10,parovi rho >= 0,linearni,2.7716095,387
+Breast Cancer,10,parovi rho >= 0,proizvod,7.1887474,387
+Breast Cancer,10,parovi rho >= 0,ucestalost,2.4899347,387
+Breast Cancer,10,trojke rho < 0,Frank,2.1510391,11
+Breast Cancer,10,trojke rho < 0,SS,2.0806138,11
+Breast Cancer,10,trojke rho < 0,linearni,2.1903515,11
+Breast Cancer,10,trojke rho < 0,proizvod,2.1903515,11
+Breast Cancer,10,trojke rho < 0,ucestalost,1.474777,11
+Breast Cancer,10,trojke rho >= 0,Frank,2.5290617,275
+Breast Cancer,10,trojke rho >= 0,SS,3.0242035,275
+Breast Cancer,10,trojke rho >= 0,linearni,3.1104141,275
+Breast Cancer,10,trojke rho >= 0,proizvod,8.6678873,275
+Breast Cancer,10,trojke rho >= 0,ucestalost,2.1859539,275
+Breast Cancer,11,parovi rho < 0,Frank,2.4601831,43
+Breast Cancer,11,parovi rho < 0,SS,2.4796602,43
+Breast Cancer,11,parovi rho < 0,linearni,2.7022583,43
+Breast Cancer,11,parovi rho < 0,proizvod,2.1509349,43
+Breast Cancer,11,parovi rho < 0,ucestalost,2.6048917,43
+Breast Cancer,11,parovi rho >= 0,Frank,3.4045252,392
+Breast Cancer,11,parovi rho >= 0,SS,3.5285455,392
+Breast Cancer,11,parovi rho >= 0,linearni,3.6685667,392
+Breast Cancer,11,parovi rho >= 0,proizvod,8.0188824,392
+Breast Cancer,11,parovi rho >= 0,ucestalost,3.5625838,392
+Breast Cancer,11,trojke rho < 0,Frank,2.3555715,10
+Breast Cancer,11,trojke rho < 0,SS,2.3735598,10
+Breast Cancer,11,trojke rho < 0,linearni,2.1991095,10
+Breast Cancer,11,trojke rho < 0,proizvod,2.1991095,10
+Breast Cancer,11,trojke rho < 0,ucestalost,2.3403404,10
+Breast Cancer,11,trojke rho >= 0,Frank,3.026831,276
+Breast Cancer,11,trojke rho >= 0,SS,3.1579535,276
+Breast Cancer,11,trojke rho >= 0,linearni,3.4265182,276
+Breast Cancer,11,trojke rho >= 0,proizvod,9.2793438,276
+Breast Cancer,11,trojke rho >= 0,ucestalost,3.0427001,276
+Breast Cancer,12,parovi rho < 0,Frank,2.2228298,47
+Breast Cancer,12,parovi rho < 0,SS,2.1625555,47
+Breast Cancer,12,parovi rho < 0,linearni,2.3961617,47
+Breast Cancer,12,parovi rho < 0,proizvod,2.9329664,47
+Breast Cancer,12,parovi rho < 0,ucestalost,2.5009193,47
+Breast Cancer,12,parovi rho >= 0,Frank,2.201163,388
+Breast Cancer,12,parovi rho >= 0,SS,2.5372447,388
+Breast Cancer,12,parovi rho >= 0,linearni,2.5376165,388
+Breast Cancer,12,parovi rho >= 0,proizvod,6.4656706,388
+Breast Cancer,12,parovi rho >= 0,ucestalost,2.3023755,388
+Breast Cancer,12,trojke rho < 0,Frank,1.7729419,10
+Breast Cancer,12,trojke rho < 0,SS,1.7393699,10
+Breast Cancer,12,trojke rho < 0,linearni,1.824853,10
+Breast Cancer,12,trojke rho < 0,proizvod,1.824853,10
+Breast Cancer,12,trojke rho < 0,ucestalost,1.7801102,10
+Breast Cancer,12,trojke rho >= 0,Frank,2.3276709,276
+Breast Cancer,12,trojke rho >= 0,SS,2.8648167,276
+Breast Cancer,12,trojke rho >= 0,linearni,2.9508361,276
+Breast Cancer,12,trojke rho >= 0,proizvod,8.0747924,276
+Breast Cancer,12,trojke rho >= 0,ucestalost,2.1812601,276
+Breast Cancer,13,parovi rho < 0,Frank,3.3002738,43
+Breast Cancer,13,parovi rho < 0,SS,3.4607005,43
+Breast Cancer,13,parovi rho < 0,linearni,3.3650472,43
+Breast Cancer,13,parovi rho < 0,proizvod,4.9894435,43
+Breast Cancer,13,parovi rho < 0,ucestalost,3.6535869,43
+Breast Cancer,13,parovi rho >= 0,Frank,2.9833905,392
+Breast Cancer,13,parovi rho >= 0,SS,3.2081033,392
+Breast Cancer,13,parovi rho >= 0,linearni,3.3658128,392
+Breast Cancer,13,parovi rho >= 0,proizvod,5.4832734,392
+Breast Cancer,13,parovi rho >= 0,ucestalost,2.9027899,392
+Breast Cancer,13,trojke rho < 0,Frank,2.7962491,9
+Breast Cancer,13,trojke rho < 0,SS,2.752627,9
+Breast Cancer,13,trojke rho < 0,linearni,3.3622017,9
+Breast Cancer,13,trojke rho < 0,proizvod,3.3622017,9
+Breast Cancer,13,trojke rho < 0,ucestalost,2.9883734,9
+Breast Cancer,13,trojke rho >= 0,Frank,2.9024533,277
+Breast Cancer,13,trojke rho >= 0,SS,3.539695,277
+Breast Cancer,13,trojke rho >= 0,linearni,3.7890141,277
+Breast Cancer,13,trojke rho >= 0,proizvod,6.4723451,277
+Breast Cancer,13,trojke rho >= 0,ucestalost,2.7763011,277
+Breast Cancer,14,parovi rho < 0,Frank,2.1488342,53
+Breast Cancer,14,parovi rho < 0,SS,2.185296,53
+Breast Cancer,14,parovi rho < 0,linearni,2.2478018,53
+Breast Cancer,14,parovi rho < 0,proizvod,3.2360091,53
+Breast Cancer,14,parovi rho < 0,ucestalost,2.233956,53
+Breast Cancer,14,parovi rho >= 0,Frank,2.6762778,382
+Breast Cancer,14,parovi rho >= 0,SS,2.7190815,382
+Breast Cancer,14,parovi rho >= 0,linearni,3.1545397,382
+Breast Cancer,14,parovi rho >= 0,proizvod,5.290701,382
+Breast Cancer,14,parovi rho >= 0,ucestalost,2.6011097,382
+Breast Cancer,14,trojke rho < 0,Frank,2.1124428,12
+Breast Cancer,14,trojke rho < 0,SS,2.0418819,12
+Breast Cancer,14,trojke rho < 0,linearni,2.2404305,12
+Breast Cancer,14,trojke rho < 0,proizvod,2.2404305,12
+Breast Cancer,14,trojke rho < 0,ucestalost,1.6955037,12
+Breast Cancer,14,trojke rho >= 0,Frank,2.666005,274
+Breast Cancer,14,trojke rho >= 0,SS,3.0343989,274
+Breast Cancer,14,trojke rho >= 0,linearni,3.2355152,274
+Breast Cancer,14,trojke rho >= 0,proizvod,7.2544822,274
+Breast Cancer,14,trojke rho >= 0,ucestalost,2.2236464,274
+Breast Cancer,15,parovi rho < 0,Frank,2.5037939,46
+Breast Cancer,15,parovi rho < 0,SS,2.4091708,46
+Breast Cancer,15,parovi rho < 0,linearni,2.6771237,46
+Breast Cancer,15,parovi rho < 0,proizvod,2.3691375,46
+Breast Cancer,15,parovi rho < 0,ucestalost,2.5284345,46
+Breast Cancer,15,parovi rho >= 0,Frank,2.6180669,389
+Breast Cancer,15,parovi rho >= 0,SS,2.7133089,389
+Breast Cancer,15,parovi rho >= 0,linearni,3.0203749,389
+Breast Cancer,15,parovi rho >= 0,proizvod,7.6651231,389
+Breast Cancer,15,parovi rho >= 0,ucestalost,2.7455584,389
+Breast Cancer,15,trojke rho < 0,Frank,2.1058939,10
+Breast Cancer,15,trojke rho < 0,SS,2.0767007,10
+Breast Cancer,15,trojke rho < 0,linearni,2.0727383,10
+Breast Cancer,15,trojke rho < 0,proizvod,2.0727383,10
+Breast Cancer,15,trojke rho < 0,ucestalost,2.3191439,10
+Breast Cancer,15,trojke rho >= 0,Frank,2.9778344,276
+Breast Cancer,15,trojke rho >= 0,SS,2.9971374,276
+Breast Cancer,15,trojke rho >= 0,linearni,3.2327279,276
+Breast Cancer,15,trojke rho >= 0,proizvod,9.5156204,276
+Breast Cancer,15,trojke rho >= 0,ucestalost,2.8604417,276
+Breast Cancer,16,parovi rho < 0,Frank,2.4692662,49
+Breast Cancer,16,parovi rho < 0,SS,2.2966369,49
+Breast Cancer,16,parovi rho < 0,linearni,2.6465544,49
+Breast Cancer,16,parovi rho < 0,proizvod,2.460546,49
+Breast Cancer,16,parovi rho < 0,ucestalost,2.274284,49
+Breast Cancer,16,parovi rho >= 0,Frank,2.2932806,386
+Breast Cancer,16,parovi rho >= 0,SS,2.6246132,386
+Breast Cancer,16,parovi rho >= 0,linearni,2.6515981,386
+Breast Cancer,16,parovi rho >= 0,proizvod,6.6196764,386
+Breast Cancer,16,parovi rho >= 0,ucestalost,2.2809095,386
+Breast Cancer,16,trojke rho < 0,Frank,2.6078596,11
+Breast Cancer,16,trojke rho < 0,SS,2.5234435,11
+Breast Cancer,16,trojke rho < 0,linearni,2.4737551,11
+Breast Cancer,16,trojke rho < 0,proizvod,2.4737551,11
+Breast Cancer,16,trojke rho < 0,ucestalost,1.9244578,11
+Breast Cancer,16,trojke rho >= 0,Frank,2.5087495,275
+Breast Cancer,16,trojke rho >= 0,SS,3.0677632,275
+Breast Cancer,16,trojke rho >= 0,linearni,3.0776039,275
+Breast Cancer,16,trojke rho >= 0,proizvod,8.3393813,275
+Breast Cancer,16,trojke rho >= 0,ucestalost,2.1433489,275
+Breast Cancer,17,parovi rho < 0,Frank,3.0475593,52
+Breast Cancer,17,parovi rho < 0,SS,2.8774857,52
+Breast Cancer,17,parovi rho < 0,linearni,3.1799368,52
+Breast Cancer,17,parovi rho < 0,proizvod,3.2706038,52
+Breast Cancer,17,parovi rho < 0,ucestalost,2.5754742,52
+Breast Cancer,17,parovi rho >= 0,Frank,2.594519,383
+Breast Cancer,17,parovi rho >= 0,SS,2.9439367,383
+Breast Cancer,17,parovi rho >= 0,linearni,3.0403388,383
+Breast Cancer,17,parovi rho >= 0,proizvod,6.7996496,383
+Breast Cancer,17,parovi rho >= 0,ucestalost,2.4043316,383
+Breast Cancer,17,trojke rho < 0,Frank,3.4169381,11
+Breast Cancer,17,trojke rho < 0,SS,3.3408939,11
+Breast Cancer,17,trojke rho < 0,linearni,3.3116336,11
+Breast Cancer,17,trojke rho < 0,proizvod,3.3116336,11
+Breast Cancer,17,trojke rho < 0,ucestalost,2.1863853,11
+Breast Cancer,17,trojke rho >= 0,Frank,3.1289222,275
+Breast Cancer,17,trojke rho >= 0,SS,3.6499789,275
+Breast Cancer,17,trojke rho >= 0,linearni,3.5857144,275
+Breast Cancer,17,trojke rho >= 0,proizvod,8.4764836,275
+Breast Cancer,17,trojke rho >= 0,ucestalost,2.414638,275
+Breast Cancer,18,parovi rho < 0,Frank,2.6838486,53
+Breast Cancer,18,parovi rho < 0,SS,2.5073267,53
+Breast Cancer,18,parovi rho < 0,linearni,2.8175776,53
+Breast Cancer,18,parovi rho < 0,proizvod,2.9416077,53
+Breast Cancer,18,parovi rho < 0,ucestalost,2.3324568,53
+Breast Cancer,18,parovi rho >= 0,Frank,3.0627334,382
+Breast Cancer,18,parovi rho >= 0,SS,3.368711,382
+Breast Cancer,18,parovi rho >= 0,linearni,3.2130642,382
+Breast Cancer,18,parovi rho >= 0,proizvod,7.3959059,382
+Breast Cancer,18,parovi rho >= 0,ucestalost,2.8986599,382
+Breast Cancer,18,trojke rho < 0,Frank,2.8713973,11
+Breast Cancer,18,trojke rho < 0,SS,2.7857756,11
+Breast Cancer,18,trojke rho < 0,linearni,2.6517064,11
+Breast Cancer,18,trojke rho < 0,proizvod,2.6517064,11
+Breast Cancer,18,trojke rho < 0,ucestalost,1.7005994,11
+Breast Cancer,18,trojke rho >= 0,Frank,3.3198259,275
+Breast Cancer,18,trojke rho >= 0,SS,3.6322879,275
+Breast Cancer,18,trojke rho >= 0,linearni,3.6102233,275
+Breast Cancer,18,trojke rho >= 0,proizvod,8.9949673,275
+Breast Cancer,18,trojke rho >= 0,ucestalost,2.7267461,275
+Breast Cancer,19,parovi rho < 0,Frank,2.3654149,48
+Breast Cancer,19,parovi rho < 0,SS,2.2865088,48
+Breast Cancer,19,parovi rho < 0,linearni,2.5454874,48
+Breast Cancer,19,parovi rho < 0,proizvod,3.3286317,48
+Breast Cancer,19,parovi rho < 0,ucestalost,2.6789072,48
+Breast Cancer,19,parovi rho >= 0,Frank,2.8485271,387
+Breast Cancer,19,parovi rho >= 0,SS,2.9045905,387
+Breast Cancer,19,parovi rho >= 0,linearni,3.3488992,387
+Breast Cancer,19,parovi rho >= 0,proizvod,5.9840013,387
+Breast Cancer,19,parovi rho >= 0,ucestalost,2.8714927,387
+Breast Cancer,19,trojke rho < 0,Frank,2.0423205,11
+Breast Cancer,19,trojke rho < 0,SS,1.9570147,11
+Breast Cancer,19,trojke rho < 0,linearni,2.3947571,11
+Breast Cancer,19,trojke rho < 0,proizvod,2.3947571,11
+Breast Cancer,19,trojke rho < 0,ucestalost,2.2073765,11
+Breast Cancer,19,trojke rho >= 0,Frank,2.7203332,275
+Breast Cancer,19,trojke rho >= 0,SS,3.1049507,275
+Breast Cancer,19,trojke rho >= 0,linearni,3.4254446,275
+Breast Cancer,19,trojke rho >= 0,proizvod,7.6343301,275
+Breast Cancer,19,trojke rho >= 0,ucestalost,2.4211399,275
+Breast Cancer,20,parovi rho < 0,Frank,2.4877141,51
+Breast Cancer,20,parovi rho < 0,SS,2.3975709,51
+Breast Cancer,20,parovi rho < 0,linearni,2.6872017,51
+Breast Cancer,20,parovi rho < 0,proizvod,2.6894487,51
+Breast Cancer,20,parovi rho < 0,ucestalost,2.2221275,51
+Breast Cancer,20,parovi rho >= 0,Frank,2.3247929,384
+Breast Cancer,20,parovi rho >= 0,SS,2.4601768,384
+Breast Cancer,20,parovi rho >= 0,linearni,2.8459441,384
+Breast Cancer,20,parovi rho >= 0,proizvod,5.5237962,384
+Breast Cancer,20,parovi rho >= 0,ucestalost,2.2253125,384
+Breast Cancer,20,trojke rho < 0,Frank,2.3705842,10
+Breast Cancer,20,trojke rho < 0,SS,2.2936676,10
+Breast Cancer,20,trojke rho < 0,linearni,2.3694697,10
+Breast Cancer,20,trojke rho < 0,proizvod,2.3694697,10
+Breast Cancer,20,trojke rho < 0,ucestalost,1.4720015,10
+Breast Cancer,20,trojke rho >= 0,Frank,2.498729,276
+Breast Cancer,20,trojke rho >= 0,SS,2.9895888,276
+Breast Cancer,20,trojke rho >= 0,linearni,3.2869954,276
+Breast Cancer,20,trojke rho >= 0,proizvod,7.0718026,276
+Breast Cancer,20,trojke rho >= 0,ucestalost,2.0253343,276
+Breast Cancer,21,parovi rho < 0,Frank,2.0792678,46
+Breast Cancer,21,parovi rho < 0,SS,2.0185795,46
+Breast Cancer,21,parovi rho < 0,linearni,2.2340298,46
+Breast Cancer,21,parovi rho < 0,proizvod,2.4738633,46
+Breast Cancer,21,parovi rho < 0,ucestalost,2.1696009,46
+Breast Cancer,21,parovi rho >= 0,Frank,2.2686226,389
+Breast Cancer,21,parovi rho >= 0,SS,2.5544144,389
+Breast Cancer,21,parovi rho >= 0,linearni,2.7205139,389
+Breast Cancer,21,parovi rho >= 0,proizvod,6.4698257,389
+Breast Cancer,21,parovi rho >= 0,ucestalost,2.1689348,389
+Breast Cancer,21,trojke rho < 0,Frank,2.2135523,12
+Breast Cancer,21,trojke rho < 0,SS,2.1896592,12
+Breast Cancer,21,trojke rho < 0,linearni,2.220573,12
+Breast Cancer,21,trojke rho < 0,proizvod,2.220573,12
+Breast Cancer,21,trojke rho < 0,ucestalost,2.1063779,12
+Breast Cancer,21,trojke rho >= 0,Frank,2.3810522,274
+Breast Cancer,21,trojke rho >= 0,SS,2.8358549,274
+Breast Cancer,21,trojke rho >= 0,linearni,3.0054226,274
+Breast Cancer,21,trojke rho >= 0,proizvod,8.1143732,274
+Breast Cancer,21,trojke rho >= 0,ucestalost,1.9360329,274
+Breast Cancer,22,parovi rho < 0,Frank,3.2173888,50
+Breast Cancer,22,parovi rho < 0,SS,3.2227631,50
+Breast Cancer,22,parovi rho < 0,linearni,3.32814,50
+Breast Cancer,22,parovi rho < 0,proizvod,3.7614949,50
+Breast Cancer,22,parovi rho < 0,ucestalost,3.1448993,50
+Breast Cancer,22,parovi rho >= 0,Frank,2.9370063,385
+Breast Cancer,22,parovi rho >= 0,SS,3.0328212,385
+Breast Cancer,22,parovi rho >= 0,linearni,3.3145202,385
+Breast Cancer,22,parovi rho >= 0,proizvod,7.1001411,385
+Breast Cancer,22,parovi rho >= 0,ucestalost,2.9374618,385
+Breast Cancer,22,trojke rho < 0,Frank,3.3413541,12
+Breast Cancer,22,trojke rho < 0,SS,3.2922557,12
+Breast Cancer,22,trojke rho < 0,linearni,3.5371204,12
+Breast Cancer,22,trojke rho < 0,proizvod,3.5371204,12
+Breast Cancer,22,trojke rho < 0,ucestalost,2.598723,12
+Breast Cancer,22,trojke rho >= 0,Frank,3.1565338,274
+Breast Cancer,22,trojke rho >= 0,SS,3.300861,274
+Breast Cancer,22,trojke rho >= 0,linearni,3.5512603,274
+Breast Cancer,22,trojke rho >= 0,proizvod,8.7071387,274
+Breast Cancer,22,trojke rho >= 0,ucestalost,2.8030449,274
+Breast Cancer,23,parovi rho < 0,Frank,3.129239,45
+Breast Cancer,23,parovi rho < 0,SS,2.89979,45
+Breast Cancer,23,parovi rho < 0,linearni,3.1128044,45
+Breast Cancer,23,parovi rho < 0,proizvod,4.0944825,45
+Breast Cancer,23,parovi rho < 0,ucestalost,2.7238423,45
+Breast Cancer,23,parovi rho >= 0,Frank,3.9645736,390
+Breast Cancer,23,parovi rho >= 0,SS,4.1392322,390
+Breast Cancer,23,parovi rho >= 0,linearni,4.2467471,390
+Breast Cancer,23,parovi rho >= 0,proizvod,4.1605505,390
+Breast Cancer,23,parovi rho >= 0,ucestalost,3.7975335,390
+Breast Cancer,23,trojke rho < 0,Frank,2.5367584,11
+Breast Cancer,23,trojke rho < 0,SS,2.4356127,11
+Breast Cancer,23,trojke rho < 0,linearni,2.6691697,11
+Breast Cancer,23,trojke rho < 0,proizvod,2.6691697,11
+Breast Cancer,23,trojke rho < 0,ucestalost,1.5112382,11
+Breast Cancer,23,trojke rho >= 0,Frank,3.3905959,275
+Breast Cancer,23,trojke rho >= 0,SS,4.0986313,275
+Breast Cancer,23,trojke rho >= 0,linearni,4.1744964,275
+Breast Cancer,23,trojke rho >= 0,proizvod,5.5233013,275
+Breast Cancer,23,trojke rho >= 0,ucestalost,3.0272025,275
+Breast Cancer,24,parovi rho < 0,Frank,2.6209886,46
+Breast Cancer,24,parovi rho < 0,SS,2.6950709,46
+Breast Cancer,24,parovi rho < 0,linearni,2.6047218,46
+Breast Cancer,24,parovi rho < 0,proizvod,4.2077941,46
+Breast Cancer,24,parovi rho < 0,ucestalost,2.7871155,46
+Breast Cancer,24,parovi rho >= 0,Frank,3.3391082,389
+Breast Cancer,24,parovi rho >= 0,SS,3.3391458,389
+Breast Cancer,24,parovi rho >= 0,linearni,3.8433453,389
+Breast Cancer,24,parovi rho >= 0,proizvod,5.3974787,389
+Breast Cancer,24,parovi rho >= 0,ucestalost,3.328364,389
+Breast Cancer,24,trojke rho < 0,Frank,2.3578475,10
+Breast Cancer,24,trojke rho < 0,SS,2.3164686,10
+Breast Cancer,24,trojke rho < 0,linearni,2.7030404,10
+Breast Cancer,24,trojke rho < 0,proizvod,2.7030404,10
+Breast Cancer,24,trojke rho < 0,ucestalost,1.9738611,10
+Breast Cancer,24,trojke rho >= 0,Frank,3.2021775,276
+Breast Cancer,24,trojke rho >= 0,SS,3.4853376,276
+Breast Cancer,24,trojke rho >= 0,linearni,3.9435511,276
+Breast Cancer,24,trojke rho >= 0,proizvod,6.5869719,276
+Breast Cancer,24,trojke rho >= 0,ucestalost,2.9819666,276
+Breast Cancer,25,parovi rho < 0,Frank,2.8554012,51
+Breast Cancer,25,parovi rho < 0,SS,2.836414,51
+Breast Cancer,25,parovi rho < 0,linearni,2.9449843,51
+Breast Cancer,25,parovi rho < 0,proizvod,3.9680491,51
+Breast Cancer,25,parovi rho < 0,ucestalost,2.8078959,51
+Breast Cancer,25,parovi rho >= 0,Frank,2.7610181,384
+Breast Cancer,25,parovi rho >= 0,SS,2.8478897,384
+Breast Cancer,25,parovi rho >= 0,linearni,3.2594986,384
+Breast Cancer,25,parovi rho >= 0,proizvod,5.3806067,384
+Breast Cancer,25,parovi rho >= 0,ucestalost,2.6939339,384
+Breast Cancer,25,trojke rho < 0,Frank,2.9805325,11
+Breast Cancer,25,trojke rho < 0,SS,2.9306788,11
+Breast Cancer,25,trojke rho < 0,linearni,3.1196709,11
+Breast Cancer,25,trojke rho < 0,proizvod,3.1196709,11
+Breast Cancer,25,trojke rho < 0,ucestalost,2.1766244,11
+Breast Cancer,25,trojke rho >= 0,Frank,2.6787791,275
+Breast Cancer,25,trojke rho >= 0,SS,3.200929,275
+Breast Cancer,25,trojke rho >= 0,linearni,3.4997935,275
+Breast Cancer,25,trojke rho >= 0,proizvod,6.9904947,275
+Breast Cancer,25,trojke rho >= 0,ucestalost,2.3632566,275
+Breast Cancer,26,parovi rho < 0,Frank,2.4775129,44
+Breast Cancer,26,parovi rho < 0,SS,2.2382274,44
+Breast Cancer,26,parovi rho < 0,linearni,2.5072864,44
+Breast Cancer,26,parovi rho < 0,proizvod,3.2089845,44
+Breast Cancer,26,parovi rho < 0,ucestalost,2.2357193,44
+Breast Cancer,26,parovi rho >= 0,Frank,2.2332135,391
+Breast Cancer,26,parovi rho >= 0,SS,2.5507096,391
+Breast Cancer,26,parovi rho >= 0,linearni,2.5774076,391
+Breast Cancer,26,parovi rho >= 0,proizvod,5.8024225,391
+Breast Cancer,26,parovi rho >= 0,ucestalost,2.0220517,391
+Breast Cancer,26,trojke rho < 0,Frank,2.7434796,10
+Breast Cancer,26,trojke rho < 0,SS,2.6571691,10
+Breast Cancer,26,trojke rho < 0,linearni,2.8542942,10
+Breast Cancer,26,trojke rho < 0,proizvod,2.8542942,10
+Breast Cancer,26,trojke rho < 0,ucestalost,1.616693,10
+Breast Cancer,26,trojke rho >= 0,Frank,2.5266114,276
+Breast Cancer,26,trojke rho >= 0,SS,3.1290541,276
+Breast Cancer,26,trojke rho >= 0,linearni,3.2557539,276
+Breast Cancer,26,trojke rho >= 0,proizvod,7.2565136,276
+Breast Cancer,26,trojke rho >= 0,ucestalost,1.932796,276
+Breast Cancer,27,parovi rho < 0,Frank,2.8930141,47
+Breast Cancer,27,parovi rho < 0,SS,2.8024732,47
+Breast Cancer,27,parovi rho < 0,linearni,3.1070467,47
+Breast Cancer,27,parovi rho < 0,proizvod,2.5034077,47
+Breast Cancer,27,parovi rho < 0,ucestalost,2.9700783,47
+Breast Cancer,27,parovi rho >= 0,Frank,2.6745988,388
+Breast Cancer,27,parovi rho >= 0,SS,3.1038513,388
+Breast Cancer,27,parovi rho >= 0,linearni,2.973677,388
+Breast Cancer,27,parovi rho >= 0,proizvod,7.8080576,388
+Breast Cancer,27,parovi rho >= 0,ucestalost,2.6749828,388
+Breast Cancer,27,trojke rho < 0,Frank,2.4890135,11
+Breast Cancer,27,trojke rho < 0,SS,2.4758057,11
+Breast Cancer,27,trojke rho < 0,linearni,2.2125321,11
+Breast Cancer,27,trojke rho < 0,proizvod,2.2125321,11
+Breast Cancer,27,trojke rho < 0,ucestalost,2.1108407,11
+Breast Cancer,27,trojke rho >= 0,Frank,2.7508663,275
+Breast Cancer,27,trojke rho >= 0,SS,3.2268202,275
+Breast Cancer,27,trojke rho >= 0,linearni,3.3032544,275
+Breast Cancer,27,trojke rho >= 0,proizvod,9.128349,275
+Breast Cancer,27,trojke rho >= 0,ucestalost,2.4226003,275
+Breast Cancer,28,parovi rho < 0,Frank,2.1842924,55
+Breast Cancer,28,parovi rho < 0,SS,2.0968385,55
+Breast Cancer,28,parovi rho < 0,linearni,2.3030722,55
+Breast Cancer,28,parovi rho < 0,proizvod,2.7271819,55
+Breast Cancer,28,parovi rho < 0,ucestalost,2.0501379,55
+Breast Cancer,28,parovi rho >= 0,Frank,2.5881293,380
+Breast Cancer,28,parovi rho >= 0,SS,2.6225204,380
+Breast Cancer,28,parovi rho >= 0,linearni,3.105942,380
+Breast Cancer,28,parovi rho >= 0,proizvod,5.6275489,380
+Breast Cancer,28,parovi rho >= 0,ucestalost,2.6578152,380
+Breast Cancer,28,trojke rho < 0,Frank,2.305369,11
+Breast Cancer,28,trojke rho < 0,SS,2.1991332,11
+Breast Cancer,28,trojke rho < 0,linearni,2.267395,11
+Breast Cancer,28,trojke rho < 0,proizvod,2.267395,11
+Breast Cancer,28,trojke rho < 0,ucestalost,1.2942318,11
+Breast Cancer,28,trojke rho >= 0,Frank,2.7473556,275
+Breast Cancer,28,trojke rho >= 0,SS,3.0612137,275
+Breast Cancer,28,trojke rho >= 0,linearni,3.2316866,275
+Breast Cancer,28,trojke rho >= 0,proizvod,7.7496107,275
+Breast Cancer,28,trojke rho >= 0,ucestalost,2.3812294,275
+Breast Cancer,29,parovi rho < 0,Frank,3.3439169,47
+Breast Cancer,29,parovi rho < 0,SS,3.2926082,47
+Breast Cancer,29,parovi rho < 0,linearni,3.4239234,47
+Breast Cancer,29,parovi rho < 0,proizvod,4.3328158,47
+Breast Cancer,29,parovi rho < 0,ucestalost,3.1437655,47
+Breast Cancer,29,parovi rho >= 0,Frank,2.9449746,388
+Breast Cancer,29,parovi rho >= 0,SS,3.1106375,388
+Breast Cancer,29,parovi rho >= 0,linearni,3.2539391,388
+Breast Cancer,29,parovi rho >= 0,proizvod,5.7473781,388
+Breast Cancer,29,parovi rho >= 0,ucestalost,2.8115434,388
+Breast Cancer,29,trojke rho < 0,Frank,3.3731357,10
+Breast Cancer,29,trojke rho < 0,SS,3.299329,10
+Breast Cancer,29,trojke rho < 0,linearni,3.7296282,10
+Breast Cancer,29,trojke rho < 0,proizvod,3.7296282,10
+Breast Cancer,29,trojke rho < 0,ucestalost,2.4782402,10
+Breast Cancer,29,trojke rho >= 0,Frank,2.8895921,276
+Breast Cancer,29,trojke rho >= 0,SS,3.27815,276
+Breast Cancer,29,trojke rho >= 0,linearni,3.5423685,276
+Breast Cancer,29,trojke rho >= 0,proizvod,7.2553886,276
+Breast Cancer,29,trojke rho >= 0,ucestalost,2.5096486,276
+Breast Cancer,30,parovi rho < 0,Frank,3.4085281,50
+Breast Cancer,30,parovi rho < 0,SS,3.1816664,50
+Breast Cancer,30,parovi rho < 0,linearni,3.4654792,50
+Breast Cancer,30,parovi rho < 0,proizvod,3.2039121,50
+Breast Cancer,30,parovi rho < 0,ucestalost,2.9703619,50
+Breast Cancer,30,parovi rho >= 0,Frank,2.9267309,385
+Breast Cancer,30,parovi rho >= 0,SS,3.3030099,385
+Breast Cancer,30,parovi rho >= 0,linearni,3.1465271,385
+Breast Cancer,30,parovi rho >= 0,proizvod,6.8655829,385
+Breast Cancer,30,parovi rho >= 0,ucestalost,2.6692766,385
+Breast Cancer,30,trojke rho < 0,Frank,3.52842,11
+Breast Cancer,30,trojke rho < 0,SS,3.41843,11
+Breast Cancer,30,trojke rho < 0,linearni,3.4119759,11
+Breast Cancer,30,trojke rho < 0,proizvod,3.4119759,11
+Breast Cancer,30,trojke rho < 0,ucestalost,2.0503902,11
+Breast Cancer,30,trojke rho >= 0,Frank,3.1772248,275
+Breast Cancer,30,trojke rho >= 0,SS,3.6647762,275
+Breast Cancer,30,trojke rho >= 0,linearni,3.527368,275
+Breast Cancer,30,trojke rho >= 0,proizvod,8.4633761,275
+Breast Cancer,30,trojke rho >= 0,ucestalost,2.444677,275
+Breast Cancer,31,parovi rho < 0,Frank,2.2576442,45
+Breast Cancer,31,parovi rho < 0,SS,2.1835102,45
+Breast Cancer,31,parovi rho < 0,linearni,2.298345,45
+Breast Cancer,31,parovi rho < 0,proizvod,3.5828517,45
+Breast Cancer,31,parovi rho < 0,ucestalost,2.0692445,45
+Breast Cancer,31,parovi rho >= 0,Frank,2.5413119,390
+Breast Cancer,31,parovi rho >= 0,SS,2.983618,390
+Breast Cancer,31,parovi rho >= 0,linearni,2.7311139,390
+Breast Cancer,31,parovi rho >= 0,proizvod,5.1038192,390
+Breast Cancer,31,parovi rho >= 0,ucestalost,2.2829832,390
+Breast Cancer,31,trojke rho < 0,Frank,2.4313797,11
+Breast Cancer,31,trojke rho < 0,SS,2.3750371,11
+Breast Cancer,31,trojke rho < 0,linearni,2.6187595,11
+Breast Cancer,31,trojke rho < 0,proizvod,2.6187595,11
+Breast Cancer,31,trojke rho < 0,ucestalost,1.8023249,11
+Breast Cancer,31,trojke rho >= 0,Frank,2.6456559,275
+Breast Cancer,31,trojke rho >= 0,SS,3.4795933,275
+Breast Cancer,31,trojke rho >= 0,linearni,3.3466416,275
+Breast Cancer,31,trojke rho >= 0,proizvod,6.5910838,275
+Breast Cancer,31,trojke rho >= 0,ucestalost,2.1721867,275
+Breast Cancer,32,parovi rho < 0,Frank,2.3235495,51
+Breast Cancer,32,parovi rho < 0,SS,2.287229,51
+Breast Cancer,32,parovi rho < 0,linearni,2.4028432,51
+Breast Cancer,32,parovi rho < 0,proizvod,3.4608001,51
+Breast Cancer,32,parovi rho < 0,ucestalost,2.1789598,51
+Breast Cancer,32,parovi rho >= 0,Frank,2.5494782,384
+Breast Cancer,32,parovi rho >= 0,SS,2.7624094,384
+Breast Cancer,32,parovi rho >= 0,linearni,2.9714771,384
+Breast Cancer,32,parovi rho >= 0,proizvod,6.5593207,384
+Breast Cancer,32,parovi rho >= 0,ucestalost,2.4736131,384
+Breast Cancer,32,trojke rho < 0,Frank,2.5760651,11
+Breast Cancer,32,trojke rho < 0,SS,2.4791779,11
+Breast Cancer,32,trojke rho < 0,linearni,2.6882609,11
+Breast Cancer,32,trojke rho < 0,proizvod,2.6882609,11
+Breast Cancer,32,trojke rho < 0,ucestalost,1.6196771,11
+Breast Cancer,32,trojke rho >= 0,Frank,2.7070486,275
+Breast Cancer,32,trojke rho >= 0,SS,3.074265,275
+Breast Cancer,32,trojke rho >= 0,linearni,3.1464147,275
+Breast Cancer,32,trojke rho >= 0,proizvod,8.3706546,275
+Breast Cancer,32,trojke rho >= 0,ucestalost,2.1253664,275
+Breast Cancer,33,parovi rho < 0,Frank,2.3719533,53
+Breast Cancer,33,parovi rho < 0,SS,2.3532546,53
+Breast Cancer,33,parovi rho < 0,linearni,2.4183611,53
+Breast Cancer,33,parovi rho < 0,proizvod,3.6411138,53
+Breast Cancer,33,parovi rho < 0,ucestalost,2.0996212,53
+Breast Cancer,33,parovi rho >= 0,Frank,3.0410486,382
+Breast Cancer,33,parovi rho >= 0,SS,3.2412477,382
+Breast Cancer,33,parovi rho >= 0,linearni,3.4442089,382
+Breast Cancer,33,parovi rho >= 0,proizvod,4.3485497,382
+Breast Cancer,33,parovi rho >= 0,ucestalost,2.8767425,382
+Breast Cancer,33,trojke rho < 0,Frank,2.75489,11
+Breast Cancer,33,trojke rho < 0,SS,2.6276648,11
+Breast Cancer,33,trojke rho < 0,linearni,3.0198195,11
+Breast Cancer,33,trojke rho < 0,proizvod,3.0198195,11
+Breast Cancer,33,trojke rho < 0,ucestalost,1.61144,11
+Breast Cancer,33,trojke rho >= 0,Frank,3.0013831,275
+Breast Cancer,33,trojke rho >= 0,SS,3.6818279,275
+Breast Cancer,33,trojke rho >= 0,linearni,3.7589002,275
+Breast Cancer,33,trojke rho >= 0,proizvod,5.8897763,275
+Breast Cancer,33,trojke rho >= 0,ucestalost,2.5800661,275
+Breast Cancer,34,parovi rho < 0,Frank,2.4535543,48
+Breast Cancer,34,parovi rho < 0,SS,2.440911,48
+Breast Cancer,34,parovi rho < 0,linearni,2.562999,48
+Breast Cancer,34,parovi rho < 0,proizvod,3.2764788,48
+Breast Cancer,34,parovi rho < 0,ucestalost,2.5723022,48
+Breast Cancer,34,parovi rho >= 0,Frank,2.4959505,387
+Breast Cancer,34,parovi rho >= 0,SS,2.6885222,387
+Breast Cancer,34,parovi rho >= 0,linearni,2.9293694,387
+Breast Cancer,34,parovi rho >= 0,proizvod,5.8934743,387
+Breast Cancer,34,parovi rho >= 0,ucestalost,2.5066424,387
+Breast Cancer,34,trojke rho < 0,Frank,2.4483887,9
+Breast Cancer,34,trojke rho < 0,SS,2.4260725,9
+Breast Cancer,34,trojke rho < 0,linearni,2.3914604,9
+Breast Cancer,34,trojke rho < 0,proizvod,2.3914604,9
+Breast Cancer,34,trojke rho < 0,ucestalost,1.8081225,9
+Breast Cancer,34,trojke rho >= 0,Frank,2.5563003,277
+Breast Cancer,34,trojke rho >= 0,SS,3.03949,277
+Breast Cancer,34,trojke rho >= 0,linearni,3.2025517,277
+Breast Cancer,34,trojke rho >= 0,proizvod,7.4229728,277
+Breast Cancer,34,trojke rho >= 0,ucestalost,2.2320617,277
+Breast Cancer,35,parovi rho < 0,Frank,2.5085256,51
+Breast Cancer,35,parovi rho < 0,SS,2.5940103,51
+Breast Cancer,35,parovi rho < 0,linearni,2.7446369,51
+Breast Cancer,35,parovi rho < 0,proizvod,3.8145052,51
+Breast Cancer,35,parovi rho < 0,ucestalost,2.9664625,51
+Breast Cancer,35,parovi rho >= 0,Frank,3.016005,384
+Breast Cancer,35,parovi rho >= 0,SS,2.9532395,384
+Breast Cancer,35,parovi rho >= 0,linearni,3.5077766,384
+Breast Cancer,35,parovi rho >= 0,proizvod,6.1350035,384
+Breast Cancer,35,parovi rho >= 0,ucestalost,3.1673144,384
+Breast Cancer,35,trojke rho < 0,Frank,1.8427414,11
+Breast Cancer,35,trojke rho < 0,SS,1.7996418,11
+Breast Cancer,35,trojke rho < 0,linearni,2.3753252,11
+Breast Cancer,35,trojke rho < 0,proizvod,2.3753252,11
+Breast Cancer,35,trojke rho < 0,ucestalost,2.2820256,11
+Breast Cancer,35,trojke rho >= 0,Frank,2.6531035,275
+Breast Cancer,35,trojke rho >= 0,SS,2.8466436,275
+Breast Cancer,35,trojke rho >= 0,linearni,3.2554821,275
+Breast Cancer,35,trojke rho >= 0,proizvod,7.7306691,275
+Breast Cancer,35,trojke rho >= 0,ucestalost,2.5650097,275
+Breast Cancer,36,parovi rho < 0,Frank,2.299926,44
+Breast Cancer,36,parovi rho < 0,SS,2.2061002,44
+Breast Cancer,36,parovi rho < 0,linearni,2.2891712,44
+Breast Cancer,36,parovi rho < 0,proizvod,3.6888616,44
+Breast Cancer,36,parovi rho < 0,ucestalost,2.1547983,44
+Breast Cancer,36,parovi rho >= 0,Frank,3.0025756,391
+Breast Cancer,36,parovi rho >= 0,SS,3.3178908,391
+Breast Cancer,36,parovi rho >= 0,linearni,3.3231755,391
+Breast Cancer,36,parovi rho >= 0,proizvod,4.8611578,391
+Breast Cancer,36,parovi rho >= 0,ucestalost,2.8544335,391
+Breast Cancer,36,trojke rho < 0,Frank,2.5293715,10
+Breast Cancer,36,trojke rho < 0,SS,2.4773665,10
+Breast Cancer,36,trojke rho < 0,linearni,2.8999548,10
+Breast Cancer,36,trojke rho < 0,proizvod,2.8999548,10
+Breast Cancer,36,trojke rho < 0,ucestalost,1.9047642,10
+Breast Cancer,36,trojke rho >= 0,Frank,3.1039573,276
+Breast Cancer,36,trojke rho >= 0,SS,3.8656552,276
+Breast Cancer,36,trojke rho >= 0,linearni,3.9298455,276
+Breast Cancer,36,trojke rho >= 0,proizvod,5.8907799,276
+Breast Cancer,36,trojke rho >= 0,ucestalost,2.7563788,276
+Breast Cancer,37,parovi rho < 0,Frank,2.7518811,43
+Breast Cancer,37,parovi rho < 0,SS,2.5035745,43
+Breast Cancer,37,parovi rho < 0,linearni,2.7368642,43
+Breast Cancer,37,parovi rho < 0,proizvod,3.538786,43
+Breast Cancer,37,parovi rho < 0,ucestalost,2.4165928,43
+Breast Cancer,37,parovi rho >= 0,Frank,3.2619364,392
+Breast Cancer,37,parovi rho >= 0,SS,3.5482751,392
+Breast Cancer,37,parovi rho >= 0,linearni,3.5283091,392
+Breast Cancer,37,parovi rho >= 0,proizvod,4.9089006,392
+Breast Cancer,37,parovi rho >= 0,ucestalost,3.1014267,392
+Breast Cancer,37,trojke rho < 0,Frank,2.7357775,9
+Breast Cancer,37,trojke rho < 0,SS,2.626897,9
+Breast Cancer,37,trojke rho < 0,linearni,2.8189422,9
+Breast Cancer,37,trojke rho < 0,proizvod,2.8189422,9
+Breast Cancer,37,trojke rho < 0,ucestalost,1.663656,9
+Breast Cancer,37,trojke rho >= 0,Frank,3.0988056,277
+Breast Cancer,37,trojke rho >= 0,SS,3.8450565,277
+Breast Cancer,37,trojke rho >= 0,linearni,3.8867081,277
+Breast Cancer,37,trojke rho >= 0,proizvod,6.1661392,277
+Breast Cancer,37,trojke rho >= 0,ucestalost,2.7533567,277
+Breast Cancer,38,parovi rho < 0,Frank,2.2409628,48
+Breast Cancer,38,parovi rho < 0,SS,2.2172952,48
+Breast Cancer,38,parovi rho < 0,linearni,2.4581705,48
+Breast Cancer,38,parovi rho < 0,proizvod,3.1012626,48
+Breast Cancer,38,parovi rho < 0,ucestalost,2.3104714,48
+Breast Cancer,38,parovi rho >= 0,Frank,2.7396072,387
+Breast Cancer,38,parovi rho >= 0,SS,3.1401359,387
+Breast Cancer,38,parovi rho >= 0,linearni,3.0256475,387
+Breast Cancer,38,parovi rho >= 0,proizvod,7.4042097,387
+Breast Cancer,38,parovi rho >= 0,ucestalost,2.7790634,387
+Breast Cancer,38,trojke rho < 0,Frank,2.0440546,11
+Breast Cancer,38,trojke rho < 0,SS,1.984046,11
+Breast Cancer,38,trojke rho < 0,linearni,2.1758866,11
+Breast Cancer,38,trojke rho < 0,proizvod,2.1758866,11
+Breast Cancer,38,trojke rho < 0,ucestalost,1.4998645,11
+Breast Cancer,38,trojke rho >= 0,Frank,2.7676046,275
+Breast Cancer,38,trojke rho >= 0,SS,3.2899512,275
+Breast Cancer,38,trojke rho >= 0,linearni,3.2829695,275
+Breast Cancer,38,trojke rho >= 0,proizvod,8.7322101,275
+Breast Cancer,38,trojke rho >= 0,ucestalost,2.3558191,275
+Breast Cancer,39,parovi rho < 0,Frank,2.5826466,46
+Breast Cancer,39,parovi rho < 0,SS,2.5797627,46
+Breast Cancer,39,parovi rho < 0,linearni,2.6472143,46
+Breast Cancer,39,parovi rho < 0,proizvod,3.8995167,46
+Breast Cancer,39,parovi rho < 0,ucestalost,2.4000096,46
+Breast Cancer,39,parovi rho >= 0,Frank,2.4575536,389
+Breast Cancer,39,parovi rho >= 0,SS,2.6929111,389
+Breast Cancer,39,parovi rho >= 0,linearni,2.8943422,389
+Breast Cancer,39,parovi rho >= 0,proizvod,5.5108007,389
+Breast Cancer,39,parovi rho >= 0,ucestalost,2.26161,389
+Breast Cancer,39,trojke rho < 0,Frank,3.0328954,11
+Breast Cancer,39,trojke rho < 0,SS,2.9371064,11
+Breast Cancer,39,trojke rho < 0,linearni,3.2275346,11
+Breast Cancer,39,trojke rho < 0,proizvod,3.2275346,11
+Breast Cancer,39,trojke rho < 0,ucestalost,1.999379,11
+Breast Cancer,39,trojke rho >= 0,Frank,2.7535578,275
+Breast Cancer,39,trojke rho >= 0,SS,3.3471372,275
+Breast Cancer,39,trojke rho >= 0,linearni,3.5338283,275
+Breast Cancer,39,trojke rho >= 0,proizvod,6.9904931,275
+Breast Cancer,39,trojke rho >= 0,ucestalost,2.228641,275
+Diabetes,0,parovi rho < 0,Frank,2.020464,8
+Diabetes,0,parovi rho < 0,SS,2.2220139,8
+Diabetes,0,parovi rho < 0,linearni,2.1550026,8
+Diabetes,0,parovi rho < 0,proizvod,4.2775932,8
+Diabetes,0,parovi rho < 0,ucestalost,2.2819995,8
+Diabetes,0,parovi rho >= 0,Frank,4.1523264,28
+Diabetes,0,parovi rho >= 0,SS,4.0255322,28
+Diabetes,0,parovi rho >= 0,linearni,4.3476498,28
+Diabetes,0,parovi rho >= 0,proizvod,3.3233503,28
+Diabetes,0,parovi rho >= 0,ucestalost,4.0897629,28
+Diabetes,0,trojke rho < 0,Frank,2.3874556,22
+Diabetes,0,trojke rho < 0,SS,2.1533302,22
+Diabetes,0,trojke rho < 0,linearni,3.2317056,22
+Diabetes,0,trojke rho < 0,proizvod,3.2317056,22
+Diabetes,0,trojke rho < 0,ucestalost,1.5877112,22
+Diabetes,0,trojke rho >= 0,Frank,3.6725899,62
+Diabetes,0,trojke rho >= 0,SS,3.935734,62
+Diabetes,0,trojke rho >= 0,linearni,4.2930387,62
+Diabetes,0,trojke rho >= 0,proizvod,4.2651987,62
+Diabetes,0,trojke rho >= 0,ucestalost,4.142016,62
+Diabetes,1,parovi rho < 0,Frank,4.0172099,7
+Diabetes,1,parovi rho < 0,SS,4.1007272,7
+Diabetes,1,parovi rho < 0,linearni,4.2526043,7
+Diabetes,1,parovi rho < 0,proizvod,4.0535759,7
+Diabetes,1,parovi rho < 0,ucestalost,4.0750281,7
+Diabetes,1,parovi rho >= 0,Frank,3.7555611,29
+Diabetes,1,parovi rho >= 0,SS,3.9865182,29
+Diabetes,1,parovi rho >= 0,linearni,3.8120455,29
+Diabetes,1,parovi rho >= 0,proizvod,7.8663968,29
+Diabetes,1,parovi rho >= 0,ucestalost,3.9431428,29
+Diabetes,1,trojke rho < 0,Frank,3.1988266,23
+Diabetes,1,trojke rho < 0,SS,3.2093904,23
+Diabetes,1,trojke rho < 0,linearni,3.1389431,23
+Diabetes,1,trojke rho < 0,proizvod,3.1389431,23
+Diabetes,1,trojke rho < 0,ucestalost,2.9380786,23
+Diabetes,1,trojke rho >= 0,Frank,4.0087786,61
+Diabetes,1,trojke rho >= 0,SS,3.9385877,61
+Diabetes,1,trojke rho >= 0,linearni,3.7802621,61
+Diabetes,1,trojke rho >= 0,proizvod,10.307734,61
+Diabetes,1,trojke rho >= 0,ucestalost,3.7408927,61
+Diabetes,2,parovi rho < 0,Frank,2.3349435,7
+Diabetes,2,parovi rho < 0,SS,2.6467304,7
+Diabetes,2,parovi rho < 0,linearni,2.5952056,7
+Diabetes,2,parovi rho < 0,proizvod,5.3825469,7
+Diabetes,2,parovi rho < 0,ucestalost,2.1961978,7
+Diabetes,2,parovi rho >= 0,Frank,4.3300312,29
+Diabetes,2,parovi rho >= 0,SS,4.040644,29
+Diabetes,2,parovi rho >= 0,linearni,4.5486215,29
+Diabetes,2,parovi rho >= 0,proizvod,2.6414713,29
+Diabetes,2,parovi rho >= 0,ucestalost,4.2935054,29
+Diabetes,2,trojke rho < 0,Frank,2.9370887,22
+Diabetes,2,trojke rho < 0,SS,2.5912515,22
+Diabetes,2,trojke rho < 0,linearni,3.9965411,22
+Diabetes,2,trojke rho < 0,proizvod,3.9965411,22
+Diabetes,2,trojke rho < 0,ucestalost,2.2999213,22
+Diabetes,2,trojke rho >= 0,Frank,3.3725478,62
+Diabetes,2,trojke rho >= 0,SS,3.5094461,62
+Diabetes,2,trojke rho >= 0,linearni,3.9582156,62
+Diabetes,2,trojke rho >= 0,proizvod,4.2342809,62
+Diabetes,2,trojke rho >= 0,ucestalost,3.7839594,62
+Diabetes,3,parovi rho < 0,Frank,2.4036616,8
+Diabetes,3,parovi rho < 0,SS,2.6650809,8
+Diabetes,3,parovi rho < 0,linearni,2.5306683,8
+Diabetes,3,parovi rho < 0,proizvod,5.3629716,8
+Diabetes,3,parovi rho < 0,ucestalost,2.4853463,8
+Diabetes,3,parovi rho >= 0,Frank,3.9206493,28
+Diabetes,3,parovi rho >= 0,SS,3.8205873,28
+Diabetes,3,parovi rho >= 0,linearni,3.9987545,28
+Diabetes,3,parovi rho >= 0,proizvod,3.0201907,28
+Diabetes,3,parovi rho >= 0,ucestalost,4.0102665,28
+Diabetes,3,trojke rho < 0,Frank,2.7204515,23
+Diabetes,3,trojke rho < 0,SS,2.3738149,23
+Diabetes,3,trojke rho < 0,linearni,3.7594269,23
+Diabetes,3,trojke rho < 0,proizvod,3.7594269,23
+Diabetes,3,trojke rho < 0,ucestalost,2.3113378,23
+Diabetes,3,trojke rho >= 0,Frank,3.2795146,61
+Diabetes,3,trojke rho >= 0,SS,3.5273073,61
+Diabetes,3,trojke rho >= 0,linearni,3.8629701,61
+Diabetes,3,trojke rho >= 0,proizvod,4.3197301,61
+Diabetes,3,trojke rho >= 0,ucestalost,3.9811464,61
+Diabetes,4,parovi rho < 0,Frank,3.2289884,8
+Diabetes,4,parovi rho < 0,SS,3.0165712,8
+Diabetes,4,parovi rho < 0,linearni,3.4436909,8
+Diabetes,4,parovi rho < 0,proizvod,4.3858832,8
+Diabetes,4,parovi rho < 0,ucestalost,3.3726779,8
+Diabetes,4,parovi rho >= 0,Frank,3.7198214,28
+Diabetes,4,parovi rho >= 0,SS,3.916085,28
+Diabetes,4,parovi rho >= 0,linearni,3.6736754,28
+Diabetes,4,parovi rho >= 0,proizvod,7.455793,28
+Diabetes,4,parovi rho >= 0,ucestalost,3.8799515,28
+Diabetes,4,trojke rho < 0,Frank,3.8121388,22
+Diabetes,4,trojke rho < 0,SS,3.6342773,22
+Diabetes,4,trojke rho < 0,linearni,3.9033299,22
+Diabetes,4,trojke rho < 0,proizvod,3.9033299,22
+Diabetes,4,trojke rho < 0,ucestalost,2.9820596,22
+Diabetes,4,trojke rho >= 0,Frank,3.956763,62
+Diabetes,4,trojke rho >= 0,SS,3.920366,62
+Diabetes,4,trojke rho >= 0,linearni,3.6828494,62
+Diabetes,4,trojke rho >= 0,proizvod,9.864101,62
+Diabetes,4,trojke rho >= 0,ucestalost,3.5940831,62
+Diabetes,5,parovi rho < 0,Frank,3.1146272,7
+Diabetes,5,parovi rho < 0,SS,3.5127972,7
+Diabetes,5,parovi rho < 0,linearni,3.4153976,7
+Diabetes,5,parovi rho < 0,proizvod,5.5676295,7
+Diabetes,5,parovi rho < 0,ucestalost,3.0614755,7
+Diabetes,5,parovi rho >= 0,Frank,3.5510239,29
+Diabetes,5,parovi rho >= 0,SS,3.3475651,29
+Diabetes,5,parovi rho >= 0,linearni,3.7881153,29
+Diabetes,5,parovi rho >= 0,proizvod,3.8635251,29
+Diabetes,5,parovi rho >= 0,ucestalost,3.6492582,29
+Diabetes,5,trojke rho < 0,Frank,2.7953805,23
+Diabetes,5,trojke rho < 0,SS,2.6195403,23
+Diabetes,5,trojke rho < 0,linearni,3.3643384,23
+Diabetes,5,trojke rho < 0,proizvod,3.3643384,23
+Diabetes,5,trojke rho < 0,ucestalost,1.8277954,23
+Diabetes,5,trojke rho >= 0,Frank,2.6609001,61
+Diabetes,5,trojke rho >= 0,SS,2.7129388,61
+Diabetes,5,trojke rho >= 0,linearni,3.133317,61
+Diabetes,5,trojke rho >= 0,proizvod,5.9337464,61
+Diabetes,5,trojke rho >= 0,ucestalost,2.9910724,61
+Diabetes,6,parovi rho < 0,Frank,1.9063706,8
+Diabetes,6,parovi rho < 0,SS,1.67594,8
+Diabetes,6,parovi rho < 0,linearni,2.0699797,8
+Diabetes,6,parovi rho < 0,proizvod,4.2284934,8
+Diabetes,6,parovi rho < 0,ucestalost,2.073651,8
+Diabetes,6,parovi rho >= 0,Frank,3.8443677,28
+Diabetes,6,parovi rho >= 0,SS,3.7308619,28
+Diabetes,6,parovi rho >= 0,linearni,4.0664729,28
+Diabetes,6,parovi rho >= 0,proizvod,2.9036554,28
+Diabetes,6,parovi rho >= 0,ucestalost,3.7997888,28
+Diabetes,6,trojke rho < 0,Frank,2.6131503,22
+Diabetes,6,trojke rho < 0,SS,2.3719666,22
+Diabetes,6,trojke rho < 0,linearni,3.1972032,22
+Diabetes,6,trojke rho < 0,proizvod,3.1972032,22
+Diabetes,6,trojke rho < 0,ucestalost,1.5591019,22
+Diabetes,6,trojke rho >= 0,Frank,2.9858456,62
+Diabetes,6,trojke rho >= 0,SS,3.3537429,62
+Diabetes,6,trojke rho >= 0,linearni,3.6452941,62
+Diabetes,6,trojke rho >= 0,proizvod,4.5504309,62
+Diabetes,6,trojke rho >= 0,ucestalost,3.4619482,62
+Diabetes,7,parovi rho < 0,Frank,2.4571272,8
+Diabetes,7,parovi rho < 0,SS,2.6855117,8
+Diabetes,7,parovi rho < 0,linearni,2.621193,8
+Diabetes,7,parovi rho < 0,proizvod,5.4510405,8
+Diabetes,7,parovi rho < 0,ucestalost,2.5005542,8
+Diabetes,7,parovi rho >= 0,Frank,2.9502426,28
+Diabetes,7,parovi rho >= 0,SS,2.7937285,28
+Diabetes,7,parovi rho >= 0,linearni,3.1821965,28
+Diabetes,7,parovi rho >= 0,proizvod,3.9126429,28
+Diabetes,7,parovi rho >= 0,ucestalost,2.9604853,28
+Diabetes,7,trojke rho < 0,Frank,3.1002595,22
+Diabetes,7,trojke rho < 0,SS,2.7689412,22
+Diabetes,7,trojke rho < 0,linearni,4.0959579,22
+Diabetes,7,trojke rho < 0,proizvod,4.0959579,22
+Diabetes,7,trojke rho < 0,ucestalost,2.2473889,22
+Diabetes,7,trojke rho >= 0,Frank,2.6661389,62
+Diabetes,7,trojke rho >= 0,SS,2.7757378,62
+Diabetes,7,trojke rho >= 0,linearni,3.221786,62
+Diabetes,7,trojke rho >= 0,proizvod,5.8155461,62
+Diabetes,7,trojke rho >= 0,ucestalost,2.8514379,62
+Diabetes,8,parovi rho < 0,Frank,2.6256142,7
+Diabetes,8,parovi rho < 0,SS,2.7419192,7
+Diabetes,8,parovi rho < 0,linearni,2.8249111,7
+Diabetes,8,parovi rho < 0,proizvod,4.0251168,7
+Diabetes,8,parovi rho < 0,ucestalost,2.630092,7
+Diabetes,8,parovi rho >= 0,Frank,3.0095218,29
+Diabetes,8,parovi rho >= 0,SS,3.0701022,29
+Diabetes,8,parovi rho >= 0,linearni,3.152732,29
+Diabetes,8,parovi rho >= 0,proizvod,5.5327824,29
+Diabetes,8,parovi rho >= 0,ucestalost,3.097298,29
+Diabetes,8,trojke rho < 0,Frank,2.6542868,22
+Diabetes,8,trojke rho < 0,SS,2.4945195,22
+Diabetes,8,trojke rho < 0,linearni,3.0007148,22
+Diabetes,8,trojke rho < 0,proizvod,3.0007148,22
+Diabetes,8,trojke rho < 0,ucestalost,1.8554444,22
+Diabetes,8,trojke rho >= 0,Frank,2.9200016,62
+Diabetes,8,trojke rho >= 0,SS,2.9787179,62
+Diabetes,8,trojke rho >= 0,linearni,3.1318431,62
+Diabetes,8,trojke rho >= 0,proizvod,8.0685697,62
+Diabetes,8,trojke rho >= 0,ucestalost,2.8197487,62
+Diabetes,9,parovi rho < 0,Frank,2.5140865,7
+Diabetes,9,parovi rho < 0,SS,2.3583759,7
+Diabetes,9,parovi rho < 0,linearni,2.7268037,7
+Diabetes,9,parovi rho < 0,proizvod,2.8697591,7
+Diabetes,9,parovi rho < 0,ucestalost,2.5108618,7
+Diabetes,9,parovi rho >= 0,Frank,3.6150207,29
+Diabetes,9,parovi rho >= 0,SS,3.8769188,29
+Diabetes,9,parovi rho >= 0,linearni,3.5946697,29
+Diabetes,9,parovi rho >= 0,proizvod,7.8999499,29
+Diabetes,9,parovi rho >= 0,ucestalost,3.886003,29
+Diabetes,9,trojke rho < 0,Frank,2.937899,22
+Diabetes,9,trojke rho < 0,SS,2.9025638,22
+Diabetes,9,trojke rho < 0,linearni,2.692645,22
+Diabetes,9,trojke rho < 0,proizvod,2.692645,22
+Diabetes,9,trojke rho < 0,ucestalost,2.776301,22
+Diabetes,9,trojke rho >= 0,Frank,4.301591,62
+Diabetes,9,trojke rho >= 0,SS,4.2655744,62
+Diabetes,9,trojke rho >= 0,linearni,3.9926384,62
+Diabetes,9,trojke rho >= 0,proizvod,10.426729,62
+Diabetes,9,trojke rho >= 0,ucestalost,3.962242,62
+Diabetes,10,parovi rho < 0,Frank,2.9353944,8
+Diabetes,10,parovi rho < 0,SS,3.4980189,8
+Diabetes,10,parovi rho < 0,linearni,3.1141287,8
+Diabetes,10,parovi rho < 0,proizvod,6.4765457,8
+Diabetes,10,parovi rho < 0,ucestalost,3.11171,8
+Diabetes,10,parovi rho >= 0,Frank,3.2888042,28
+Diabetes,10,parovi rho >= 0,SS,3.7007841,28
+Diabetes,10,parovi rho >= 0,linearni,3.3931387,28
+Diabetes,10,parovi rho >= 0,proizvod,7.3698113,28
+Diabetes,10,parovi rho >= 0,ucestalost,3.4851634,28
+Diabetes,10,trojke rho < 0,Frank,3.0026295,23
+Diabetes,10,trojke rho < 0,SS,2.7644487,23
+Diabetes,10,trojke rho < 0,linearni,3.7622687,23
+Diabetes,10,trojke rho < 0,proizvod,3.7622687,23
+Diabetes,10,trojke rho < 0,ucestalost,1.936885,23
+Diabetes,10,trojke rho >= 0,Frank,3.3352844,61
+Diabetes,10,trojke rho >= 0,SS,3.5438551,61
+Diabetes,10,trojke rho >= 0,linearni,3.3868363,61
+Diabetes,10,trojke rho >= 0,proizvod,9.3159993,61
+Diabetes,10,trojke rho >= 0,ucestalost,3.0358759,61
+Diabetes,11,parovi rho < 0,Frank,2.8539836,8
+Diabetes,11,parovi rho < 0,SS,3.0977942,8
+Diabetes,11,parovi rho < 0,linearni,3.1133171,8
+Diabetes,11,parovi rho < 0,proizvod,5.4295298,8
+Diabetes,11,parovi rho < 0,ucestalost,3.2558811,8
+Diabetes,11,parovi rho >= 0,Frank,2.8324085,28
+Diabetes,11,parovi rho >= 0,SS,2.7499856,28
+Diabetes,11,parovi rho >= 0,linearni,3.0768533,28
+Diabetes,11,parovi rho >= 0,proizvod,4.1316948,28
+Diabetes,11,parovi rho >= 0,ucestalost,2.8237492,28
+Diabetes,11,trojke rho < 0,Frank,2.9745837,21
+Diabetes,11,trojke rho < 0,SS,2.6002899,21
+Diabetes,11,trojke rho < 0,linearni,4.1023186,21
+Diabetes,11,trojke rho < 0,proizvod,4.1023186,21
+Diabetes,11,trojke rho < 0,ucestalost,2.7581711,21
+Diabetes,11,trojke rho >= 0,Frank,2.4500513,63
+Diabetes,11,trojke rho >= 0,SS,2.4821218,63
+Diabetes,11,trojke rho >= 0,linearni,2.8747744,63
+Diabetes,11,trojke rho >= 0,proizvod,6.0626689,63
+Diabetes,11,trojke rho >= 0,ucestalost,2.5692603,63
+Diabetes,12,parovi rho < 0,Frank,2.0475858,7
+Diabetes,12,parovi rho < 0,SS,2.3642811,7
+Diabetes,12,parovi rho < 0,linearni,2.2850833,7
+Diabetes,12,parovi rho < 0,proizvod,5.168238,7
+Diabetes,12,parovi rho < 0,ucestalost,2.0103039,7
+Diabetes,12,parovi rho >= 0,Frank,3.1529817,29
+Diabetes,12,parovi rho >= 0,SS,3.225546,29
+Diabetes,12,parovi rho >= 0,linearni,3.1566016,29
+Diabetes,12,parovi rho >= 0,proizvod,4.1988297,29
+Diabetes,12,parovi rho >= 0,ucestalost,3.0164687,29
+Diabetes,12,trojke rho < 0,Frank,2.4015841,23
+Diabetes,12,trojke rho < 0,SS,2.1171107,23
+Diabetes,12,trojke rho < 0,linearni,3.2372789,23
+Diabetes,12,trojke rho < 0,proizvod,3.2372789,23
+Diabetes,12,trojke rho < 0,ucestalost,1.7450486,23
+Diabetes,12,trojke rho >= 0,Frank,2.7313223,61
+Diabetes,12,trojke rho >= 0,SS,3.0181852,61
+Diabetes,12,trojke rho >= 0,linearni,3.2296033,61
+Diabetes,12,trojke rho >= 0,proizvod,5.7834693,61
+Diabetes,12,trojke rho >= 0,ucestalost,2.6118255,61
+Diabetes,13,parovi rho < 0,Frank,3.3789046,7
+Diabetes,13,parovi rho < 0,SS,4.0095163,7
+Diabetes,13,parovi rho < 0,linearni,3.7083508,7
+Diabetes,13,parovi rho < 0,proizvod,5.836243,7
+Diabetes,13,parovi rho < 0,ucestalost,3.5040599,7
+Diabetes,13,parovi rho >= 0,Frank,4.1268103,29
+Diabetes,13,parovi rho >= 0,SS,4.4088407,29
+Diabetes,13,parovi rho >= 0,linearni,4.1035097,29
+Diabetes,13,parovi rho >= 0,proizvod,8.4213148,29
+Diabetes,13,parovi rho >= 0,ucestalost,4.2791762,29
+Diabetes,13,trojke rho < 0,Frank,2.6762669,22
+Diabetes,13,trojke rho < 0,SS,2.4961228,22
+Diabetes,13,trojke rho < 0,linearni,3.3999681,22
+Diabetes,13,trojke rho < 0,proizvod,3.3999681,22
+Diabetes,13,trojke rho < 0,ucestalost,2.2786404,22
+Diabetes,13,trojke rho >= 0,Frank,3.923191,62
+Diabetes,13,trojke rho >= 0,SS,3.8772022,62
+Diabetes,13,trojke rho >= 0,linearni,3.8208106,62
+Diabetes,13,trojke rho >= 0,proizvod,10.218254,62
+Diabetes,13,trojke rho >= 0,ucestalost,3.5123884,62
+Diabetes,14,parovi rho < 0,Frank,3.1929979,7
+Diabetes,14,parovi rho < 0,SS,3.3994537,7
+Diabetes,14,parovi rho < 0,linearni,3.2797805,7
+Diabetes,14,parovi rho < 0,proizvod,6.20982,7
+Diabetes,14,parovi rho < 0,ucestalost,3.0749551,7
+Diabetes,14,parovi rho >= 0,Frank,3.4132291,29
+Diabetes,14,parovi rho >= 0,SS,3.7610129,29
+Diabetes,14,parovi rho >= 0,linearni,3.4013468,29
+Diabetes,14,parovi rho >= 0,proizvod,6.9975688,29
+Diabetes,14,parovi rho >= 0,ucestalost,3.5368804,29
+Diabetes,14,trojke rho < 0,Frank,3.439085,22
+Diabetes,14,trojke rho < 0,SS,3.1305056,22
+Diabetes,14,trojke rho < 0,linearni,4.0592254,22
+Diabetes,14,trojke rho < 0,proizvod,4.0592254,22
+Diabetes,14,trojke rho < 0,ucestalost,2.1414681,22
+Diabetes,14,trojke rho >= 0,Frank,3.4761605,62
+Diabetes,14,trojke rho >= 0,SS,3.7086412,62
+Diabetes,14,trojke rho >= 0,linearni,3.4291107,62
+Diabetes,14,trojke rho >= 0,proizvod,9.0867752,62
+Diabetes,14,trojke rho >= 0,ucestalost,3.0392821,62
+Diabetes,15,parovi rho < 0,Frank,2.2191568,7
+Diabetes,15,parovi rho < 0,SS,2.4990363,7
+Diabetes,15,parovi rho < 0,linearni,2.3509262,7
+Diabetes,15,parovi rho < 0,proizvod,5.6370198,7
+Diabetes,15,parovi rho < 0,ucestalost,2.247451,7
+Diabetes,15,parovi rho >= 0,Frank,2.2992346,29
+Diabetes,15,parovi rho >= 0,SS,2.6082529,29
+Diabetes,15,parovi rho >= 0,linearni,2.4735283,29
+Diabetes,15,parovi rho >= 0,proizvod,5.6080021,29
+Diabetes,15,parovi rho >= 0,ucestalost,2.4202995,29
+Diabetes,15,trojke rho < 0,Frank,2.7782315,22
+Diabetes,15,trojke rho < 0,SS,2.5192446,22
+Diabetes,15,trojke rho < 0,linearni,3.4883296,22
+Diabetes,15,trojke rho < 0,proizvod,3.4883296,22
+Diabetes,15,trojke rho < 0,ucestalost,1.6605577,22
+Diabetes,15,trojke rho >= 0,Frank,2.3026726,62
+Diabetes,15,trojke rho >= 0,SS,2.5501648,62
+Diabetes,15,trojke rho >= 0,linearni,2.5856483,62
+Diabetes,15,trojke rho >= 0,proizvod,7.8561568,62
+Diabetes,15,trojke rho >= 0,ucestalost,2.1011092,62
+Diabetes,16,parovi rho < 0,Frank,2.5887481,8
+Diabetes,16,parovi rho < 0,SS,2.8321705,8
+Diabetes,16,parovi rho < 0,linearni,2.5957025,8
+Diabetes,16,parovi rho < 0,proizvod,5.2243623,8
+Diabetes,16,parovi rho < 0,ucestalost,2.3770659,8
+Diabetes,16,parovi rho >= 0,Frank,4.2539991,28
+Diabetes,16,parovi rho >= 0,SS,4.1957759,28
+Diabetes,16,parovi rho >= 0,linearni,4.53005,28
+Diabetes,16,parovi rho >= 0,proizvod,7.5513333,28
+Diabetes,16,parovi rho >= 0,ucestalost,4.3673581,28
+Diabetes,16,trojke rho < 0,Frank,3.1891668,22
+Diabetes,16,trojke rho < 0,SS,2.9683933,22
+Diabetes,16,trojke rho < 0,linearni,3.8004948,22
+Diabetes,16,trojke rho < 0,proizvod,3.8004948,22
+Diabetes,16,trojke rho < 0,ucestalost,1.9970122,22
+Diabetes,16,trojke rho >= 0,Frank,4.2886223,62
+Diabetes,16,trojke rho >= 0,SS,3.9983746,62
+Diabetes,16,trojke rho >= 0,linearni,4.2450758,62
+Diabetes,16,trojke rho >= 0,proizvod,9.8215563,62
+Diabetes,16,trojke rho >= 0,ucestalost,3.9637901,62
+Diabetes,17,parovi rho < 0,Frank,3.506943,8
+Diabetes,17,parovi rho < 0,SS,3.7317924,8
+Diabetes,17,parovi rho < 0,linearni,3.5689008,8
+Diabetes,17,parovi rho < 0,proizvod,4.2832105,8
+Diabetes,17,parovi rho < 0,ucestalost,3.7442244,8
+Diabetes,17,parovi rho >= 0,Frank,4.1918617,28
+Diabetes,17,parovi rho >= 0,SS,4.0372729,28
+Diabetes,17,parovi rho >= 0,linearni,4.3070735,28
+Diabetes,17,parovi rho >= 0,proizvod,3.4991566,28
+Diabetes,17,parovi rho >= 0,ucestalost,4.0134818,28
+Diabetes,17,trojke rho < 0,Frank,2.1977323,22
+Diabetes,17,trojke rho < 0,SS,2.0887422,22
+Diabetes,17,trojke rho < 0,linearni,2.7634519,22
+Diabetes,17,trojke rho < 0,proizvod,2.7634519,22
+Diabetes,17,trojke rho < 0,ucestalost,2.352425,22
+Diabetes,17,trojke rho >= 0,Frank,3.2361745,62
+Diabetes,17,trojke rho >= 0,SS,3.3126867,62
+Diabetes,17,trojke rho >= 0,linearni,3.7458787,62
+Diabetes,17,trojke rho >= 0,proizvod,4.7751901,62
+Diabetes,17,trojke rho >= 0,ucestalost,3.5613459,62
+Diabetes,18,parovi rho < 0,Frank,3.1619053,8
+Diabetes,18,parovi rho < 0,SS,3.1084955,8
+Diabetes,18,parovi rho < 0,linearni,3.0753153,8
+Diabetes,18,parovi rho < 0,proizvod,6.1377265,8
+Diabetes,18,parovi rho < 0,ucestalost,3.1694325,8
+Diabetes,18,parovi rho >= 0,Frank,3.7171186,28
+Diabetes,18,parovi rho >= 0,SS,3.5783182,28
+Diabetes,18,parovi rho >= 0,linearni,4.0136321,28
+Diabetes,18,parovi rho >= 0,proizvod,3.3914616,28
+Diabetes,18,parovi rho >= 0,ucestalost,3.7705703,28
+Diabetes,18,trojke rho < 0,Frank,3.5762485,22
+Diabetes,18,trojke rho < 0,SS,3.242709,22
+Diabetes,18,trojke rho < 0,linearni,4.3928473,22
+Diabetes,18,trojke rho < 0,proizvod,4.3928473,22
+Diabetes,18,trojke rho < 0,ucestalost,2.1803348,22
+Diabetes,18,trojke rho >= 0,Frank,2.8167133,62
+Diabetes,18,trojke rho >= 0,SS,3.0122373,62
+Diabetes,18,trojke rho >= 0,linearni,3.3736909,62
+Diabetes,18,trojke rho >= 0,proizvod,5.2407938,62
+Diabetes,18,trojke rho >= 0,ucestalost,3.1702643,62
+Diabetes,19,parovi rho < 0,Frank,2.0290473,7
+Diabetes,19,parovi rho < 0,SS,2.1768035,7
+Diabetes,19,parovi rho < 0,linearni,2.1968819,7
+Diabetes,19,parovi rho < 0,proizvod,4.5408136,7
+Diabetes,19,parovi rho < 0,ucestalost,2.2136942,7
+Diabetes,19,parovi rho >= 0,Frank,3.6690012,29
+Diabetes,19,parovi rho >= 0,SS,3.5858527,29
+Diabetes,19,parovi rho >= 0,linearni,3.8736883,29
+Diabetes,19,parovi rho >= 0,proizvod,3.7027701,29
+Diabetes,19,parovi rho >= 0,ucestalost,3.6497336,29
+Diabetes,19,trojke rho < 0,Frank,2.6192307,22
+Diabetes,19,trojke rho < 0,SS,2.3037897,22
+Diabetes,19,trojke rho < 0,linearni,3.4079893,22
+Diabetes,19,trojke rho < 0,proizvod,3.4079893,22
+Diabetes,19,trojke rho < 0,ucestalost,1.864178,22
+Diabetes,19,trojke rho >= 0,Frank,2.9195969,62
+Diabetes,19,trojke rho >= 0,SS,3.1510722,62
+Diabetes,19,trojke rho >= 0,linearni,3.3825845,62
+Diabetes,19,trojke rho >= 0,proizvod,5.1602399,62
+Diabetes,19,trojke rho >= 0,ucestalost,3.0582366,62
+Diabetes,20,parovi rho < 0,Frank,2.8374036,8
+Diabetes,20,parovi rho < 0,SS,3.0598419,8
+Diabetes,20,parovi rho < 0,linearni,3.0996851,8
+Diabetes,20,parovi rho < 0,proizvod,5.6807375,8
+Diabetes,20,parovi rho < 0,ucestalost,2.9682148,8
+Diabetes,20,parovi rho >= 0,Frank,2.9724151,28
+Diabetes,20,parovi rho >= 0,SS,3.3461474,28
+Diabetes,20,parovi rho >= 0,linearni,2.9611953,28
+Diabetes,20,parovi rho >= 0,proizvod,7.222689,28
+Diabetes,20,parovi rho >= 0,ucestalost,3.1495849,28
+Diabetes,20,trojke rho < 0,Frank,3.2772183,22
+Diabetes,20,trojke rho < 0,SS,3.0250322,22
+Diabetes,20,trojke rho < 0,linearni,3.9602569,22
+Diabetes,20,trojke rho < 0,proizvod,3.9602569,22
+Diabetes,20,trojke rho < 0,ucestalost,2.115038,22
+Diabetes,20,trojke rho >= 0,Frank,3.6009783,62
+Diabetes,20,trojke rho >= 0,SS,3.6745947,62
+Diabetes,20,trojke rho >= 0,linearni,3.4523821,62
+Diabetes,20,trojke rho >= 0,proizvod,9.4734294,62
+Diabetes,20,trojke rho >= 0,ucestalost,3.1154765,62
+Diabetes,21,parovi rho < 0,Frank,2.327599,8
+Diabetes,21,parovi rho < 0,SS,2.6134595,8
+Diabetes,21,parovi rho < 0,linearni,2.5991671,8
+Diabetes,21,parovi rho < 0,proizvod,4.418106,8
+Diabetes,21,parovi rho < 0,ucestalost,2.4578369,8
+Diabetes,21,parovi rho >= 0,Frank,2.7466701,28
+Diabetes,21,parovi rho >= 0,SS,2.9422922,28
+Diabetes,21,parovi rho >= 0,linearni,3.0209434,28
+Diabetes,21,parovi rho >= 0,proizvod,6.6485763,28
+Diabetes,21,parovi rho >= 0,ucestalost,2.8192302,28
+Diabetes,21,trojke rho < 0,Frank,2.5070462,24
+Diabetes,21,trojke rho < 0,SS,2.3402936,24
+Diabetes,21,trojke rho < 0,linearni,2.993081,24
+Diabetes,21,trojke rho < 0,proizvod,2.993081,24
+Diabetes,21,trojke rho < 0,ucestalost,1.9343501,24
+Diabetes,21,trojke rho >= 0,Frank,2.9604785,60
+Diabetes,21,trojke rho >= 0,SS,3.0105784,60
+Diabetes,21,trojke rho >= 0,linearni,3.0941173,60
+Diabetes,21,trojke rho >= 0,proizvod,8.7782478,60
+Diabetes,21,trojke rho >= 0,ucestalost,2.4848724,60
+Diabetes,22,parovi rho < 0,Frank,2.678846,8
+Diabetes,22,parovi rho < 0,SS,2.7809819,8
+Diabetes,22,parovi rho < 0,linearni,2.8978285,8
+Diabetes,22,parovi rho < 0,proizvod,3.8224348,8
+Diabetes,22,parovi rho < 0,ucestalost,2.732492,8
+Diabetes,22,parovi rho >= 0,Frank,3.2209916,28
+Diabetes,22,parovi rho >= 0,SS,3.4225275,28
+Diabetes,22,parovi rho >= 0,linearni,3.3497192,28
+Diabetes,22,parovi rho >= 0,proizvod,7.196424,28
+Diabetes,22,parovi rho >= 0,ucestalost,3.3442174,28
+Diabetes,22,trojke rho < 0,Frank,2.6059794,22
+Diabetes,22,trojke rho < 0,SS,2.4518603,22
+Diabetes,22,trojke rho < 0,linearni,2.8211363,22
+Diabetes,22,trojke rho < 0,proizvod,2.8211363,22
+Diabetes,22,trojke rho < 0,ucestalost,2.1828049,22
+Diabetes,22,trojke rho >= 0,Frank,3.1465092,62
+Diabetes,22,trojke rho >= 0,SS,3.1553769,62
+Diabetes,22,trojke rho >= 0,linearni,3.1903203,62
+Diabetes,22,trojke rho >= 0,proizvod,9.0060587,62
+Diabetes,22,trojke rho >= 0,ucestalost,2.8160858,62
+Diabetes,23,parovi rho < 0,Frank,2.8560183,7
+Diabetes,23,parovi rho < 0,SS,2.9777646,7
+Diabetes,23,parovi rho < 0,linearni,3.1101242,7
+Diabetes,23,parovi rho < 0,proizvod,4.6516069,7
+Diabetes,23,parovi rho < 0,ucestalost,2.8661575,7
+Diabetes,23,parovi rho >= 0,Frank,4.7388053,29
+Diabetes,23,parovi rho >= 0,SS,4.2343028,29
+Diabetes,23,parovi rho >= 0,linearni,5.0595948,29
+Diabetes,23,parovi rho >= 0,proizvod,4.2617723,29
+Diabetes,23,parovi rho >= 0,ucestalost,4.6524264,29
+Diabetes,23,trojke rho < 0,Frank,2.5739536,22
+Diabetes,23,trojke rho < 0,SS,2.3384923,22
+Diabetes,23,trojke rho < 0,linearni,3.2988645,22
+Diabetes,23,trojke rho < 0,proizvod,3.2988645,22
+Diabetes,23,trojke rho < 0,ucestalost,1.9970901,22
+Diabetes,23,trojke rho >= 0,Frank,3.3991464,62
+Diabetes,23,trojke rho >= 0,SS,2.9146632,62
+Diabetes,23,trojke rho >= 0,linearni,3.7147622,62
+Diabetes,23,trojke rho >= 0,proizvod,5.7570159,62
+Diabetes,23,trojke rho >= 0,ucestalost,3.4904047,62
+Diabetes,24,parovi rho < 0,Frank,3.7125342,7
+Diabetes,24,parovi rho < 0,SS,4.175489,7
+Diabetes,24,parovi rho < 0,linearni,3.8364456,7
+Diabetes,24,parovi rho < 0,proizvod,7.2985217,7
+Diabetes,24,parovi rho < 0,ucestalost,3.8687024,7
+Diabetes,24,parovi rho >= 0,Frank,3.255816,29
+Diabetes,24,parovi rho >= 0,SS,3.3538887,29
+Diabetes,24,parovi rho >= 0,linearni,3.4255725,29
+Diabetes,24,parovi rho >= 0,proizvod,5.5386704,29
+Diabetes,24,parovi rho >= 0,ucestalost,3.3989206,29
+Diabetes,24,trojke rho < 0,Frank,3.7805116,22
+Diabetes,24,trojke rho < 0,SS,3.4400256,22
+Diabetes,24,trojke rho < 0,linearni,4.8468493,22
+Diabetes,24,trojke rho < 0,proizvod,4.8468493,22
+Diabetes,24,trojke rho < 0,ucestalost,3.2595791,22
+Diabetes,24,trojke rho >= 0,Frank,2.6840786,62
+Diabetes,24,trojke rho >= 0,SS,2.7646994,62
+Diabetes,24,trojke rho >= 0,linearni,2.9577881,62
+Diabetes,24,trojke rho >= 0,proizvod,7.5825137,62
+Diabetes,24,trojke rho >= 0,ucestalost,2.7229326,62
+Diabetes,25,parovi rho < 0,Frank,2.4329053,7
+Diabetes,25,parovi rho < 0,SS,2.5167394,7
+Diabetes,25,parovi rho < 0,linearni,2.5248271,7
+Diabetes,25,parovi rho < 0,proizvod,4.3823023,7
+Diabetes,25,parovi rho < 0,ucestalost,2.4436573,7
+Diabetes,25,parovi rho >= 0,Frank,3.0217761,29
+Diabetes,25,parovi rho >= 0,SS,3.1177362,29
+Diabetes,25,parovi rho >= 0,linearni,3.212878,29
+Diabetes,25,parovi rho >= 0,proizvod,3.3082898,29
+Diabetes,25,parovi rho >= 0,ucestalost,3.0688353,29
+Diabetes,25,trojke rho < 0,Frank,2.4256794,21
+Diabetes,25,trojke rho < 0,SS,2.1735539,21
+Diabetes,25,trojke rho < 0,linearni,3.081507,21
+Diabetes,25,trojke rho < 0,proizvod,3.081507,21
+Diabetes,25,trojke rho < 0,ucestalost,1.8029397,21
+Diabetes,25,trojke rho >= 0,Frank,2.4844695,63
+Diabetes,25,trojke rho >= 0,SS,3.0105997,63
+Diabetes,25,trojke rho >= 0,linearni,3.0920607,63
+Diabetes,25,trojke rho >= 0,proizvod,5.2632249,63
+Diabetes,25,trojke rho >= 0,ucestalost,2.9359298,63
+Diabetes,26,parovi rho < 0,Frank,3.858245,8
+Diabetes,26,parovi rho < 0,SS,3.5507214,8
+Diabetes,26,parovi rho < 0,linearni,4.0592685,8
+Diabetes,26,parovi rho < 0,proizvod,3.945329,8
+Diabetes,26,parovi rho < 0,ucestalost,4.1833616,8
+Diabetes,26,parovi rho >= 0,Frank,3.0320934,28
+Diabetes,26,parovi rho >= 0,SS,3.2567961,28
+Diabetes,26,parovi rho >= 0,linearni,3.1210405,28
+Diabetes,26,parovi rho >= 0,proizvod,5.2929241,28
+Diabetes,26,parovi rho >= 0,ucestalost,3.2078482,28
+Diabetes,26,trojke rho < 0,Frank,3.2203594,24
+Diabetes,26,trojke rho < 0,SS,3.009782,24
+Diabetes,26,trojke rho < 0,linearni,3.2315076,24
+Diabetes,26,trojke rho < 0,proizvod,3.2315076,24
+Diabetes,26,trojke rho < 0,ucestalost,2.8552894,24
+Diabetes,26,trojke rho >= 0,Frank,2.7257969,60
+Diabetes,26,trojke rho >= 0,SS,2.9361869,60
+Diabetes,26,trojke rho >= 0,linearni,3.100825,60
+Diabetes,26,trojke rho >= 0,proizvod,7.1040702,60
+Diabetes,26,trojke rho >= 0,ucestalost,2.7803192,60
+Diabetes,27,parovi rho < 0,Frank,2.6172458,7
+Diabetes,27,parovi rho < 0,SS,2.9020516,7
+Diabetes,27,parovi rho < 0,linearni,2.7085855,7
+Diabetes,27,parovi rho < 0,proizvod,5.6189037,7
+Diabetes,27,parovi rho < 0,ucestalost,2.678989,7
+Diabetes,27,parovi rho >= 0,Frank,4.1523425,29
+Diabetes,27,parovi rho >= 0,SS,3.841505,29
+Diabetes,27,parovi rho >= 0,linearni,4.3458512,29
+Diabetes,27,parovi rho >= 0,proizvod,2.8826591,29
+Diabetes,27,parovi rho >= 0,ucestalost,4.1034775,29
+Diabetes,27,trojke rho < 0,Frank,2.8873347,22
+Diabetes,27,trojke rho < 0,SS,2.6262917,22
+Diabetes,27,trojke rho < 0,linearni,3.8235371,22
+Diabetes,27,trojke rho < 0,proizvod,3.8235371,22
+Diabetes,27,trojke rho < 0,ucestalost,2.0981116,22
+Diabetes,27,trojke rho >= 0,Frank,2.9476888,62
+Diabetes,27,trojke rho >= 0,SS,2.9470173,62
+Diabetes,27,trojke rho >= 0,linearni,3.4892385,62
+Diabetes,27,trojke rho >= 0,proizvod,4.5724745,62
+Diabetes,27,trojke rho >= 0,ucestalost,3.3391089,62
+Diabetes,28,parovi rho < 0,Frank,2.1607558,7
+Diabetes,28,parovi rho < 0,SS,2.4471816,7
+Diabetes,28,parovi rho < 0,linearni,2.3487673,7
+Diabetes,28,parovi rho < 0,proizvod,5.4518314,7
+Diabetes,28,parovi rho < 0,ucestalost,2.2625913,7
+Diabetes,28,parovi rho >= 0,Frank,4.0455589,29
+Diabetes,28,parovi rho >= 0,SS,4.3943333,29
+Diabetes,28,parovi rho >= 0,linearni,4.0553479,29
+Diabetes,28,parovi rho >= 0,proizvod,8.357874,29
+Diabetes,28,parovi rho >= 0,ucestalost,4.1575314,29
+Diabetes,28,trojke rho < 0,Frank,2.9353188,23
+Diabetes,28,trojke rho < 0,SS,2.7004278,23
+Diabetes,28,trojke rho < 0,linearni,3.4619323,23
+Diabetes,28,trojke rho < 0,proizvod,3.4619323,23
+Diabetes,28,trojke rho < 0,ucestalost,1.8008806,23
+Diabetes,28,trojke rho >= 0,Frank,4.2459491,61
+Diabetes,28,trojke rho >= 0,SS,4.3185635,61
+Diabetes,28,trojke rho >= 0,linearni,3.9634456,61
+Diabetes,28,trojke rho >= 0,proizvod,10.507952,61
+Diabetes,28,trojke rho >= 0,ucestalost,3.6478301,61
+Diabetes,29,parovi rho < 0,Frank,3.933704,8
+Diabetes,29,parovi rho < 0,SS,4.0165736,8
+Diabetes,29,parovi rho < 0,linearni,4.1270689,8
+Diabetes,29,parovi rho < 0,proizvod,4.2526516,8
+Diabetes,29,parovi rho < 0,ucestalost,3.8632179,8
+Diabetes,29,parovi rho >= 0,Frank,3.364542,28
+Diabetes,29,parovi rho >= 0,SS,3.2478102,28
+Diabetes,29,parovi rho >= 0,linearni,3.6170218,28
+Diabetes,29,parovi rho >= 0,proizvod,6.139216,28
+Diabetes,29,parovi rho >= 0,ucestalost,3.4443193,28
+Diabetes,29,trojke rho < 0,Frank,3.4559213,24
+Diabetes,29,trojke rho < 0,SS,3.472159,24
+Diabetes,29,trojke rho < 0,linearni,3.2882853,24
+Diabetes,29,trojke rho < 0,proizvod,3.2882853,24
+Diabetes,29,trojke rho < 0,ucestalost,3.0258434,24
+Diabetes,29,trojke rho >= 0,Frank,3.6191685,60
+Diabetes,29,trojke rho >= 0,SS,3.4085018,60
+Diabetes,29,trojke rho >= 0,linearni,3.5815162,60
+Diabetes,29,trojke rho >= 0,proizvod,9.2418821,60
+Diabetes,29,trojke rho >= 0,ucestalost,3.3562346,60
+Diabetes,30,parovi rho < 0,Frank,2.3445467,8
+Diabetes,30,parovi rho < 0,SS,2.5022331,8
+Diabetes,30,parovi rho < 0,linearni,2.5009297,8
+Diabetes,30,parovi rho < 0,proizvod,5.4487442,8
+Diabetes,30,parovi rho < 0,ucestalost,2.3265756,8
+Diabetes,30,parovi rho >= 0,Frank,4.1632877,28
+Diabetes,30,parovi rho >= 0,SS,3.8398522,28
+Diabetes,30,parovi rho >= 0,linearni,4.3956535,28
+Diabetes,30,parovi rho >= 0,proizvod,3.4847876,28
+Diabetes,30,parovi rho >= 0,ucestalost,4.1571895,28
+Diabetes,30,trojke rho < 0,Frank,2.555165,24
+Diabetes,30,trojke rho < 0,SS,2.2626029,24
+Diabetes,30,trojke rho < 0,linearni,3.5706358,24
+Diabetes,30,trojke rho < 0,proizvod,3.5706358,24
+Diabetes,30,trojke rho < 0,ucestalost,1.8516866,24
+Diabetes,30,trojke rho >= 0,Frank,3.1004537,60
+Diabetes,30,trojke rho >= 0,SS,3.1196822,60
+Diabetes,30,trojke rho >= 0,linearni,3.6691068,60
+Diabetes,30,trojke rho >= 0,proizvod,4.9060891,60
+Diabetes,30,trojke rho >= 0,ucestalost,3.325233,60
+Diabetes,31,parovi rho < 0,Frank,3.9505777,7
+Diabetes,31,parovi rho < 0,SS,4.2144978,7
+Diabetes,31,parovi rho < 0,linearni,3.9796012,7
+Diabetes,31,parovi rho < 0,proizvod,7.8886409,7
+Diabetes,31,parovi rho < 0,ucestalost,3.9252083,7
+Diabetes,31,parovi rho >= 0,Frank,3.2603029,29
+Diabetes,31,parovi rho >= 0,SS,3.5381482,29
+Diabetes,31,parovi rho >= 0,linearni,3.3389288,29
+Diabetes,31,parovi rho >= 0,proizvod,7.2006384,29
+Diabetes,31,parovi rho >= 0,ucestalost,3.4111056,29
+Diabetes,31,trojke rho < 0,Frank,3.7731668,21
+Diabetes,31,trojke rho < 0,SS,3.473034,21
+Diabetes,31,trojke rho < 0,linearni,4.7615697,21
+Diabetes,31,trojke rho < 0,proizvod,4.7615697,21
+Diabetes,31,trojke rho < 0,ucestalost,2.6403314,21
+Diabetes,31,trojke rho >= 0,Frank,3.4348153,63
+Diabetes,31,trojke rho >= 0,SS,3.5964209,63
+Diabetes,31,trojke rho >= 0,linearni,3.5286837,63
+Diabetes,31,trojke rho >= 0,proizvod,9.1060196,63
+Diabetes,31,trojke rho >= 0,ucestalost,3.1746146,63
+Diabetes,32,parovi rho < 0,Frank,3.4175551,7
+Diabetes,32,parovi rho < 0,SS,3.9220779,7
+Diabetes,32,parovi rho < 0,linearni,3.7286803,7
+Diabetes,32,parovi rho < 0,proizvod,5.8002666,7
+Diabetes,32,parovi rho < 0,ucestalost,3.4591796,7
+Diabetes,32,parovi rho >= 0,Frank,2.5091397,29
+Diabetes,32,parovi rho >= 0,SS,2.643372,29
+Diabetes,32,parovi rho >= 0,linearni,2.6724161,29
+Diabetes,32,parovi rho >= 0,proizvod,6.0927384,29
+Diabetes,32,parovi rho >= 0,ucestalost,2.7802926,29
+Diabetes,32,trojke rho < 0,Frank,2.7796701,21
+Diabetes,32,trojke rho < 0,SS,2.6911449,21
+Diabetes,32,trojke rho < 0,linearni,3.4786818,21
+Diabetes,32,trojke rho < 0,proizvod,3.4786818,21
+Diabetes,32,trojke rho < 0,ucestalost,2.3286629,21
+Diabetes,32,trojke rho >= 0,Frank,2.8424093,63
+Diabetes,32,trojke rho >= 0,SS,2.9321812,63
+Diabetes,32,trojke rho >= 0,linearni,2.8547389,63
+Diabetes,32,trojke rho >= 0,proizvod,8.55934,63
+Diabetes,32,trojke rho >= 0,ucestalost,2.7531472,63
+Diabetes,33,parovi rho < 0,Frank,3.1824496,7
+Diabetes,33,parovi rho < 0,SS,3.2842335,7
+Diabetes,33,parovi rho < 0,linearni,3.2798803,7
+Diabetes,33,parovi rho < 0,proizvod,6.2385282,7
+Diabetes,33,parovi rho < 0,ucestalost,3.2389882,7
+Diabetes,33,parovi rho >= 0,Frank,4.8326548,29
+Diabetes,33,parovi rho >= 0,SS,4.7585146,29
+Diabetes,33,parovi rho >= 0,linearni,5.171142,29
+Diabetes,33,parovi rho >= 0,proizvod,4.1745868,29
+Diabetes,33,parovi rho >= 0,ucestalost,4.7017909,29
+Diabetes,33,trojke rho < 0,Frank,3.3853757,22
+Diabetes,33,trojke rho < 0,SS,3.0214881,22
+Diabetes,33,trojke rho < 0,linearni,4.336332,22
+Diabetes,33,trojke rho < 0,proizvod,4.336332,22
+Diabetes,33,trojke rho < 0,ucestalost,2.5751919,22
+Diabetes,33,trojke rho >= 0,Frank,4.0238364,62
+Diabetes,33,trojke rho >= 0,SS,4.2871938,62
+Diabetes,33,trojke rho >= 0,linearni,4.7252942,62
+Diabetes,33,trojke rho >= 0,proizvod,4.4730566,62
+Diabetes,33,trojke rho >= 0,ucestalost,4.2910907,62
+Diabetes,34,parovi rho < 0,Frank,3.8311782,8
+Diabetes,34,parovi rho < 0,SS,3.8803322,8
+Diabetes,34,parovi rho < 0,linearni,3.9220123,8
+Diabetes,34,parovi rho < 0,proizvod,5.7882856,8
+Diabetes,34,parovi rho < 0,ucestalost,3.7686584,8
+Diabetes,34,parovi rho >= 0,Frank,3.5057246,28
+Diabetes,34,parovi rho >= 0,SS,3.6553546,28
+Diabetes,34,parovi rho >= 0,linearni,3.6916912,28
+Diabetes,34,parovi rho >= 0,proizvod,6.6197041,28
+Diabetes,34,parovi rho >= 0,ucestalost,3.6712408,28
+Diabetes,34,trojke rho < 0,Frank,3.5458825,22
+Diabetes,34,trojke rho < 0,SS,3.3158689,22
+Diabetes,34,trojke rho < 0,linearni,4.0451667,22
+Diabetes,34,trojke rho < 0,proizvod,4.0451667,22
+Diabetes,34,trojke rho < 0,ucestalost,2.5114312,22
+Diabetes,34,trojke rho >= 0,Frank,3.1363184,62
+Diabetes,34,trojke rho >= 0,SS,3.2813218,62
+Diabetes,34,trojke rho >= 0,linearni,3.3767474,62
+Diabetes,34,trojke rho >= 0,proizvod,8.081106,62
+Diabetes,34,trojke rho >= 0,ucestalost,3.1068394,62
+Diabetes,35,parovi rho < 0,Frank,3.1381869,7
+Diabetes,35,parovi rho < 0,SS,3.2876283,7
+Diabetes,35,parovi rho < 0,linearni,3.4312301,7
+Diabetes,35,parovi rho < 0,proizvod,4.4223166,7
+Diabetes,35,parovi rho < 0,ucestalost,3.1555233,7
+Diabetes,35,parovi rho >= 0,Frank,2.5110174,29
+Diabetes,35,parovi rho >= 0,SS,2.3607299,29
+Diabetes,35,parovi rho >= 0,linearni,2.8715545,29
+Diabetes,35,parovi rho >= 0,proizvod,5.8958753,29
+Diabetes,35,parovi rho >= 0,ucestalost,2.565037,29
+Diabetes,35,trojke rho < 0,Frank,2.8450169,23
+Diabetes,35,trojke rho < 0,SS,2.7137799,23
+Diabetes,35,trojke rho < 0,linearni,3.2451887,23
+Diabetes,35,trojke rho < 0,proizvod,3.2451887,23
+Diabetes,35,trojke rho < 0,ucestalost,1.9614762,23
+Diabetes,35,trojke rho >= 0,Frank,2.7271921,61
+Diabetes,35,trojke rho >= 0,SS,2.3549448,61
+Diabetes,35,trojke rho >= 0,linearni,2.7725955,61
+Diabetes,35,trojke rho >= 0,proizvod,8.525049,61
+Diabetes,35,trojke rho >= 0,ucestalost,2.3234145,61
+Diabetes,36,parovi rho < 0,Frank,3.3455671,8
+Diabetes,36,parovi rho < 0,SS,3.2530607,8
+Diabetes,36,parovi rho < 0,linearni,3.4951848,8
+Diabetes,36,parovi rho < 0,proizvod,4.9198415,8
+Diabetes,36,parovi rho < 0,ucestalost,3.2489868,8
+Diabetes,36,parovi rho >= 0,Frank,2.7386329,28
+Diabetes,36,parovi rho >= 0,SS,3.1006846,28
+Diabetes,36,parovi rho >= 0,linearni,2.7461005,28
+Diabetes,36,parovi rho >= 0,proizvod,5.2246561,28
+Diabetes,36,parovi rho >= 0,ucestalost,2.9296156,28
+Diabetes,36,trojke rho < 0,Frank,3.0550331,22
+Diabetes,36,trojke rho < 0,SS,2.7620681,22
+Diabetes,36,trojke rho < 0,linearni,3.4804414,22
+Diabetes,36,trojke rho < 0,proizvod,3.4804414,22
+Diabetes,36,trojke rho < 0,ucestalost,2.0755404,22
+Diabetes,36,trojke rho >= 0,Frank,2.2859975,62
+Diabetes,36,trojke rho >= 0,SS,2.7718879,62
+Diabetes,36,trojke rho >= 0,linearni,2.6217824,62
+Diabetes,36,trojke rho >= 0,proizvod,7.1268322,62
+Diabetes,36,trojke rho >= 0,ucestalost,2.3000484,62
+Diabetes,37,parovi rho < 0,Frank,2.1286452,8
+Diabetes,37,parovi rho < 0,SS,2.4823045,8
+Diabetes,37,parovi rho < 0,linearni,2.3065699,8
+Diabetes,37,parovi rho < 0,proizvod,4.6157504,8
+Diabetes,37,parovi rho < 0,ucestalost,2.140363,8
+Diabetes,37,parovi rho >= 0,Frank,2.9528165,28
+Diabetes,37,parovi rho >= 0,SS,2.8680552,28
+Diabetes,37,parovi rho >= 0,linearni,3.18548,28
+Diabetes,37,parovi rho >= 0,proizvod,4.0303622,28
+Diabetes,37,parovi rho >= 0,ucestalost,2.8810565,28
+Diabetes,37,trojke rho < 0,Frank,2.3489393,22
+Diabetes,37,trojke rho < 0,SS,2.1873504,22
+Diabetes,37,trojke rho < 0,linearni,3.1623685,22
+Diabetes,37,trojke rho < 0,proizvod,3.1623685,22
+Diabetes,37,trojke rho < 0,ucestalost,1.8216941,22
+Diabetes,37,trojke rho >= 0,Frank,2.5763784,62
+Diabetes,37,trojke rho >= 0,SS,2.5605899,62
+Diabetes,37,trojke rho >= 0,linearni,2.9485305,62
+Diabetes,37,trojke rho >= 0,proizvod,6.040321,62
+Diabetes,37,trojke rho >= 0,ucestalost,2.5925754,62
+Diabetes,38,parovi rho < 0,Frank,6.871753,7
+Diabetes,38,parovi rho < 0,SS,6.5984932,7
+Diabetes,38,parovi rho < 0,linearni,7.0383719,7
+Diabetes,38,parovi rho < 0,proizvod,4.4570887,7
+Diabetes,38,parovi rho < 0,ucestalost,6.8444729,7
+Diabetes,38,parovi rho >= 0,Frank,3.5039652,29
+Diabetes,38,parovi rho >= 0,SS,3.3193889,29
+Diabetes,38,parovi rho >= 0,linearni,3.825256,29
+Diabetes,38,parovi rho >= 0,proizvod,5.4564967,29
+Diabetes,38,parovi rho >= 0,ucestalost,3.6208514,29
+Diabetes,38,trojke rho < 0,Frank,5.0006443,25
+Diabetes,38,trojke rho < 0,SS,5.2003857,25
+Diabetes,38,trojke rho < 0,linearni,4.217085,25
+Diabetes,38,trojke rho < 0,proizvod,4.217085,25
+Diabetes,38,trojke rho < 0,ucestalost,5.405906,25
+Diabetes,38,trojke rho >= 0,Frank,3.0425913,59
+Diabetes,38,trojke rho >= 0,SS,2.8800981,59
+Diabetes,38,trojke rho >= 0,linearni,3.3822414,59
+Diabetes,38,trojke rho >= 0,proizvod,8.0823939,59
+Diabetes,38,trojke rho >= 0,ucestalost,3.226438,59
+Diabetes,39,parovi rho < 0,Frank,2.9366367,7
+Diabetes,39,parovi rho < 0,SS,3.140023,7
+Diabetes,39,parovi rho < 0,linearni,3.2344952,7
+Diabetes,39,parovi rho < 0,proizvod,3.6460411,7
+Diabetes,39,parovi rho < 0,ucestalost,2.9487728,7
+Diabetes,39,parovi rho >= 0,Frank,3.0877349,29
+Diabetes,39,parovi rho >= 0,SS,3.1363879,29
+Diabetes,39,parovi rho >= 0,linearni,3.3851188,29
+Diabetes,39,parovi rho >= 0,proizvod,6.9825171,29
+Diabetes,39,parovi rho >= 0,ucestalost,3.138244,29
+Diabetes,39,trojke rho < 0,Frank,2.5171636,22
+Diabetes,39,trojke rho < 0,SS,2.57873,22
+Diabetes,39,trojke rho < 0,linearni,2.7208023,22
+Diabetes,39,trojke rho < 0,proizvod,2.7208023,22
+Diabetes,39,trojke rho < 0,ucestalost,2.3593766,22
+Diabetes,39,trojke rho >= 0,Frank,3.026139,62
+Diabetes,39,trojke rho >= 0,SS,2.8396191,62
+Diabetes,39,trojke rho >= 0,linearni,3.1223699,62
+Diabetes,39,trojke rho >= 0,proizvod,8.9020179,62
+Diabetes,39,trojke rho >= 0,ucestalost,2.604986,62
+Iris,0,parovi rho < 0,Frank,6.4799446,3
+Iris,0,parovi rho < 0,SS,6.7664803,3
+Iris,0,parovi rho < 0,linearni,6.6922926,3
+Iris,0,parovi rho < 0,proizvod,8.9889981,3
+Iris,0,parovi rho < 0,ucestalost,4.7031158,3
+Iris,0,parovi rho >= 0,Frank,3.1533413,3
+Iris,0,parovi rho >= 0,SS,2.8047801,3
+Iris,0,parovi rho >= 0,linearni,3.351489,3
+Iris,0,parovi rho >= 0,proizvod,11.604938,3
+Iris,0,parovi rho >= 0,ucestalost,3.3744856,3
+Iris,0,trojke rho >= 0,Frank,5.562627,4
+Iris,0,trojke rho >= 0,SS,5.3740316,4
+Iris,0,trojke rho >= 0,linearni,5.6932822,4
+Iris,0,trojke rho >= 0,proizvod,8.1325655,4
+Iris,0,trojke rho >= 0,ucestalost,4.4121105,4
+Iris,1,parovi rho < 0,Frank,3.535572,3
+Iris,1,parovi rho < 0,SS,3.2532017,3
+Iris,1,parovi rho < 0,linearni,3.8452931,3
+Iris,1,parovi rho < 0,proizvod,3.9855547,3
+Iris,1,parovi rho < 0,ucestalost,3.2804233,3
+Iris,1,parovi rho >= 0,Frank,3.5287231,3
+Iris,1,parovi rho >= 0,SS,3.1793314,3
+Iris,1,parovi rho >= 0,linearni,3.7692691,3
+Iris,1,parovi rho >= 0,proizvod,11.104056,3
+Iris,1,parovi rho >= 0,ucestalost,3.6213992,3
+Iris,1,trojke rho >= 0,Frank,3.6971885,4
+Iris,1,trojke rho >= 0,SS,3.6536907,4
+Iris,1,trojke rho >= 0,linearni,3.8765024,4
+Iris,1,trojke rho >= 0,proizvod,7.9683188,4
+Iris,1,trojke rho >= 0,ucestalost,3.4714874,4
+Iris,2,parovi rho < 0,Frank,5.8817173,3
+Iris,2,parovi rho < 0,SS,5.4523724,3
+Iris,2,parovi rho < 0,linearni,5.9391184,3
+Iris,2,parovi rho < 0,proizvod,5.228857,3
+Iris,2,parovi rho < 0,ucestalost,4.5149912,3
+Iris,2,parovi rho >= 0,Frank,4.5153618,3
+Iris,2,parovi rho >= 0,SS,4.3448661,3
+Iris,2,parovi rho >= 0,linearni,4.9717838,3
+Iris,2,parovi rho >= 0,proizvod,13.675653,3
+Iris,2,parovi rho >= 0,ucestalost,4.6208113,3
+Iris,2,trojke rho >= 0,Frank,4.9745438,4
+Iris,2,trojke rho >= 0,SS,5.1097754,4
+Iris,2,trojke rho >= 0,linearni,5.069918,4
+Iris,2,trojke rho >= 0,proizvod,9.4987302,4
+Iris,2,trojke rho >= 0,ucestalost,4.2210464,4
+Iris,3,parovi rho < 0,Frank,3.004086,3
+Iris,3,parovi rho < 0,SS,2.767638,3
+Iris,3,parovi rho < 0,linearni,3.2516118,3
+Iris,3,parovi rho < 0,proizvod,3.7063912,3
+Iris,3,parovi rho < 0,ucestalost,2.010582,3
+Iris,3,parovi rho >= 0,Frank,2.5658278,3
+Iris,3,parovi rho >= 0,SS,2.5318292,3
+Iris,3,parovi rho >= 0,linearni,2.8431345,3
+Iris,3,parovi rho >= 0,proizvod,12.233476,3
+Iris,3,parovi rho >= 0,ucestalost,2.3398001,3
+Iris,3,trojke rho >= 0,Frank,3.4969116,4
+Iris,3,trojke rho >= 0,SS,3.5264254,4
+Iris,3,trojke rho >= 0,linearni,3.5165244,4
+Iris,3,trojke rho >= 0,proizvod,8.1159126,4
+Iris,3,trojke rho >= 0,ucestalost,2.2839506,4
+Iris,4,parovi rho < 0,Frank,3.6786233,3
+Iris,4,parovi rho < 0,SS,3.5467401,3
+Iris,4,parovi rho < 0,linearni,3.8953256,3
+Iris,4,parovi rho < 0,proizvod,4.9658184,3
+Iris,4,parovi rho < 0,ucestalost,2.2104644,3
+Iris,4,parovi rho >= 0,Frank,2.7473458,3
+Iris,4,parovi rho >= 0,SS,2.1952931,3
+Iris,4,parovi rho >= 0,linearni,3.118064,3
+Iris,4,parovi rho >= 0,proizvod,11.481649,3
+Iris,4,parovi rho >= 0,ucestalost,2.9394474,3
+Iris,4,trojke rho >= 0,Frank,3.8073188,4
+Iris,4,trojke rho >= 0,SS,3.6974307,4
+Iris,4,trojke rho >= 0,linearni,3.9064451,4
+Iris,4,trojke rho >= 0,proizvod,8.0324587,4
+Iris,4,trojke rho >= 0,ucestalost,2.319224,4
+Iris,5,parovi rho < 0,Frank,6.2937543,3
+Iris,5,parovi rho < 0,SS,5.6558438,3
+Iris,5,parovi rho < 0,linearni,6.4846569,3
+Iris,5,parovi rho < 0,proizvod,3.9580079,3
+Iris,5,parovi rho < 0,ucestalost,6.2786596,3
+Iris,5,parovi rho >= 0,Frank,4.7540317,3
+Iris,5,parovi rho >= 0,SS,4.6141422,3
+Iris,5,parovi rho >= 0,linearni,5.1936614,3
+Iris,5,parovi rho >= 0,proizvod,15.939867,3
+Iris,5,parovi rho >= 0,ucestalost,4.6325691,3
+Iris,5,trojke rho >= 0,Frank,6.9390315,4
+Iris,5,trojke rho >= 0,SS,6.9989712,4
+Iris,5,trojke rho >= 0,linearni,6.9980223,4
+Iris,5,trojke rho >= 0,proizvod,12.180598,4
+Iris,5,trojke rho >= 0,ucestalost,6.7225162,4
+Iris,6,parovi rho < 0,Frank,5.2714585,3
+Iris,6,parovi rho < 0,SS,4.9625742,3
+Iris,6,parovi rho < 0,linearni,5.5542294,3
+Iris,6,parovi rho < 0,proizvod,4.9701856,3
+Iris,6,parovi rho < 0,ucestalost,4.7971781,3
+Iris,6,parovi rho >= 0,Frank,2.8106589,3
+Iris,6,parovi rho >= 0,SS,2.9626103,3
+Iris,6,parovi rho >= 0,linearni,3.268605,3
+Iris,6,parovi rho >= 0,proizvod,11.78836,3
+Iris,6,parovi rho >= 0,ucestalost,3.2686655,3
+Iris,6,trojke rho >= 0,Frank,4.3239364,4
+Iris,6,trojke rho >= 0,SS,4.4351539,4
+Iris,6,trojke rho >= 0,linearni,4.5641355,4
+Iris,6,trojke rho >= 0,proizvod,8.9751799,4
+Iris,6,trojke rho >= 0,ucestalost,4.106408,4
+Iris,7,parovi rho < 0,Frank,6.116458,3
+Iris,7,parovi rho < 0,SS,5.8345486,3
+Iris,7,parovi rho < 0,linearni,6.0961163,3
+Iris,7,parovi rho < 0,proizvod,5.8755354,3
+Iris,7,parovi rho < 0,ucestalost,4.6090535,3
+Iris,7,parovi rho >= 0,Frank,3.9796301,3
+Iris,7,parovi rho >= 0,SS,4.4623417,3
+Iris,7,parovi rho >= 0,linearni,3.9233351,3
+Iris,7,parovi rho >= 0,proizvod,12.812631,3
+Iris,7,parovi rho >= 0,ucestalost,4.1622575,3
+Iris,7,trojke rho >= 0,Frank,4.7272724,4
+Iris,7,trojke rho >= 0,SS,5.0549197,4
+Iris,7,trojke rho >= 0,linearni,4.956482,4
+Iris,7,trojke rho >= 0,proizvod,9.1262091,4
+Iris,7,trojke rho >= 0,ucestalost,3.3303939,4
+Iris,8,parovi rho < 0,Frank,5.120051,3
+Iris,8,parovi rho < 0,SS,5.182345,3
+Iris,8,parovi rho < 0,linearni,5.1573074,3
+Iris,8,parovi rho < 0,proizvod,6.8027211,3
+Iris,8,parovi rho < 0,ucestalost,4.3386243,3
+Iris,8,parovi rho >= 0,Frank,3.2196091,3
+Iris,8,parovi rho >= 0,SS,3.210815,3
+Iris,8,parovi rho >= 0,linearni,3.5410656,3
+Iris,8,parovi rho >= 0,proizvod,9.0484589,3
+Iris,8,parovi rho >= 0,ucestalost,3.4920635,3
+Iris,8,trojke rho >= 0,Frank,3.1630499,4
+Iris,8,trojke rho >= 0,SS,3.3180216,4
+Iris,8,trojke rho >= 0,linearni,3.5781104,4
+Iris,8,trojke rho >= 0,proizvod,6.3627734,4
+Iris,8,trojke rho >= 0,ucestalost,2.8600823,4
+Iris,9,parovi rho < 0,Frank,7.4482488,3
+Iris,9,parovi rho < 0,SS,7.6973772,3
+Iris,9,parovi rho < 0,linearni,7.4160164,3
+Iris,9,parovi rho < 0,proizvod,9.834887,3
+Iris,9,parovi rho < 0,ucestalost,6.4550265,3
+Iris,9,parovi rho >= 0,Frank,3.9537819,3
+Iris,9,parovi rho >= 0,SS,3.8587127,3
+Iris,9,parovi rho >= 0,linearni,4.4531304,3
+Iris,9,parovi rho >= 0,proizvod,9.6921139,3
+Iris,9,parovi rho >= 0,ucestalost,4.0329218,3
+Iris,9,trojke rho >= 0,Frank,6.0190341,4
+Iris,9,trojke rho >= 0,SS,6.013038,4
+Iris,9,trojke rho >= 0,linearni,6.4252879,4
+Iris,9,trojke rho >= 0,proizvod,7.499894,4
+Iris,9,trojke rho >= 0,ucestalost,4.7089947,4
+Iris,10,parovi rho < 0,Frank,4.219346,3
+Iris,10,parovi rho < 0,SS,3.8958829,3
+Iris,10,parovi rho < 0,linearni,4.3841079,3
+Iris,10,parovi rho < 0,proizvod,4.0665155,3
+Iris,10,parovi rho < 0,ucestalost,3.6096414,3
+Iris,10,parovi rho >= 0,Frank,3.9169084,3
+Iris,10,parovi rho >= 0,SS,4.0270098,3
+Iris,10,parovi rho >= 0,linearni,4.4825286,3
+Iris,10,parovi rho >= 0,proizvod,12.208617,3
+Iris,10,parovi rho >= 0,ucestalost,3.8330394,3
+Iris,10,trojke rho >= 0,Frank,4.4422857,4
+Iris,10,trojke rho >= 0,SS,4.7688957,4
+Iris,10,trojke rho >= 0,linearni,4.6748047,4
+Iris,10,trojke rho >= 0,proizvod,8.4478454,4
+Iris,10,trojke rho >= 0,ucestalost,4.021164,4
+Iris,11,parovi rho < 0,Frank,6.2938005,3
+Iris,11,parovi rho < 0,SS,6.2101516,3
+Iris,11,parovi rho < 0,linearni,6.5481684,3
+Iris,11,parovi rho < 0,proizvod,6.3471907,3
+Iris,11,parovi rho < 0,ucestalost,4.5855379,3
+Iris,11,parovi rho >= 0,Frank,3.9622531,3
+Iris,11,parovi rho >= 0,SS,4.1148822,3
+Iris,11,parovi rho >= 0,linearni,4.3859229,3
+Iris,11,parovi rho >= 0,proizvod,12.641639,3
+Iris,11,parovi rho >= 0,ucestalost,4.1034685,3
+Iris,11,trojke rho >= 0,Frank,4.3977083,4
+Iris,11,trojke rho >= 0,SS,4.60585,4
+Iris,11,trojke rho >= 0,linearni,4.4974997,4
+Iris,11,trojke rho >= 0,proizvod,8.1377997,4
+Iris,11,trojke rho >= 0,ucestalost,3.6801881,4
+Iris,12,parovi rho < 0,Frank,3.6610749,3
+Iris,12,parovi rho < 0,SS,3.4402743,3
+Iris,12,parovi rho < 0,linearni,3.8615938,3
+Iris,12,parovi rho < 0,proizvod,4.3738977,3
+Iris,12,parovi rho < 0,ucestalost,4.8206937,3
+Iris,12,parovi rho >= 0,Frank,4.8029953,3
+Iris,12,parovi rho >= 0,SS,4.1600924,3
+Iris,12,parovi rho >= 0,linearni,5.3673456,3
+Iris,12,parovi rho >= 0,proizvod,12.47703,3
+Iris,12,parovi rho >= 0,ucestalost,4.6443269,3
+Iris,12,trojke rho >= 0,Frank,5.1755347,4
+Iris,12,trojke rho >= 0,SS,5.015864,4
+Iris,12,trojke rho >= 0,linearni,5.2662934,4
+Iris,12,trojke rho >= 0,proizvod,9.361504,4
+Iris,12,trojke rho >= 0,ucestalost,4.6707819,4
+Iris,13,parovi rho < 0,Frank,4.4607404,3
+Iris,13,parovi rho < 0,SS,4.567791,3
+Iris,13,parovi rho < 0,linearni,4.6214653,3
+Iris,13,parovi rho < 0,proizvod,7.2834467,3
+Iris,13,parovi rho < 0,ucestalost,5.3145209,3
+Iris,13,parovi rho >= 0,Frank,4.277328,3
+Iris,13,parovi rho >= 0,SS,3.642454,3
+Iris,13,parovi rho >= 0,linearni,4.6314869,3
+Iris,13,parovi rho >= 0,proizvod,9.2194507,3
+Iris,13,parovi rho >= 0,ucestalost,4.3268665,3
+Iris,13,trojke rho >= 0,Frank,4.9676832,4
+Iris,13,trojke rho >= 0,SS,4.7921098,4
+Iris,13,trojke rho >= 0,linearni,5.194156,4
+Iris,13,trojke rho >= 0,proizvod,7.7963551,4
+Iris,13,trojke rho >= 0,ucestalost,4.047619,4
+Iris,14,parovi rho < 0,Frank,5.9715626,3
+Iris,14,parovi rho < 0,SS,5.7051543,3
+Iris,14,parovi rho < 0,linearni,5.9731333,3
+Iris,14,parovi rho < 0,proizvod,6.6132527,3
+Iris,14,parovi rho < 0,ucestalost,4.1740153,3
+Iris,14,parovi rho >= 0,Frank,3.210984,3
+Iris,14,parovi rho >= 0,SS,3.7532092,3
+Iris,14,parovi rho >= 0,linearni,3.1169027,3
+Iris,14,parovi rho >= 0,proizvod,10.891408,3
+Iris,14,parovi rho >= 0,ucestalost,3.4920635,3
+Iris,14,trojke rho >= 0,Frank,4.4510134,4
+Iris,14,trojke rho >= 0,SS,4.9535353,4
+Iris,14,trojke rho >= 0,linearni,4.7475441,4
+Iris,14,trojke rho >= 0,proizvod,7.3511148,4
+Iris,14,trojke rho >= 0,ucestalost,3.1334509,4
+Iris,15,parovi rho < 0,Frank,8.5270723,3
+Iris,15,parovi rho < 0,SS,8.3407392,3
+Iris,15,parovi rho < 0,linearni,8.6738371,3
+Iris,15,parovi rho < 0,proizvod,8.5391786,3
+Iris,15,parovi rho < 0,ucestalost,6.1375661,3
+Iris,15,parovi rho >= 0,Frank,4.1763084,3
+Iris,15,parovi rho >= 0,SS,4.8300354,3
+Iris,15,parovi rho >= 0,linearni,3.9149282,3
+Iris,15,parovi rho >= 0,proizvod,13.081381,3
+Iris,15,parovi rho >= 0,ucestalost,4.5972957,3
+Iris,15,trojke rho >= 0,Frank,5.6327311,4
+Iris,15,trojke rho >= 0,SS,6.0892975,4
+Iris,15,trojke rho >= 0,linearni,5.7714382,4
+Iris,15,trojke rho >= 0,proizvod,9.2482981,4
+Iris,15,trojke rho >= 0,ucestalost,4.3621399,4
+Iris,16,parovi rho < 0,Frank,3.3592941,3
+Iris,16,parovi rho < 0,SS,3.4561279,3
+Iris,16,parovi rho < 0,linearni,3.4551023,3
+Iris,16,parovi rho < 0,proizvod,5.3020912,3
+Iris,16,parovi rho < 0,ucestalost,4.3268665,3
+Iris,16,parovi rho >= 0,Frank,4.20917,3
+Iris,16,parovi rho >= 0,SS,4.5464891,3
+Iris,16,parovi rho >= 0,linearni,4.1294634,3
+Iris,16,parovi rho >= 0,proizvod,9.8909885,3
+Iris,16,parovi rho >= 0,ucestalost,4.3621399,3
+Iris,16,trojke rho >= 0,Frank,3.8379711,4
+Iris,16,trojke rho >= 0,SS,4.1904421,4
+Iris,16,trojke rho >= 0,linearni,3.8210291,4
+Iris,16,trojke rho >= 0,proizvod,6.9791247,4
+Iris,16,trojke rho >= 0,ucestalost,3.8065844,4
+Iris,17,parovi rho < 0,Frank,5.6839752,3
+Iris,17,parovi rho < 0,SS,6.0006498,3
+Iris,17,parovi rho < 0,linearni,5.6498085,3
+Iris,17,parovi rho < 0,proizvod,8.8704124,3
+Iris,17,parovi rho < 0,ucestalost,5.1734274,3
+Iris,17,parovi rho >= 0,Frank,2.7845868,3
+Iris,17,parovi rho >= 0,SS,2.3325464,3
+Iris,17,parovi rho >= 0,linearni,3.0521271,3
+Iris,17,parovi rho >= 0,proizvod,12.006383,3
+Iris,17,parovi rho >= 0,ucestalost,2.8101117,3
+Iris,17,trojke rho >= 0,Frank,5.0235049,4
+Iris,17,trojke rho >= 0,SS,4.8367738,4
+Iris,17,trojke rho >= 0,linearni,5.1385728,4
+Iris,17,trojke rho >= 0,proizvod,7.5894004,4
+Iris,17,trojke rho >= 0,ucestalost,4.0035273,4
+Iris,18,parovi rho < 0,Frank,4.4647029,3
+Iris,18,parovi rho < 0,SS,4.589726,3
+Iris,18,parovi rho < 0,linearni,4.3881975,3
+Iris,18,parovi rho < 0,proizvod,6.7889477,3
+Iris,18,parovi rho < 0,ucestalost,3.5038213,3
+Iris,18,parovi rho >= 0,Frank,2.6269619,3
+Iris,18,parovi rho >= 0,SS,2.7199625,3
+Iris,18,parovi rho >= 0,linearni,2.462131,3
+Iris,18,parovi rho >= 0,proizvod,14.018644,3
+Iris,18,parovi rho >= 0,ucestalost,2.8218695,3
+Iris,18,trojke rho >= 0,Frank,4.508081,4
+Iris,18,trojke rho >= 0,SS,4.5282642,4
+Iris,18,trojke rho >= 0,linearni,4.4365054,4
+Iris,18,trojke rho >= 0,proizvod,8.5023696,4
+Iris,18,trojke rho >= 0,ucestalost,2.8659612,4
+Iris,19,parovi rho < 0,Frank,5.6307553,3
+Iris,19,parovi rho < 0,SS,5.997773,3
+Iris,19,parovi rho < 0,linearni,5.8698267,3
+Iris,19,parovi rho < 0,proizvod,7.9264298,3
+Iris,19,parovi rho < 0,ucestalost,4.0564374,3
+Iris,19,parovi rho >= 0,Frank,2.5276839,3
+Iris,19,parovi rho >= 0,SS,2.6539452,3
+Iris,19,parovi rho >= 0,linearni,3.0382512,3
+Iris,19,parovi rho >= 0,proizvod,10.135551,3
+Iris,19,parovi rho >= 0,ucestalost,2.4691358,3
+Iris,19,trojke rho >= 0,Frank,4.3240548,4
+Iris,19,trojke rho >= 0,SS,4.4226483,4
+Iris,19,trojke rho >= 0,linearni,4.5774311,4
+Iris,19,trojke rho >= 0,proizvod,7.3404472,4
+Iris,19,trojke rho >= 0,ucestalost,3.1716637,4
+Iris,20,parovi rho < 0,Frank,6.3821046,3
+Iris,20,parovi rho < 0,SS,6.8483832,3
+Iris,20,parovi rho < 0,linearni,6.4635914,3
+Iris,20,parovi rho < 0,proizvod,10.309902,3
+Iris,20,parovi rho < 0,ucestalost,5.7495591,3
+Iris,20,parovi rho >= 0,Frank,3.462087,3
+Iris,20,parovi rho >= 0,SS,4.0477124,3
+Iris,20,parovi rho >= 0,linearni,3.140586,3
+Iris,20,parovi rho >= 0,proizvod,10.317964,3
+Iris,20,parovi rho >= 0,ucestalost,3.856555,3
+Iris,20,trojke rho >= 0,Frank,5.7475549,4
+Iris,20,trojke rho >= 0,SS,6.0278789,4
+Iris,20,trojke rho >= 0,linearni,5.9911128,4
+Iris,20,trojke rho >= 0,proizvod,7.6616612,4
+Iris,20,trojke rho >= 0,ucestalost,4.776602,4
+Iris,21,parovi rho < 0,Frank,3.1729616,3
+Iris,21,parovi rho < 0,SS,3.0034816,3
+Iris,21,parovi rho < 0,linearni,3.1939818,3
+Iris,21,parovi rho < 0,proizvod,5.1193416,3
+Iris,21,parovi rho < 0,ucestalost,3.5861258,3
+Iris,21,parovi rho >= 0,Frank,3.9860701,3
+Iris,21,parovi rho >= 0,SS,3.8792253,3
+Iris,21,parovi rho >= 0,linearni,4.406485,3
+Iris,21,parovi rho >= 0,proizvod,9.2967162,3
+Iris,21,parovi rho >= 0,ucestalost,4.0564374,3
+Iris,21,trojke rho >= 0,Frank,3.5132039,4
+Iris,21,trojke rho >= 0,SS,3.5803582,4
+Iris,21,trojke rho >= 0,linearni,3.5941701,4
+Iris,21,trojke rho >= 0,proizvod,6.9613969,4
+Iris,21,trojke rho >= 0,ucestalost,3.154027,4
+Iris,22,parovi rho < 0,Frank,7.19168,3
+Iris,22,parovi rho < 0,SS,7.3741874,3
+Iris,22,parovi rho < 0,linearni,7.4210126,3
+Iris,22,parovi rho < 0,proizvod,8.8364827,3
+Iris,22,parovi rho < 0,ucestalost,5.1851852,3
+Iris,22,parovi rho >= 0,Frank,4.917597,3
+Iris,22,parovi rho >= 0,SS,5.3186542,3
+Iris,22,parovi rho >= 0,linearni,5.1961824,3
+Iris,22,parovi rho >= 0,proizvod,8.5196943,3
+Iris,22,parovi rho >= 0,ucestalost,5.2322163,3
+Iris,22,trojke rho >= 0,Frank,6.2237665,4
+Iris,22,trojke rho >= 0,SS,6.5521328,4
+Iris,22,trojke rho >= 0,linearni,6.6829347,4
+Iris,22,trojke rho >= 0,proizvod,6.9427796,4
+Iris,22,trojke rho >= 0,ucestalost,4.9970606,4
+Iris,23,parovi rho < 0,Frank,7.5341838,3
+Iris,23,parovi rho < 0,SS,6.9353069,3
+Iris,23,parovi rho < 0,linearni,7.7270792,3
+Iris,23,parovi rho < 0,proizvod,6.8228773,3
+Iris,23,parovi rho < 0,ucestalost,7.3133451,3
+Iris,23,parovi rho >= 0,Frank,5.4383392,3
+Iris,23,parovi rho >= 0,SS,5.5125504,3
+Iris,23,parovi rho >= 0,linearni,4.8376379,3
+Iris,23,parovi rho >= 0,proizvod,16.925506,3
+Iris,23,parovi rho >= 0,ucestalost,5.5614345,3
+Iris,23,trojke rho >= 0,Frank,6.8481171,4
+Iris,23,trojke rho >= 0,SS,6.9495906,4
+Iris,23,trojke rho >= 0,linearni,6.6655814,4
+Iris,23,trojke rho >= 0,proizvod,11.901151,4
+Iris,23,trojke rho >= 0,ucestalost,5.7113463,4
+Iris,24,parovi rho < 0,Frank,3.2243063,3
+Iris,24,parovi rho < 0,SS,2.9688648,3
+Iris,24,parovi rho < 0,linearni,3.4230767,3
+Iris,24,parovi rho < 0,proizvod,4.0329218,3
+Iris,24,parovi rho < 0,ucestalost,2.1987066,3
+Iris,24,parovi rho >= 0,Frank,2.367461,3
+Iris,24,parovi rho >= 0,SS,1.7812705,3
+Iris,24,parovi rho >= 0,linearni,2.763584,3
+Iris,24,parovi rho >= 0,proizvod,11.599563,3
+Iris,24,parovi rho >= 0,ucestalost,2.3633157,3
+Iris,24,trojke rho >= 0,Frank,3.2853972,4
+Iris,24,trojke rho >= 0,SS,3.1374614,4
+Iris,24,trojke rho >= 0,linearni,3.3590879,4
+Iris,24,trojke rho >= 0,proizvod,7.800208,4
+Iris,24,trojke rho >= 0,ucestalost,2.1898883,4
+Iris,25,parovi rho < 0,Frank,5.442837,3
+Iris,25,parovi rho < 0,SS,5.0662809,3
+Iris,25,parovi rho < 0,linearni,5.4723477,3
+Iris,25,parovi rho < 0,proizvod,4.5086084,3
+Iris,25,parovi rho < 0,ucestalost,3.9623751,3
+Iris,25,parovi rho >= 0,Frank,5.7123795,3
+Iris,25,parovi rho >= 0,SS,5.9933214,3
+Iris,25,parovi rho >= 0,linearni,6.0832824,3
+Iris,25,parovi rho >= 0,proizvod,10.876627,3
+Iris,25,parovi rho >= 0,ucestalost,5.7260435,3
+Iris,25,trojke rho >= 0,Frank,5.6185935,4
+Iris,25,trojke rho >= 0,SS,6.0086931,4
+Iris,25,trojke rho >= 0,linearni,5.773398,4
+Iris,25,trojke rho >= 0,proizvod,8.7656881,4
+Iris,25,trojke rho >= 0,ucestalost,4.5825985,4
+Iris,26,parovi rho < 0,Frank,4.4784993,3
+Iris,26,parovi rho < 0,SS,4.0404283,3
+Iris,26,parovi rho < 0,linearni,4.4556362,3
+Iris,26,parovi rho < 0,proizvod,4.7830688,3
+Iris,26,parovi rho < 0,ucestalost,4.6796002,3
+Iris,26,parovi rho >= 0,Frank,5.2827318,3
+Iris,26,parovi rho >= 0,SS,5.2398842,3
+Iris,26,parovi rho >= 0,linearni,4.8007246,3
+Iris,26,parovi rho >= 0,proizvod,16.298312,3
+Iris,26,parovi rho >= 0,ucestalost,5.1146384,3
+Iris,26,trojke rho >= 0,Frank,4.6698282,4
+Iris,26,trojke rho >= 0,SS,4.6300511,4
+Iris,26,trojke rho >= 0,linearni,4.4958243,4
+Iris,26,trojke rho >= 0,proizvod,9.4345303,4
+Iris,26,trojke rho >= 0,ucestalost,4.2298648,4
+Iris,27,parovi rho < 0,Frank,4.5187939,3
+Iris,27,parovi rho < 0,SS,4.4531895,3
+Iris,27,parovi rho < 0,linearni,4.5059013,3
+Iris,27,parovi rho < 0,proizvod,6.6814479,3
+Iris,27,parovi rho < 0,ucestalost,4.0094062,3
+Iris,27,parovi rho >= 0,Frank,3.6325728,3
+Iris,27,parovi rho >= 0,SS,3.3699609,3
+Iris,27,parovi rho >= 0,linearni,3.8998033,3
+Iris,27,parovi rho >= 0,proizvod,10.501722,3
+Iris,27,parovi rho >= 0,ucestalost,3.8447972,3
+Iris,27,trojke rho >= 0,Frank,4.0838951,4
+Iris,27,trojke rho >= 0,SS,4.0939641,4
+Iris,27,trojke rho >= 0,linearni,4.3930615,4
+Iris,27,trojke rho >= 0,proizvod,7.2033274,4
+Iris,27,trojke rho >= 0,ucestalost,3.3656673,4
+Iris,28,parovi rho < 0,Frank,3.3222852,3
+Iris,28,parovi rho < 0,SS,3.1189293,3
+Iris,28,parovi rho < 0,linearni,3.5261655,3
+Iris,28,parovi rho < 0,proizvod,5.0837323,3
+Iris,28,parovi rho < 0,ucestalost,2.5984715,3
+Iris,28,parovi rho >= 0,Frank,3.7063791,3
+Iris,28,parovi rho >= 0,SS,3.8448491,3
+Iris,28,parovi rho >= 0,linearni,4.0149072,3
+Iris,28,parovi rho >= 0,proizvod,9.9790039,3
+Iris,28,parovi rho >= 0,ucestalost,3.6801881,3
+Iris,28,trojke rho >= 0,Frank,3.7749447,4
+Iris,28,trojke rho >= 0,SS,4.0368224,4
+Iris,28,trojke rho >= 0,linearni,3.924872,4
+Iris,28,trojke rho >= 0,proizvod,6.7755966,4
+Iris,28,trojke rho >= 0,ucestalost,2.7601411,4
+Iris,29,parovi rho < 0,Frank,6.1545113,3
+Iris,29,parovi rho < 0,SS,6.4488119,3
+Iris,29,parovi rho < 0,linearni,6.3995577,3
+Iris,29,parovi rho < 0,proizvod,8.1001092,3
+Iris,29,parovi rho < 0,ucestalost,4.3503821,3
+Iris,29,parovi rho >= 0,Frank,2.1510896,3
+Iris,29,parovi rho >= 0,SS,2.3982481,3
+Iris,29,parovi rho >= 0,linearni,2.5184709,3
+Iris,29,parovi rho >= 0,proizvod,11.140002,3
+Iris,29,parovi rho >= 0,ucestalost,2.0340976,3
+Iris,29,trojke rho >= 0,Frank,4.2218717,4
+Iris,29,trojke rho >= 0,SS,4.4839738,4
+Iris,29,trojke rho >= 0,linearni,4.5746766,4
+Iris,29,trojke rho >= 0,proizvod,7.3090203,4
+Iris,29,trojke rho >= 0,ucestalost,3.4038801,4
+Iris,30,parovi rho < 0,Frank,4.7687222,3
+Iris,30,parovi rho < 0,SS,4.4708254,3
+Iris,30,parovi rho < 0,linearni,4.9109809,3
+Iris,30,parovi rho < 0,proizvod,5.3860754,3
+Iris,30,parovi rho < 0,ucestalost,4.0564374,3
+Iris,30,parovi rho >= 0,Frank,3.4838577,3
+Iris,30,parovi rho >= 0,SS,3.3097293,3
+Iris,30,parovi rho >= 0,linearni,3.8854195,3
+Iris,30,parovi rho >= 0,proizvod,13.114638,3
+Iris,30,parovi rho >= 0,ucestalost,3.9153439,3
+Iris,30,trojke rho >= 0,Frank,4.7607567,4
+Iris,30,trojke rho >= 0,SS,4.7719917,4
+Iris,30,trojke rho >= 0,linearni,5.0478122,4
+Iris,30,trojke rho >= 0,proizvod,9.1034661,4
+Iris,30,trojke rho >= 0,ucestalost,3.6067019,4
+Iris,31,parovi rho < 0,Frank,5.2036151,3
+Iris,31,parovi rho < 0,SS,5.0695907,3
+Iris,31,parovi rho < 0,linearni,5.3350967,3
+Iris,31,parovi rho < 0,proizvod,5.4032082,3
+Iris,31,parovi rho < 0,ucestalost,3.7272193,3
+Iris,31,parovi rho >= 0,Frank,3.0647767,3
+Iris,31,parovi rho >= 0,SS,3.4766873,3
+Iris,31,parovi rho >= 0,linearni,2.9833759,3
+Iris,31,parovi rho >= 0,proizvod,12.757874,3
+Iris,31,parovi rho >= 0,ucestalost,3.4332745,3
+Iris,31,trojke rho >= 0,Frank,3.9283216,4
+Iris,31,trojke rho >= 0,SS,4.2287644,4
+Iris,31,trojke rho >= 0,linearni,4.0761542,4
+Iris,31,trojke rho >= 0,proizvod,8.6643471,4
+Iris,31,trojke rho >= 0,ucestalost,3.5332158,4
+Iris,32,parovi rho < 0,Frank,5.2444365,3
+Iris,32,parovi rho < 0,SS,5.6149018,3
+Iris,32,parovi rho < 0,linearni,5.2851616,3
+Iris,32,parovi rho < 0,proizvod,8.4474679,3
+Iris,32,parovi rho < 0,ucestalost,4.4914756,3
+Iris,32,parovi rho >= 0,Frank,3.7432716,3
+Iris,32,parovi rho >= 0,SS,3.4854889,3
+Iris,32,parovi rho >= 0,linearni,4.2179147,3
+Iris,32,parovi rho >= 0,proizvod,9.3917863,3
+Iris,32,parovi rho >= 0,ucestalost,3.633157,3
+Iris,32,trojke rho >= 0,Frank,4.5162012,4
+Iris,32,trojke rho >= 0,SS,4.5233647,4
+Iris,32,trojke rho >= 0,linearni,4.7038744,4
+Iris,32,trojke rho >= 0,proizvod,6.9357297,4
+Iris,32,trojke rho >= 0,ucestalost,2.5808348,4
+Iris,33,parovi rho < 0,Frank,5.0075289,3
+Iris,33,parovi rho < 0,SS,4.4720138,3
+Iris,33,parovi rho < 0,linearni,5.0222004,3
+Iris,33,parovi rho < 0,proizvod,4.9486856,3
+Iris,33,parovi rho < 0,ucestalost,5.8553792,3
+Iris,33,parovi rho >= 0,Frank,2.9717431,3
+Iris,33,parovi rho >= 0,SS,2.8039364,3
+Iris,33,parovi rho >= 0,linearni,3.2432857,3
+Iris,33,parovi rho >= 0,proizvod,12.892584,3
+Iris,33,parovi rho >= 0,ucestalost,2.680776,3
+Iris,33,trojke rho >= 0,Frank,5.0939506,4
+Iris,33,trojke rho >= 0,SS,5.2743357,4
+Iris,33,trojke rho >= 0,linearni,5.176416,4
+Iris,33,trojke rho >= 0,proizvod,9.5948922,4
+Iris,33,trojke rho >= 0,ucestalost,4.3180482,4
+Iris,34,parovi rho < 0,Frank,4.7379719,3
+Iris,34,parovi rho < 0,SS,4.4435001,3
+Iris,34,parovi rho < 0,linearni,4.7884374,3
+Iris,34,parovi rho < 0,proizvod,4.6977408,3
+Iris,34,parovi rho < 0,ucestalost,3.2451499,3
+Iris,34,parovi rho >= 0,Frank,2.9008441,3
+Iris,34,parovi rho >= 0,SS,3.4482847,3
+Iris,34,parovi rho >= 0,linearni,2.8200394,3
+Iris,34,parovi rho >= 0,proizvod,11.640884,3
+Iris,34,parovi rho >= 0,ucestalost,3.0805409,3
+Iris,34,trojke rho >= 0,Frank,3.5741683,4
+Iris,34,trojke rho >= 0,SS,3.9934658,4
+Iris,34,trojke rho >= 0,linearni,3.8339117,4
+Iris,34,trojke rho >= 0,proizvod,7.5656169,4
+Iris,34,trojke rho >= 0,ucestalost,2.6484421,4
+Iris,35,parovi rho < 0,Frank,4.6477677,3
+Iris,35,parovi rho < 0,SS,4.396211,3
+Iris,35,parovi rho < 0,linearni,4.8216834,3
+Iris,35,parovi rho < 0,proizvod,5.553372,3
+Iris,35,parovi rho < 0,ucestalost,3.4215168,3
+Iris,35,parovi rho >= 0,Frank,2.6780344,3
+Iris,35,parovi rho >= 0,SS,2.6262235,3
+Iris,35,parovi rho >= 0,linearni,2.5329976,3
+Iris,35,parovi rho >= 0,proizvod,13.389435,3
+Iris,35,parovi rho >= 0,ucestalost,2.9276896,3
+Iris,35,trojke rho >= 0,Frank,3.8369921,4
+Iris,35,trojke rho >= 0,SS,3.8563584,4
+Iris,35,trojke rho >= 0,linearni,3.9447583,4
+Iris,35,trojke rho >= 0,proizvod,8.2894328,4
+Iris,35,trojke rho >= 0,ucestalost,2.5191064,4
+Iris,36,parovi rho < 0,Frank,8.5439153,3
+Iris,36,parovi rho < 0,SS,8.8940766,3
+Iris,36,parovi rho < 0,linearni,8.7745816,3
+Iris,36,parovi rho < 0,proizvod,11.03183,3
+Iris,36,parovi rho < 0,ucestalost,7.3133451,3
+Iris,36,parovi rho >= 0,Frank,3.4027224,3
+Iris,36,parovi rho >= 0,SS,3.2446296,3
+Iris,36,parovi rho >= 0,linearni,3.6993783,3
+Iris,36,parovi rho >= 0,proizvod,9.7519106,3
+Iris,36,parovi rho >= 0,ucestalost,3.2921811,3
+Iris,36,trojke rho >= 0,Frank,5.3512244,4
+Iris,36,trojke rho >= 0,SS,5.3561773,4
+Iris,36,trojke rho >= 0,linearni,5.5512853,4
+Iris,36,trojke rho >= 0,proizvod,8.1000828,4
+Iris,36,trojke rho >= 0,ucestalost,4.5590829,4
+Iris,37,parovi rho < 0,Frank,5.7018842,3
+Iris,37,parovi rho < 0,SS,6.1457907,3
+Iris,37,parovi rho < 0,linearni,5.7505699,3
+Iris,37,parovi rho < 0,proizvod,8.8986311,3
+Iris,37,parovi rho < 0,ucestalost,5.9611993,3
+Iris,37,parovi rho >= 0,Frank,4.1811351,3
+Iris,37,parovi rho >= 0,SS,3.9965247,3
+Iris,37,parovi rho >= 0,linearni,4.7109307,3
+Iris,37,parovi rho >= 0,proizvod,8.3621399,3
+Iris,37,parovi rho >= 0,ucestalost,4.3268665,3
+Iris,37,trojke rho >= 0,Frank,4.794847,4
+Iris,37,trojke rho >= 0,SS,4.9548634,4
+Iris,37,trojke rho >= 0,linearni,5.1716772,4
+Iris,37,trojke rho >= 0,proizvod,7.2875139,4
+Iris,37,trojke rho >= 0,ucestalost,3.4332745,4
+Iris,38,parovi rho < 0,Frank,4.1730076,3
+Iris,38,parovi rho < 0,SS,4.0513166,3
+Iris,38,parovi rho < 0,linearni,4.5056809,3
+Iris,38,parovi rho < 0,proizvod,5.3229193,3
+Iris,38,parovi rho < 0,ucestalost,4.5149912,3
+Iris,38,parovi rho >= 0,Frank,3.9716993,3
+Iris,38,parovi rho >= 0,SS,3.8306589,3
+Iris,38,parovi rho >= 0,linearni,4.4167589,3
+Iris,38,parovi rho >= 0,proizvod,11.090955,3
+Iris,38,parovi rho >= 0,ucestalost,3.5038213,3
+Iris,38,trojke rho >= 0,Frank,4.6742722,4
+Iris,38,trojke rho >= 0,SS,4.7361432,4
+Iris,38,trojke rho >= 0,linearni,4.8052503,4
+Iris,38,trojke rho >= 0,proizvod,8.3790839,4
+Iris,38,trojke rho >= 0,ucestalost,3.4538507,4
+Iris,39,parovi rho < 0,Frank,2.8433102,3
+Iris,39,parovi rho < 0,SS,3.0638403,3
+Iris,39,parovi rho < 0,linearni,2.8741234,3
+Iris,39,parovi rho < 0,proizvod,6.4472999,3
+Iris,39,parovi rho < 0,ucestalost,2.3750735,3
+Iris,39,parovi rho >= 0,Frank,3.2708583,3
+Iris,39,parovi rho >= 0,SS,2.8617483,3
+Iris,39,parovi rho >= 0,linearni,3.6401356,3
+Iris,39,parovi rho >= 0,proizvod,11.793735,3
+Iris,39,parovi rho >= 0,ucestalost,3.4920635,3
+Iris,39,trojke rho >= 0,Frank,3.4955224,4
+Iris,39,trojke rho >= 0,SS,3.2557429,4
+Iris,39,trojke rho >= 0,linearni,3.5810019,4
+Iris,39,trojke rho >= 0,proizvod,6.974728,4
+Iris,39,trojke rho >= 0,ucestalost,2.6308054,4

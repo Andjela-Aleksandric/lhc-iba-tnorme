@@ -17,7 +17,6 @@ NS = (2, 3, 4, 5, 6)
 
 def tacna(fam, n):
     p, osnov = parametar(fam, n)
-    if p is None: return 1.0, osnov
     if fam == "osnova": return 1 + p / 2, osnov
     for ime, v in FAM[fam]["special"].items():
         if v == p: return poredjenje.SPEC_ALPHA[ime], osnov

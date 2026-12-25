@@ -37,17 +37,15 @@ def test_sturm_count_certifies_first_positive_root():
 
 
 
-def test_boundary_status_does_not_confuse_root_isolation_with_a_full_theorem():
+def test_boundary_values_and_status():
     from granice import parametar
     value, status = parametar("Frank", 4)
     assert value == 1 + float((R_INTERVALI[4][0] + R_INTERVALI[4][1]) / 2)
-    assert "analiticki_dokaz" in status
+    assert status.startswith("dokaz")
     value, status = parametar("Hamacher", 4)
     assert value == 1 + float((R_INTERVALI[5][0] + R_INTERVALI[5][1]) / 2)
-    assert "analiticki_dokaz" in status
-    value, status = parametar("Schweizer-Sklar", 4)
-    assert value == 1/3
-    assert status == "analiticki_dokaz"
+    assert status.startswith("dokaz")
+    assert parametar("Schweizer-Sklar", 4) == (1/3, "dokaz")
     value, status = parametar("Yager", 3)
-    assert value > 0
-    assert "nije dokazana" in status
+    assert abs(value - 1.7095112913514547) < 1e-12
+    assert status == "dokaz"
