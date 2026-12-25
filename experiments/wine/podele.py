@@ -44,6 +44,10 @@ def parovi(seme, return_details=False, grid_size=1025):
         if rho >= 0:
             lam = float(np.clip(1.0-rho, 0.0, 1.0))
             models.append(("LHC_kor", lam, W.lhc(x, y, lam), "LHC_lambda"))
+        else:
+            # Spirmanov koeficijent mesavine (1-mu)P + mu W jednak je -mu.
+            mu = float(np.clip(-rho, 0.0, 1.0))
+            models.append(("PW_kor", mu, W.mix_PW(x, y, mu), "PW_mu"))
 
         for name, operator, bounds in (
             ("Frank", W.frank_log, (-64.0, 0.0) if rho >= 0 else (0.0, 64.0)),

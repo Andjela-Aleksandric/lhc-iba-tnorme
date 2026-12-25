@@ -8,7 +8,7 @@ from scipy.optimize import brentq
 from scipy.stats import spearmanr
 from sklearn.datasets import load_wine
 from sklearn.model_selection import train_test_split
-from tnorme import frank, lhc, schweizer_sklar
+from tnorme import frank, lhc, mix_PW, schweizer_sklar
 
 OUT = Path(__file__).resolve().parent
 LEVELS = (0.25, 0.50, 0.75)
@@ -124,6 +124,12 @@ def run():
             fitted = np.clip(np.dot(gap, np.minimum(x,y)-observed)/np.dot(gap,gap), 0, 1)
             for label, param in [("LHC_corr", 1-rho), ("LHC_fit", fitted)]:
                 models.append((label, param, lhc(x,y,param)))
+        else:
+            # Mesavina proizvoda i W: Spirmanov koeficijent je -mu, pa je mu = -rho.
+            gap = x*y - np.maximum(0, x+y-1)
+            fitted = np.clip(np.dot(gap, x*y-observed)/np.dot(gap,gap), 0, 1)
+            for label, param in [("PW_corr", -rho), ("PW_fit", fitted)]:
+                models.append((label, param, mix_PW(x,y,param)))
         # z = log(s) for Frank; p for SS. Keep the same sign branch for both fits.
         for name, op, bounds in [
                 ("Frank", frank_log, (-64,0) if rho >= 0 else (0,64)),
