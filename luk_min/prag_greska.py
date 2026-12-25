@@ -118,8 +118,8 @@ if __name__ == "__main__":
     jobs = [(fam, n) for n in (6, 5, 4, 3, 2) for fam in ["osnova"] + list(FAM)]
     with Pool(4) as pool:
         mx = pd.DataFrame(pool.map(prag_max, jobs, chunksize=1),
-            columns=["operator", "n", "alpha_prag_max_heuristic"])
-    sr.to_csv(os.path.join(OVDE, "rez_prag5_sr_revidirano.csv"), index=False, float_format="%.8f")
-    mx.to_csv(os.path.join(OVDE, "rez_prag5_max_heuristic.csv"), index=False, float_format="%.8f")
+            columns=["operator", "n", "alpha_prag_max", "status", "monotono_na_mrezi"])
+    sr.to_csv(os.path.join(OVDE, "rez_prag5_sr.csv"), index=False, float_format="%.8f")
+    mx.to_csv(os.path.join(OVDE, "rez_prag5_max.csv"), index=False, float_format="%.8f")
     print(sr.to_string(index=False))
     print(mx.to_string(index=False))

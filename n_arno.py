@@ -4,7 +4,7 @@ Za asocijativne t-norme n-arni operator je iteracija binarnog operatora.
 Direktna n-arna LHC definisana je zasebno kao konveksna kombinacija
 minimum-kopule i kopule nezavisnosti.
 """
-import numpy as np
+import numpy as np, pandas as pd
 from tnorme import *
 from poredjenje import param_for_alpha, INTERVALI, OVDE
 
@@ -165,18 +165,3 @@ if __name__ == "__main__":
         print(iv, "gotovo", flush=True)
     df = pd.DataFrame(rows)
     df.to_csv(OVDE / "rezultati_n_arno.csv", index=False)
-
-    # Ovaj prag je prag detekcije na konkretnom uzorku, ne analiticka granica.
-    mu_prag_detekcije_na_uzorku = {}
-    for n in (3, 4, 5, 6):
-        X = points(n, 200_000, rng)
-        lo, hi = 0.0, 1.0
-        for _ in range(40):
-            m = (lo + hi) / 2
-            if atoms(nary_pw(m), X).min() < -1e-13:
-                hi = m
-            else:
-                lo = m
-        mu_prag_detekcije_na_uzorku[n] = lo
-    print("mu_prag_detekcije_na_uzorku po n:", mu_prag_detekcije_na_uzorku)
-    pd.Series(mu_prag_detekcije_na_uzorku).to_csv(OVDE / "mu_prag_detekcije_na_uzorku.csv")

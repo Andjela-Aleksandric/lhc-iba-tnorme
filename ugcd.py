@@ -3,12 +3,16 @@
 Definicije su centralizovane ovde da bi ih eksperimenti, testovi i rukopis
 koristili iz istog izvora. Parametri familija HC/TC i HHC fiksirani su kao
 deo analizirane UGCD kolekcije:
-    HC: power mean r=-2
+    HC: power mean r=-1.5
     TC: power mean r=-0.7201
-    HHC: (x*y)^1.6
+    HHC: (x*y)^p, p = sqrt(3/(2-alpha)) - 1, za alpha = 1.6
+Rezultati za t1-t5 ne zavise od ovih izbora (docs/MATHEMATICAL_SCOPE.md, odeljak 4).
 
 Klasifikacija uslova t1-t5 u testovima proverava se numericki na eksplicitnoj
-mrezi i ne predstavlja sama po sebi dokaz univerzalnih svojstava na [0,1]^2.
+mrezi. Dokazi su u docs/MATHEMATICAL_SCOPE.md, odeljak 4.
+
+CC je ovde drasticna t-norma T_D, koja ispunjava t4. Dujmoviceva drasticna konjunkcija
+floor(xy) data je kao CC_DUJMOVIC i ne ispunjava t4 (niti t5).
 """
 from __future__ import annotations
 
@@ -17,7 +21,8 @@ import numpy as np
 from tnorme import TM, TP, TD
 
 TC_POWER = -0.7201
-HHC_EXPONENT = 1.6
+HHC_ALPHA = 1.6                                     # konjunktivnost
+HHC_EXPONENT = np.sqrt(3 / (2 - HHC_ALPHA)) - 1       # oko 1,7386
 
 
 def arithmetic_mean(x, y):
@@ -45,12 +50,13 @@ def dual(operator):
 
 
 CC = TD
+CC_DUJMOVIC = lambda x, y: np.where((np.asarray(x) >= 1.0) & (np.asarray(y) >= 1.0), 1.0, 0.0)
 CP = TP
 C = TM
 A = arithmetic_mean
 HHC = lambda x, y: np.power(np.asarray(x)*np.asarray(y), HHC_EXPONENT)
 LHC = lambda x, y: 0.5*TM(x, y) + 0.5*TP(x, y)
-HC = power_mean(-2.0)
+HC = power_mean(-1.5)
 TC = power_mean(TC_POWER)
 SC = lambda x, y: 0.5*A(x, y) + 0.5*TC(x, y)
 

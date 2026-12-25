@@ -2,3 +2,6 @@
 .idea/
 __pycache__/
 .pytest_cache/
+experiments/wine/podele_*
+experiments/wine/trojke_detaljno_*
+experiments/wine/optimizer_grid_*
