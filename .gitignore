@@ -5,3 +5,4 @@ __pycache__/
 experiments/wine/podele_*
 experiments/wine/trojke_detaljno_*
 experiments/wine/optimizer_grid_*
+experiments/parovi/podaci/

@@ -209,9 +209,57 @@ Prema lemi 1 operatori koji ne ispunjavaju t5 uz t4 nisu dopustivi ni za $n>2$. 
 
 $$T=(1-|\rho_S|)\,\Pi+|\rho_S|\cdot\begin{cases}M,&\rho_S\ge0\\ W,&\rho_S<0.\end{cases}$$
 
-Za $\rho_S<0$ ovaj model je dopustiv samo za dva atributa (odeljak 3.9).
+Za $\rho_S<0$ ovaj zapis je dopustiv samo za dva atributa (odeljak 3.9). Oblik za svako $n$ je u 5.1.
 
-**Izmereno.** `experiments/wine` i `experiments/skupovi` porede parametar iz $\rho_S$ sa proizvodom i sa učestalošću preseka na delu za obuku. Pragovi, marginale i parametri računaju se samo na delu za obuku. Podele 70/30 istog skupa se preklapaju, pa 40 podela nije 40 nezavisnih eksperimenata i rezultati se tumače opisno. Kod trojki je parametar iz srednje korelacije tri para heuristika.
+### 5.1 Različita zavisnost za svaki par atributa
+
+Familije iz odeljka 3 i LHC imaju jedan parametar, pa su svi parovi jednako zavisni. Sledeći $n$-arni operator prima zaseban Spirmanov koeficijent $\rho_{ij}$ za svaki par.
+
+**Definicija (blok-model).** Neka je $\pi$ podela skupa $\{1,\dots,n\}$ na blokove i neka svaki atribut ima znak $s_i\in\{-1,1\}$ (prvi atribut bloka ima znak $+$). Za blok $B$ neka je
+
+$$C_B(x)=\max\Big(0,\ \min_{i\in B,\,s_i=1}x_i+\min_{i\in B,\,s_i=-1}x_i-1\Big),$$
+
+gde je minimum po praznom skupu 1. Operator je $T(x)=\sum_\pi w_\pi\prod_{B\in\pi}C_B(x)$, uz $w_\pi\ge0$ i $\sum_\pi w_\pi=1$.
+
+**Teorema 2.** Za svako $n$ i sve težine $w$ važi: (a) $T$ je $n$-kopula, pa su svi atomi nenegativni, (b) $T$ ima neutralni element 1 i monoton je, (c) $\rho_{ij}=\sum_\pi w_\pi\,s_is_j\,[\,i,j\text{ su u istom bloku}\,]$.
+
+*Dokaz.* Za svaki blok uzmimo nezavisnu slučajnu veličinu $V_B$ sa ravnomernom raspodelom na $[0,1]$. Za $i\in B$ neka je $U_i=V_B$ ako je $s_i=1$, a $U_i=1-V_B$ ako je $s_i=-1$. Svako $U_i$ je ravnomerno raspodeljeno, a $P(U_i\le x_i,\ i\in B)=P\big(1-\min_{s_i=-1}x_i\le V_B\le\min_{s_i=1}x_i\big)=C_B(x)$. Proizvod po blokovima je zato $n$-kopula, a konveksna kombinacija $n$-kopula je $n$-kopula. Lema 4 daje (a), a (b) važi za svaku kopulu. Za (c): koeficijent $\rho_S$ je linearan po kopuli, a za par je $1$ ili $-1$ u istom bloku i $0$ u različitim blokovima. $\square$
+
+**Posledica (LHC i linearni model su posebni slučajevi).** Težina $1-\lambda$ na jednom bloku sa svim znacima $+$ i težina $\lambda$ na podeli na pojedinačne atribute daju direktni LHC. Za $n=2$ dobija se linearni model za svako $\rho_S\in[-1,1]$. Negativna zavisnost je zato obuhvaćena za svako $n$, bez negativnih atoma. To nije u suprotnosti sa 3.9, jer se za $n\ge3$ ovde ne koristi $n$-arna iteracija $W$, nego operator koji negativnu zavisnost raspoređuje po parovima i blokovima.
+
+**Koje su korelacije dostižne.** Dostižne matrice su konveksni omotač matrica iz (c). Za $n=3$ to je tačno skup određen sa četiri nejednakosti
+
+$$1+\rho_{12}+\rho_{13}+\rho_{23}\ge0,\quad 1+\rho_{12}-\rho_{13}-\rho_{23}\ge0,\quad 1-\rho_{12}+\rho_{13}-\rho_{23}\ge0,\quad 1-\rho_{12}-\rho_{13}+\rho_{23}\ge0.$$
+
+*Dokaz.* Nejednakosti važe za svaki član: ako su sva tri atributa u istom bloku, vektor $(s_1s_2,s_1s_3,s_2s_3)$ je $(1,1,1)$ ili ima jedno $1$ i dva $-1$, a ako nisu, najviše jedna koordinata nije nula. Obrnuto, četiri nejednakosti određuju tetraedar čija su temena $(1,1,1)$, $(1,-1,-1)$, $(-1,1,-1)$ i $(-1,-1,1)$, a to su upravo članovi sa jednim blokom. $\square$
+
+**Izbor težina.** Zadate korelacije obično ne određuju težine jednoznačno. Bira se redom: najmanje kvadratno odstupanje od zadatih korelacija (nula kada su dostižne), najveća težina nezavisnosti, najmanja težina podela koje imaju blok sa oba znaka i najmanji zbir kvadrata težina. Poslednji korak je strogo konveksan, pa je rešenje jedinstveno. Treći korak je dodat posle prvog računa na podacima, da model uz pozitivne korelacije ne bi uvodio suprotne znake. Za jednake korelacije $\rho\ge0$ dobija se tačno LHC sa $\lambda=1-\rho$: težina podela različitih od nezavisnosti ne može biti manja od $\rho$, a jednaka je $\rho$ samo ako svaka od njih daje $1$ svakom paru, što važi samo za jedan blok sa istim znacima.
+
+*Primer.* Za $\rho_{12}=0{,}6$ i $\rho_{13}=\rho_{23}=0{,}3$ je $T=0{,}4\,x_1x_2x_3+0{,}3\min(x_1,x_2)\,x_3+0{,}3\min(x_1,x_2,x_3)$.
+
+**Svojstva koja se gube.** Uz različite korelacije operator nije simetričan po atributima (t1), jer sami parovi nisu ravnopravni, i nije iteracija jednog binarnog operatora (t2). Kao i direktni LHC, primenjuje se odmah na sve atribute.
+
+**Gausova kopula.** Druga mogućnost je Gausova kopula sa $r_{ij}=2\sin(\pi\rho_{ij}/6)$. I ona je $n$-kopula, pa su atomi nenegativni za svako $n$. Zadate korelacije ostvaruje tačno kada je matrica $(r_{ij})$ pozitivno poludefinitna. Nema zatvoren oblik, pa se vrednosti računaju numerički.
+
+### 5.2 Različite težine atributa
+
+**Tvrdnja (težine nisu svojstvo generalizovanog proizvoda).** Ako operator ima neutralni element, oblik $\prod x_i^{v_i}$ moguć je samo za $v_i=1$, jer za $x_j=1$, $j\ne i$, mora da ostane $x_i$. Težina zato ulazi kroz logički izraz.
+
+**Težine u agregaciji.** Za $f(x)=\sum_k\omega_k\varphi_k(x)$, gde su $\varphi_k$ IBA izrazi, $\omega_k\ge0$ i $\sum\omega_k=1$, važi $f(x)=\sum_Sa_Sp_S(x)$ sa $a_S\in[0,1]$. Uz nenegativne atome je $0\le f(x)\le1$ za sve težine. Ako operator ima negativne atome i oni se zamene nulom, sa normiranjem ili bez njega, greška je najviše $N(x)=\sum_S\max(-p_S,0)$, opet za sve težine.
+
+*Dokaz.* Koeficijent $a_S$ je zbir težina $\omega_k$ izraza koji sadrže atom $S$, pa je iz $[0,1]$. Bez normiranja je greška $\sum a_S\max(-p_S,0)\in[0,N]$. Sa normiranjem su vrednosti $q_S=\max(p_S,0)/(1+N)$, pa je $\sum_{S}(q_S-p_S)=0$, a zbir pozitivnih razlika je $\sum_{p_S<0}(-p_S)=N$. Zato je i $|\sum a_S(q_S-p_S)|\le N$. $\square$
+
+**Težine u konjunkciji.** Neka je $v_i\in[0,1]$ stepen u kome je atribut $i$ obavezan. Izraz $\bigwedge_i(a_i\vee\neg v_i)$, u kome su $v_i$ nezavisni međusobno i od atributa, ima vrednost
+
+$$T_v(x)=\sum_{K\subseteq\{1,\dots,n\}}\ \prod_{i\in K}v_i\prod_{i\notin K}(1-v_i)\ T_K(x).$$
+
+Za $v_i=1$ dobija se $T(x)$, a za $v_i=0$ atribut $i$ ne utiče. Za $T=\Pi$ je $T_v=\prod_i(1-v_i+v_ix_i)$. $T_v$ je konveksna kombinacija vrednosti $T_K$, pa je iz $[T(x),1]$, monoton po $x$ i ne traži nov uslov: dopustivost operatora $T$ ne zavisi od težina.
+
+### 5.3 Merenja na podacima
+
+`experiments/wine` i `experiments/skupovi` porede parametar iz $\rho_S$ sa proizvodom i sa učestalošću preseka na delu za obuku. `experiments/parovi` poredi jednu srednju korelaciju sa zasebnom korelacijom za svaki par, za preseke 2 do 5 atributa, na četiri mala i tri veća skupa. Pragovi, marginale i parametri računaju se samo na delu za obuku.
+
+Podele 70/30 malih skupova se preklapaju, pa se tumače opisno. Veći skupovi (Diamonds, Housing, WineQuality) podeljeni su na 10 delova bez zajedničkih redova, a svaki deo ima svoju obuku i svoju proveru. Zato je za njih u `zbirno.csv` dat i 95 % interval srednje razlike (Studentova raspodela, 10 delova).
 
 **Učenje parametra.** Najmanja greška na obuci traži se na unapred zadatoj konačnoj mreži od najviše 2050 tačaka. Rezultat je tačan minimum na toj mreži, a ne dokaz minimuma na celom intervalu. `optimizer_convergence.py` proverava osetljivost na gustinu mreže.
 
@@ -225,6 +273,8 @@ Za $\rho_S<0$ ovaj model je dopustiv samo za dva atributa (odeljak 3.9).
 | $\lambda=1-\rho_S$, $\mu=-\rho_S$ | dokaz, odeljak 5 | `tests/test_dopuna.py` |
 | Odstupanja familija od LHC | numerički, slučajan uzorak | `poredjenje.py`, `poredjenje_n.py` |
 | Granica uz grešku 0,05 | numerički, lokalna pretraga (gornja ocena) | `luk_min/prag_greska.py` |
-| Greške na skupovima podataka | izmereno, 40 podela | `experiments/` |
+| Blok-model: nenegativni atomi, zadate korelacije, uslov za $n=3$ | dokaz, odeljak 5.1 | `tests/test_blokovi.py` |
+| Težine atributa i granica greške $N(x)$ | dokaz, odeljak 5.2 | `tests/test_blokovi.py` |
+| Greške na skupovima podataka | izmereno, 40 podela ili 10 odvojenih delova | `experiments/` |
 
-**Šta je poznato od ranije.** Granica za Švajcer-Sklara je granica Klejtonove kopule $\theta\ge-1/(n-1)$, a kriterijum $n$-monotonosti je iz rada McNeil i Nešlehová (2009). Za granice Franka i Hamahera za fiksno $n$ prioritet u literaturi još nije potvrđen.
+**Šta je poznato od ranije.** Granica za Švajcer-Sklara je granica Klejtonove kopule $\theta\ge-1/(n-1)$, a kriterijum $n$-monotonosti je iz rada McNeil i Nešlehová (2009). Za granice Franka i Hamahera za fiksno $n$ prioritet u literaturi još nije potvrđen. Mešavine komonotonih i kontramonotonih vektora i Gausova kopula su poznate konstrukcije. Ovde se koriste kao generalizovani proizvod u IBA.

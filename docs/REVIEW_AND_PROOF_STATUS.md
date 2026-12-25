@@ -18,6 +18,7 @@ Tvrdnje i dokazi su u [MATHEMATICAL_SCOPE.md](MATHEMATICAL_SCOPE.md). Ovde je sa
 | `python -m experiments.wine.cena_podele 40` | greška kada parametar mora biti dopustiv za $n=2,3,6$ | `cena_podele.csv` |
 | `python -m experiments.wine.podele 40` | Wine, parovi i trojke, 40 podela | `podele.csv` |
 | `python -m experiments.skupovi.run 40` | četiri skupa podataka, 40 podela | `zbirno.csv`, `po_podeli.csv` |
+| `python -m experiments.parovi.preuzmi`, zatim `python -m experiments.parovi.run` | jedna srednja ili zasebna korelacija za svaki par, 2 do 5 atributa, sedam skupova | `parovi/zbirno.csv`, `po_delu.csv` |
 
 Testovi: `python -m pytest -q`.
 
@@ -27,9 +28,9 @@ Testovi: `python -m pytest -q`.
 - Kvantili 25, 50 i 75 %, marginalne učestalosti, Spirmanov koeficijent i parametri računaju se samo na delu za obuku.
 - Greška je MAE prema učestalosti preseka na delu za proveru, u procentnim poenima.
 - Podele istog skupa se preklapaju. Srednje vrednosti i udeo podela u kojima je model bolji prikazuju se opisno, bez testa značajnosti.
+- Tri veća skupa (Diamonds, Housing, WineQuality) podeljena su na 10 delova bez zajedničkih redova, posle uklanjanja istih redova.
 
 ## Otvoreno
 
-- Jedan parametar za sve parove atributa i jednake težine. Različita zavisnost po parovima nije obuhvaćena.
 - Granica uz dozvoljenu grešku 0,05 dobijena je lokalnom pretragom i predstavlja gornju ocenu.
 - Prioritet granica za Franka i Hamahera u literaturi nije potvrđen.
