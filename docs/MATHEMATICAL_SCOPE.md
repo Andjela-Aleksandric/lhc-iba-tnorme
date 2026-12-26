@@ -263,6 +263,17 @@ Podele 70/30 malih skupova se preklapaju, pa se tumače opisno. Veći skupovi (D
 
 **Učenje parametra.** Najmanja greška na obuci traži se na unapred zadatoj konačnoj mreži od najviše 2050 tačaka. Rezultat je tačan minimum na toj mreži, a ne dokaz minimuma na celom intervalu. `optimizer_convergence.py` proverava osetljivost na gustinu mreže.
 
+### 5.4 Mnogo atributa i odluka
+
+Broj podela u blok-modelu brzo raste, pa se za više atributa koristi Gausova kopula sa $r_{ij}=2\sin(\pi\rho_{ij}/6)$. Ona je $n$-kopula za svaku pozitivno semidefinitnu matricu $(r_{ij})$, pa su svi atomi nenegativni za svako $n$, i tada tačno postiže sve zadate koeficijente. Ako uslov važi za sve atribute, važi i za svaki podskup. U `experiments/odluka` uslov je ispunjen u svim slučajevima, za najviše 30 atributa (`matrica.csv`). Kopula se računa na 16384 Sobolove tačke, pa su vrednosti numeričke.
+
+**Preseci (`preseci.csv`).** Za 5 do 20 atributa Gausova kopula ima manju srednju grešku od proizvoda i od svih modela sa jednom srednjom korelacijom. Na skupu Loans za 10 atributa MAE je 1,32 prema 2,03 procentna poena za proizvod. Za 15 i 20 atributa preseci su retki, pa je relativna greška svih modela na tom skupu velika (35 i 59 % za Gausovu kopulu).
+
+**Odluka (`odluka.csv`).** Ocena grupe je udeo članova za koje važi (svi obavezni) i (bar jedan poželjan) atribut.
+
+- Pogrešno prihvaćenih ili odbijenih grupa ima manje nego sa proizvodom u svih šest slučajeva: Diamonds 2,5 prema 12,3 % i 9,3 prema 22,7 %, Housing 8,4 prema 22,8 % i 10,2 prema 19,0 %, Loans 41,8 prema 43,5 % i 37,5 prema 41,8 % (isti, pa mešoviti smer atributa).
+- Izbor najbolje grupe bolji je samo kada su smerovi atributa mešoviti, na skupovima Diamonds (55 prema 48 %) i Housing (59 prema 53 %). Za isti smer i na skupu Loans razlike nema ili je mala. Kada model svim grupama menja ocenu na sličan način, redosled ostaje isti.
+
 ## 6. Šta je dokazano, šta je izračunato
 
 | Tvrdnja | Status | Provera u kodu |
@@ -275,6 +286,8 @@ Podele 70/30 malih skupova se preklapaju, pa se tumače opisno. Veći skupovi (D
 | Granica uz grešku 0,05 | numerički, lokalna pretraga (gornja ocena) | `luk_min/prag_greska.py` |
 | Blok-model: nenegativni atomi, zadate korelacije, uslov za $n=3$ | dokaz, odeljak 5.1 | `tests/test_blokovi.py` |
 | Težine atributa i granica greške $N(x)$ | dokaz, odeljak 5.2 | `tests/test_blokovi.py` |
+| Granice, nezavisan račun | svedoci u intervalnoj aritmetici, polinomi u celim brojevima | `experiments/atomi/sertifikat.py` |
+| Preseci do 20 atributa i provera odluke | izmereno, odeljak 5.4 | `experiments/odluka/` |
 | Greške na skupovima podataka | izmereno, 40 podela ili 10 odvojenih delova | `experiments/` |
 
-**Šta je poznato od ranije.** Granica za Švajcer-Sklara je granica Klejtonove kopule $\theta\ge-1/(n-1)$, a kriterijum $n$-monotonosti je iz rada McNeil i Nešlehová (2009). Za granice Franka i Hamahera za fiksno $n$ prioritet u literaturi još nije potvrđen. Mešavine komonotonih i kontramonotonih vektora i Gausova kopula su poznate konstrukcije. Ovde se koriste kao generalizovani proizvod u IBA.
+**Šta je poznato od ranije.** Granica za Švajcer-Sklara je granica Klejtonove kopule $\theta\ge-1/(n-1)$, a kriterijum $n$-monotonosti je iz rada McNeil i Nešlehová (2009). Granice Franka i Hamahera za fiksno $n$ nisu nađene u pregledanoj literaturi, što nije potvrda prioriteta. Mešavine komonotonih i kontramonotonih vektora i Gausova kopula su poznate konstrukcije. Ovde se koriste kao generalizovani proizvod u IBA.

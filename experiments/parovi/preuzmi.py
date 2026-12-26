@@ -1,6 +1,7 @@
-"""Preuzima tri veca javna skupa podataka u experiments/parovi/podaci/.
+"""Preuzima cetiri veca javna skupa podataka u experiments/parovi/podaci/.
 
-Diamonds (seaborn-data), California Housing (handson-ml2) i Wine Quality (Cortez i saradnici, UCI).
+Diamonds (seaborn-data), California Housing (handson-ml2), Wine Quality (Cortez i saradnici, UCI)
+i Loans (Lending Club, paket openintro iz zbirke Rdatasets).
 Pokretanje iz korena repozitorijuma:  python -m experiments.parovi.preuzmi
 """
 from pathlib import Path
@@ -11,6 +12,7 @@ IZVORI = {
     "diamonds.csv": G + "mwaskom/seaborn-data/master/diamonds.csv",
     "housing.csv": G + "ageron/handson-ml2/master/datasets/housing/housing.csv",
     "winequality-red.csv": G + "zygmuntz/wine-quality/master/winequality/winequality-red.csv",
+    "loans.csv": G + "vincentarelbundock/Rdatasets/master/csv/openintro/loans_full_schema.csv",
     "winequality-white.csv": G + "zygmuntz/wine-quality/master/winequality/winequality-white.csv",
 }
 
