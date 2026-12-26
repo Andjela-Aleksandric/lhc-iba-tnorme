@@ -19,6 +19,12 @@ Tvrdnje i dokazi su u [MATHEMATICAL_SCOPE.md](MATHEMATICAL_SCOPE.md). Ovde je sa
 | `python -m experiments.wine.podele 40` | Wine, parovi i trojke, 40 podela | `podele.csv` |
 | `python -m experiments.skupovi.run 40` | četiri skupa podataka, 40 podela | `zbirno.csv`, `po_podeli.csv` |
 | `python -m experiments.parovi.preuzmi`, zatim `python -m experiments.parovi.run` | jedna srednja ili zasebna korelacija za svaki par, 2 do 5 atributa, sedam skupova | `parovi/zbirno.csv`, `po_delu.csv` |
+| `python -m experiments.atomi.sertifikat` | intervalna i celobrojna provera granica, nezavisna od formula iz dokaza | `sertifikat_svedoci.csv`, `sertifikat_koreni.csv` |
+| `python -m experiments.odluka.preseci` | preseci 2 do 20 atributa na tri skupa | `odluka/preseci.csv`, `preseci_po_delu.csv` |
+| `python -m experiments.odluka.odluka` | izbor i prihvatanje grupa prema izrazu sa 7 ili 10 atributa | `odluka/odluka.csv`, `odluka_po_podeli.csv` |
+| `python -m experiments.odluka.matrica` | da li Gausova kopula tačno postiže zadate korelacije | `odluka/matrica.csv` |
+
+Skripte iz `experiments/odluka` traže podatke koje preuzima `python -m experiments.parovi.preuzmi`.
 
 Testovi: `python -m pytest -q`.
 
@@ -29,8 +35,12 @@ Testovi: `python -m pytest -q`.
 - Greška je MAE prema učestalosti preseka na delu za proveru, u procentnim poenima.
 - Podele istog skupa se preklapaju. Srednje vrednosti i udeo podela u kojima je model bolji prikazuju se opisno, bez testa značajnosti.
 - Tri veća skupa (Diamonds, Housing, WineQuality) podeljena su na 10 delova bez zajedničkih redova, posle uklanjanja istih redova.
+- Preseci do 20 atributa: Loans i WineQuality 10 odvojenih delova, Breast Cancer 20 podela koje se preklapaju. Nivo kvantila (50, 75 ili 90 %) bira se slučajno za svaki atribut, da preseci ne bi bili prazni.
+- Provera odluke: 20 podela 50/50 unutar grupa, koje se preklapaju, i 30 slučajnih izraza za svaki smer atributa. Izrazi su isti u svim podelama. Prihvata se grupa čija je ocena bar jednaka ukupnom udelu na delu za obuku.
 
 ## Otvoreno
 
 - Granica uz dozvoljenu grešku 0,05 dobijena je lokalnom pretragom i predstavlja gornju ocenu.
-- Prioritet granica za Franka i Hamahera u literaturi nije potvrđen.
+- Granice za Franka i Hamahera za fiksno $n$ nisu nađene u pregledanoj literaturi (pretraga po naslovima i sažecima, decembar 2026). To nije potvrda prioriteta.
+- Dokaze još nije pregledao drugi matematičar. `sertifikat.py` proverava račun, a ne zaključivanje u dokazima.
+- Provera odluke koristi javne podatke i slučajno zadate izraze, a ne ocene stručnjaka.

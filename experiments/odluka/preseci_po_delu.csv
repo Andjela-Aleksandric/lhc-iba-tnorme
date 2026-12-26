@@ -1,0 +1,1321 @@
+skup,deo,n,model,mae,relativna_%,srednji_presek_%
+Loans,0,2,Frank,2.50305,4.36322,57.3671
+Loans,0,2,Gaus,2.50231,4.36192,57.3671
+Loans,0,2,SS,2.62664,4.57865,57.3671
+Loans,0,2,linearni,2.96501,5.16849,57.3671
+Loans,0,2,proizvod,3.37673,5.88618,57.3671
+Loans,0,2,ucestalost,2.41969,4.21791,57.3671
+Loans,0,3,Frank,3.09428,7.64478,40.4758
+Loans,0,3,Gaus,2.75908,6.81664,40.4758
+Loans,0,3,SS,3.12563,7.72223,40.4758
+Loans,0,3,linearni,3.65808,9.03771,40.4758
+Loans,0,3,proizvod,4.12725,10.1968,40.4758
+Loans,0,3,ucestalost,2.62515,6.48575,40.4758
+Loans,0,5,Frank,3.14616,13.1168,23.9858
+Loans,0,5,Gaus,2.83535,11.821,23.9858
+Loans,0,5,SS,3.10377,12.94,23.9858
+Loans,0,5,linearni,3.30331,13.7719,23.9858
+Loans,0,5,proizvod,3.65027,15.2185,23.9858
+Loans,0,5,ucestalost,2.73635,11.4082,23.9858
+Loans,0,10,Frank,1.50157,24.7606,6.06438
+Loans,0,10,Gaus,1.36101,22.4427,6.06438
+Loans,0,10,SS,1.47798,24.3715,6.06438
+Loans,0,10,linearni,1.62518,26.7988,6.06438
+Loans,0,10,proizvod,1.75517,28.9423,6.06438
+Loans,0,10,ucestalost,1.65956,27.3656,6.06438
+Loans,0,15,Frank,0.690063,39.9475,1.72742
+Loans,0,15,Gaus,0.739309,42.7983,1.72742
+Loans,0,15,SS,0.674413,39.0416,1.72742
+Loans,0,15,linearni,1.08054,62.552,1.72742
+Loans,0,15,proizvod,0.774368,44.8279,1.72742
+Loans,0,15,ucestalost,1.05031,60.802,1.72742
+Loans,0,20,Frank,0.319869,64.0809,0.499164
+Loans,0,20,Gaus,0.410204,82.1783,0.499164
+Loans,0,20,SS,0.31486,63.0775,0.499164
+Loans,0,20,linearni,0.871984,174.689,0.499164
+Loans,0,20,proizvod,0.336858,67.4844,0.499164
+Loans,0,20,ucestalost,0.808888,162.049,0.499164
+Loans,1,2,Frank,3.70974,6.1712,60.1137
+Loans,1,2,Gaus,3.67677,6.11635,60.1137
+Loans,1,2,SS,3.75475,6.24607,60.1137
+Loans,1,2,linearni,3.46945,5.77147,60.1137
+Loans,1,2,proizvod,4.44478,7.39396,60.1137
+Loans,1,2,ucestalost,3.48175,5.79194,60.1137
+Loans,1,3,Frank,3.62402,8.45822,42.8462
+Loans,1,3,Gaus,3.42739,7.99928,42.8462
+Loans,1,3,SS,3.69624,8.62678,42.8462
+Loans,1,3,linearni,3.60947,8.42425,42.8462
+Loans,1,3,proizvod,4.35965,10.1751,42.8462
+Loans,1,3,ucestalost,3.17704,7.41499,42.8462
+Loans,1,5,Frank,3.55449,12.9597,27.4273
+Loans,1,5,Gaus,2.6631,9.70968,27.4273
+Loans,1,5,SS,3.77931,13.7794,27.4273
+Loans,1,5,linearni,3.49445,12.7408,27.4273
+Loans,1,5,proizvod,4.48035,16.3354,27.4273
+Loans,1,5,ucestalost,2.37562,8.66152,27.4273
+Loans,1,10,Frank,2.52269,31.3632,8.04348
+Loans,1,10,Gaus,1.52154,18.9164,8.04348
+Loans,1,10,SS,2.57312,31.9901,8.04348
+Loans,1,10,linearni,2.27785,28.3192,8.04348
+Loans,1,10,proizvod,2.96554,36.8688,8.04348
+Loans,1,10,ucestalost,1.36719,16.9974,8.04348
+Loans,1,15,Frank,1.6253,55.6184,2.92224
+Loans,1,15,Gaus,0.954849,32.6752,2.92224
+Loans,1,15,SS,1.55434,53.19,2.92224
+Loans,1,15,linearni,1.29766,44.4065,2.92224
+Loans,1,15,proizvod,1.79845,61.5436,2.92224
+Loans,1,15,ucestalost,0.910872,31.1703,2.92224
+Loans,1,20,Frank,0.971723,77.1701,1.2592
+Loans,1,20,Gaus,0.595115,47.2615,1.2592
+Loans,1,20,SS,0.931209,73.9526,1.2592
+Loans,1,20,linearni,0.702938,55.8243,1.2592
+Loans,1,20,proizvod,1.01976,80.9851,1.2592
+Loans,1,20,ucestalost,0.546398,43.3926,1.2592
+Loans,2,2,Frank,2.74494,4.70647,58.3227
+Loans,2,2,Gaus,2.75461,4.72305,58.3227
+Loans,2,2,SS,2.95361,5.06425,58.3227
+Loans,2,2,linearni,3.09487,5.30646,58.3227
+Loans,2,2,proizvod,3.91662,6.71543,58.3227
+Loans,2,2,ucestalost,2.74952,4.71433,58.3227
+Loans,2,3,Frank,3.2576,7.81766,41.6697
+Loans,2,3,Gaus,2.72002,6.52757,41.6697
+Loans,2,3,SS,3.33293,7.99845,41.6697
+Loans,2,3,linearni,3.50296,8.4065,41.6697
+Loans,2,3,proizvod,4.16751,10.0013,41.6697
+Loans,2,3,ucestalost,2.87924,6.90966,41.6697
+Loans,2,5,Frank,3.18383,12.4415,25.5903
+Loans,2,5,Gaus,2.42536,9.47763,25.5903
+Loans,2,5,SS,3.23846,12.655,25.5903
+Loans,2,5,linearni,3.22429,12.5997,25.5903
+Loans,2,5,proizvod,3.81536,14.9094,25.5903
+Loans,2,5,ucestalost,2.56005,10.004,25.5903
+Loans,2,10,Frank,1.59781,24.0012,6.65719
+Loans,2,10,Gaus,1.14007,17.1254,6.65719
+Loans,2,10,SS,1.58603,23.8243,6.65719
+Loans,2,10,linearni,1.59771,23.9998,6.65719
+Loans,2,10,proizvod,1.88292,28.284,6.65719
+Loans,2,10,ucestalost,1.35285,20.3216,6.65719
+Loans,2,15,Frank,0.934873,41.2586,2.26589
+Loans,2,15,Gaus,0.606933,26.7857,2.26589
+Loans,2,15,SS,0.874299,38.5853,2.26589
+Loans,2,15,linearni,0.93637,41.3247,2.26589
+Loans,2,15,proizvod,1.10768,48.885,2.26589
+Loans,2,15,ucestalost,0.731785,32.2957,2.26589
+Loans,2,20,Frank,0.595653,63.4374,0.938963
+Loans,2,20,Gaus,0.316344,33.6907,0.938963
+Loans,2,20,SS,0.541926,57.7153,0.938963
+Loans,2,20,linearni,0.660101,70.3011,0.938963
+Loans,2,20,proizvod,0.662483,70.5548,0.938963
+Loans,2,20,ucestalost,0.44115,46.9827,0.938963
+Loans,3,2,Frank,3.17242,5.56296,57.0276
+Loans,3,2,Gaus,3.17827,5.57321,57.0276
+Loans,3,2,SS,3.26417,5.72385,57.0276
+Loans,3,2,linearni,3.67647,6.44683,57.0276
+Loans,3,2,proizvod,4.00938,7.03059,57.0276
+Loans,3,2,ucestalost,3.15652,5.53508,57.0276
+Loans,3,3,Frank,4.18002,10.4455,40.0176
+Loans,3,3,Gaus,3.90756,9.76461,40.0176
+Loans,3,3,SS,4.1753,10.4337,40.0176
+Loans,3,3,linearni,4.71298,11.7773,40.0176
+Loans,3,3,proizvod,4.99198,12.4745,40.0176
+Loans,3,3,ucestalost,3.74323,9.35396,40.0176
+Loans,3,5,Frank,3.72713,15.7642,23.643
+Loans,3,5,Gaus,3.44585,14.5745,23.643
+Loans,3,5,SS,3.59867,15.2209,23.643
+Loans,3,5,linearni,3.92009,16.5804,23.643
+Loans,3,5,proizvod,4.06436,17.1906,23.643
+Loans,3,5,ucestalost,3.39022,14.3392,23.643
+Loans,3,10,Frank,1.67842,30.323,5.53512
+Loans,3,10,Gaus,1.83484,33.149,5.53512
+Loans,3,10,SS,1.63477,29.5344,5.53512
+Loans,3,10,linearni,1.95175,35.2613,5.53512
+Loans,3,10,proizvod,1.75715,31.7455,5.53512
+Loans,3,10,ucestalost,1.81958,32.8734,5.53512
+Loans,3,15,Frank,0.635406,39.294,1.61706
+Loans,3,15,Gaus,0.861611,53.2827,1.61706
+Loans,3,15,SS,0.639495,39.5468,1.61706
+Loans,3,15,linearni,1.18886,73.5199,1.61706
+Loans,3,15,proizvod,0.680631,42.0907,1.61706
+Loans,3,15,ucestalost,0.934191,57.771,1.61706
+Loans,3,20,Frank,0.293359,64.6147,0.454013
+Loans,3,20,Gaus,0.472271,104.021,0.454013
+Loans,3,20,SS,0.295591,65.1063,0.454013
+Loans,3,20,linearni,1.0153,223.627,0.454013
+Loans,3,20,proizvod,0.304844,67.1443,0.454013
+Loans,3,20,ucestalost,0.573958,126.419,0.454013
+Loans,4,2,Frank,2.24532,3.78184,59.3712
+Loans,4,2,Gaus,2.25886,3.80464,59.3712
+Loans,4,2,SS,2.26829,3.82052,59.3712
+Loans,4,2,linearni,2.64393,4.45322,59.3712
+Loans,4,2,proizvod,3.1042,5.22846,59.3712
+Loans,4,2,ucestalost,2.34173,3.94421,59.3712
+Loans,4,3,Frank,3.12744,7.41382,42.1839
+Loans,4,3,Gaus,2.68139,6.35641,42.1839
+Loans,4,3,SS,3.25007,7.70453,42.1839
+Loans,4,3,linearni,3.40321,8.06755,42.1839
+Loans,4,3,proizvod,4.34086,10.2903,42.1839
+Loans,4,3,ucestalost,2.79739,6.6314,42.1839
+Loans,4,5,Frank,2.8821,11.1748,25.791
+Loans,4,5,Gaus,2.12678,8.2462,25.791
+Loans,4,5,SS,2.92887,11.3562,25.791
+Loans,4,5,linearni,2.93497,11.3798,25.791
+Loans,4,5,proizvod,3.62977,14.0738,25.791
+Loans,4,5,ucestalost,2.2499,8.7236,25.791
+Loans,4,10,Frank,1.75174,26.2674,6.6689
+Loans,4,10,Gaus,1.27637,19.1391,6.6689
+Loans,4,10,SS,1.73759,26.0552,6.6689
+Loans,4,10,linearni,1.81208,27.1721,6.6689
+Loans,4,10,proizvod,1.9688,29.5222,6.6689
+Loans,4,10,ucestalost,1.36737,20.5036,6.6689
+Loans,4,15,Frank,0.79142,38.0289,2.0811
+Loans,4,15,Gaus,0.684322,32.8827,2.0811
+Loans,4,15,SS,0.753876,36.2248,2.0811
+Loans,4,15,linearni,1.13217,54.4023,2.0811
+Loans,4,15,proizvod,0.935213,44.9383,2.0811
+Loans,4,15,ucestalost,0.806936,38.7744,2.0811
+Loans,4,20,Frank,0.484094,57.2677,0.845318
+Loans,4,20,Gaus,0.351772,41.6142,0.845318
+Loans,4,20,SS,0.422846,50.0221,0.845318
+Loans,4,20,linearni,0.791741,93.6619,0.845318
+Loans,4,20,proizvod,0.560462,66.3019,0.845318
+Loans,4,20,ucestalost,0.409835,48.483,0.845318
+Loans,5,2,Frank,1.81565,3.10217,58.5284
+Loans,5,2,Gaus,1.81077,3.09383,58.5284
+Loans,5,2,SS,1.99214,3.40371,58.5284
+Loans,5,2,linearni,2.12556,3.63167,58.5284
+Loans,5,2,proizvod,3.12404,5.33765,58.5284
+Loans,5,2,ucestalost,1.83149,3.12923,58.5284
+Loans,5,3,Frank,2.77576,6.68037,41.551
+Loans,5,3,Gaus,2.24242,5.3968,41.551
+Loans,5,3,SS,2.84471,6.8463,41.551
+Loans,5,3,linearni,3.06493,7.37631,41.551
+Loans,5,3,proizvod,4.09345,9.85164,41.551
+Loans,5,3,ucestalost,2.23567,5.38054,41.551
+Loans,5,5,Frank,2.78266,10.7666,25.8453
+Loans,5,5,Gaus,1.86375,7.21115,25.8453
+Loans,5,5,SS,2.89952,11.2187,25.8453
+Loans,5,5,linearni,2.75245,10.6497,25.8453
+Loans,5,5,proizvod,3.65437,14.1394,25.8453
+Loans,5,5,ucestalost,1.76063,6.81219,25.8453
+Loans,5,10,Frank,1.78077,27.6239,6.44649
+Loans,5,10,Gaus,1.14398,17.7459,6.44649
+Loans,5,10,SS,1.77558,27.5434,6.44649
+Loans,5,10,linearni,1.69968,26.366,6.44649
+Loans,5,10,proizvod,2.07567,32.1985,6.44649
+Loans,5,10,ucestalost,1.12351,17.4283,6.44649
+Loans,5,15,Frank,0.795086,45.1316,1.76171
+Loans,5,15,Gaus,0.617709,35.0631,1.76171
+Loans,5,15,SS,0.786292,44.6324,1.76171
+Loans,5,15,linearni,1.01766,57.7657,1.76171
+Loans,5,15,proizvod,0.86229,48.9463,1.76171
+Loans,5,15,ucestalost,0.639449,36.2972,1.76171
+Loans,5,20,Frank,0.342257,64.7689,0.528428
+Loans,5,20,Gaus,0.296771,56.161,0.528428
+Loans,5,20,SS,0.330479,62.5401,0.528428
+Loans,5,20,linearni,0.683272,129.303,0.528428
+Loans,5,20,proizvod,0.364109,68.9042,0.528428
+Loans,5,20,ucestalost,0.342284,64.774,0.528428
+Loans,6,2,Frank,1.64612,2.81682,58.439
+Loans,6,2,Gaus,1.63528,2.79827,58.439
+Loans,6,2,SS,1.72656,2.95447,58.439
+Loans,6,2,linearni,2.07004,3.54223,58.439
+Loans,6,2,proizvod,2.62718,4.49559,58.439
+Loans,6,2,ucestalost,1.48046,2.53335,58.439
+Loans,6,3,Frank,2.02214,4.91111,41.1747
+Loans,6,3,Gaus,1.83622,4.45958,41.1747
+Loans,6,3,SS,2.101,5.10264,41.1747
+Loans,6,3,linearni,2.52231,6.12586,41.1747
+Loans,6,3,proizvod,3.38615,8.22385,41.1747
+Loans,6,3,ucestalost,1.81621,4.41097,41.1747
+Loans,6,5,Frank,2.65585,10.5036,25.2851
+Loans,6,5,Gaus,1.98786,7.86179,25.2851
+Loans,6,5,SS,2.66295,10.5317,25.2851
+Loans,6,5,linearni,2.74973,10.8749,25.2851
+Loans,6,5,proizvod,3.38273,13.3783,25.2851
+Loans,6,5,ucestalost,1.88419,7.45179,25.2851
+Loans,6,10,Frank,1.56772,24.4841,6.40301
+Loans,6,10,Gaus,1.03798,16.2109,6.40301
+Loans,6,10,SS,1.57253,24.5592,6.40301
+Loans,6,10,linearni,1.69713,26.5052,6.40301
+Loans,6,10,proizvod,1.79433,28.0232,6.40301
+Loans,6,10,ucestalost,1.0626,16.5953,6.40301
+Loans,6,15,Frank,0.791623,39.3999,2.0092
+Loans,6,15,Gaus,0.554051,27.5757,2.0092
+Loans,6,15,SS,0.757199,37.6867,2.0092
+Loans,6,15,linearni,1.07988,53.7467,2.0092
+Loans,6,15,proizvod,0.938359,46.7032,2.0092
+Loans,6,15,ucestalost,0.624466,31.0804,2.0092
+Loans,6,20,Frank,0.478413,63.5758,0.752508
+Loans,6,20,Gaus,0.327471,43.5172,0.752508
+Loans,6,20,SS,0.44527,59.1714,0.752508
+Loans,6,20,linearni,0.801331,106.488,0.752508
+Loans,6,20,proizvod,0.528159,70.1865,0.752508
+Loans,6,20,ucestalost,0.403377,53.6043,0.752508
+Loans,7,2,Frank,2.5741,4.36523,58.9682
+Loans,7,2,Gaus,2.54595,4.31749,58.9682
+Loans,7,2,SS,2.58351,4.3812,58.9682
+Loans,7,2,linearni,2.77236,4.70144,58.9682
+Loans,7,2,proizvod,3.3628,5.70273,58.9682
+Loans,7,2,ucestalost,2.50215,4.24322,58.9682
+Loans,7,3,Frank,2.85776,6.76928,42.2166
+Loans,7,3,Gaus,2.43761,5.77407,42.2166
+Loans,7,3,SS,2.91843,6.91301,42.2166
+Loans,7,3,linearni,3.04126,7.20395,42.2166
+Loans,7,3,proizvod,3.95711,9.37337,42.2166
+Loans,7,3,ucestalost,2.34515,5.55505,42.2166
+Loans,7,5,Frank,3.3288,12.6896,26.2324
+Loans,7,5,Gaus,2.50105,9.5342,26.2324
+Loans,7,5,SS,3.39311,12.9348,26.2324
+Loans,7,5,linearni,3.34703,12.7591,26.2324
+Loans,7,5,proizvod,4.17189,15.9035,26.2324
+Loans,7,5,ucestalost,2.34483,8.93868,26.2324
+Loans,7,10,Frank,2.07951,29.8141,6.97492
+Loans,7,10,Gaus,1.2415,17.7995,6.97492
+Loans,7,10,SS,2.08513,29.8947,6.97492
+Loans,7,10,linearni,2.03832,29.2236,6.97492
+Loans,7,10,proizvod,2.31221,33.1504,6.97492
+Loans,7,10,ucestalost,1.30398,18.6953,6.97492
+Loans,7,15,Frank,1.06898,46.6264,2.29264
+Loans,7,15,Gaus,0.617954,26.9538,2.29264
+Loans,7,15,SS,1.03653,45.2112,2.29264
+Loans,7,15,linearni,0.974306,42.4971,2.29264
+Loans,7,15,proizvod,1.166,50.8584,2.29264
+Loans,7,15,ucestalost,0.762907,33.2763,2.29264
+Loans,7,20,Frank,0.598218,71.5469,0.83612
+Loans,7,20,Gaus,0.382706,45.7717,0.83612
+Loans,7,20,SS,0.581969,69.6035,0.83612
+Loans,7,20,linearni,0.551942,66.0122,0.83612
+Loans,7,20,proizvod,0.620945,74.265,0.83612
+Loans,7,20,ucestalost,0.427582,51.1388,0.83612
+Loans,8,2,Frank,2.83178,4.84584,58.4373
+Loans,8,2,Gaus,2.85411,4.88406,58.4373
+Loans,8,2,SS,2.95076,5.04944,58.4373
+Loans,8,2,linearni,3.21342,5.49892,58.4373
+Loans,8,2,proizvod,3.8111,6.5217,58.4373
+Loans,8,2,ucestalost,2.68255,4.59048,58.4373
+Loans,8,3,Frank,3.18832,7.58506,42.0343
+Loans,8,3,Gaus,2.90062,6.90061,42.0343
+Loans,8,3,SS,3.22029,7.66111,42.0343
+Loans,8,3,linearni,3.41802,8.1315,42.0343
+Loans,8,3,proizvod,4.18679,9.96041,42.0343
+Loans,8,3,ucestalost,2.6662,6.34291,42.0343
+Loans,8,5,Frank,3.16594,12.2239,25.8997
+Loans,8,5,Gaus,2.77835,10.7274,25.8997
+Loans,8,5,SS,3.23803,12.5022,25.8997
+Loans,8,5,linearni,3.21995,12.4324,25.8997
+Loans,8,5,proizvod,3.70009,14.2862,25.8997
+Loans,8,5,ucestalost,2.57672,9.94885,25.8997
+Loans,8,10,Frank,1.7525,27.2596,6.42893
+Loans,8,10,Gaus,1.30723,20.3336,6.42893
+Loans,8,10,SS,1.71985,26.7517,6.42893
+Loans,8,10,linearni,1.81368,28.2113,6.42893
+Loans,8,10,proizvod,1.95837,30.4619,6.42893
+Loans,8,10,ucestalost,1.45053,22.5625,6.42893
+Loans,8,15,Frank,0.823863,43.7346,1.88378
+Loans,8,15,Gaus,0.69105,36.6843,1.88378
+Loans,8,15,SS,0.808023,42.8937,1.88378
+Loans,8,15,linearni,1.10502,58.6597,1.88378
+Loans,8,15,proizvod,0.901465,47.8541,1.88378
+Loans,8,15,ucestalost,0.845689,44.8932,1.88378
+Loans,8,20,Frank,0.317744,62.6067,0.507525
+Loans,8,20,Gaus,0.407939,80.378,0.507525
+Loans,8,20,SS,0.31073,61.2246,0.507525
+Loans,8,20,linearni,0.784107,154.496,0.507525
+Loans,8,20,proizvod,0.339541,66.9013,0.507525
+Loans,8,20,ucestalost,0.470811,92.7661,0.507525
+Loans,9,2,Frank,2.53506,4.38509,57.811
+Loans,9,2,Gaus,2.53115,4.37832,57.811
+Loans,9,2,SS,2.68887,4.65113,57.811
+Loans,9,2,linearni,2.75007,4.75701,57.811
+Loans,9,2,proizvod,3.63637,6.2901,57.811
+Loans,9,2,ucestalost,2.43667,4.21488,57.811
+Loans,9,3,Frank,3.50977,8.62266,40.704
+Loans,9,3,Gaus,2.95266,7.25398,40.704
+Loans,9,3,SS,3.57124,8.77369,40.704
+Loans,9,3,linearni,3.84856,9.45498,40.704
+Loans,9,3,proizvod,4.44289,10.9151,40.704
+Loans,9,3,ucestalost,2.7737,6.81431,40.704
+Loans,9,5,Frank,3.04543,12.0699,25.2316
+Loans,9,5,Gaus,2.32311,9.20713,25.2316
+Loans,9,5,SS,3.11388,12.3412,25.2316
+Loans,9,5,linearni,3.10941,12.3235,25.2316
+Loans,9,5,proizvod,3.96206,15.7028,25.2316
+Loans,9,5,ucestalost,2.20601,8.74306,25.2316
+Loans,9,10,Frank,1.64668,28.9452,5.68896
+Loans,9,10,Gaus,1.2923,22.7158,5.68896
+Loans,9,10,SS,1.62596,28.5809,5.68896
+Loans,9,10,linearni,1.87674,32.9892,5.68896
+Loans,9,10,proizvod,1.78388,31.3569,5.68896
+Loans,9,10,ucestalost,1.34136,23.5783,5.68896
+Loans,9,15,Frank,0.604887,38.036,1.5903
+Loans,9,15,Gaus,0.56363,35.4417,1.5903
+Loans,9,15,SS,0.598858,37.6569,1.5903
+Loans,9,15,linearni,1.13983,71.6738,1.5903
+Loans,9,15,proizvod,0.698422,43.9176,1.5903
+Loans,9,15,ucestalost,0.659624,41.4779,1.5903
+Loans,9,20,Frank,0.328355,63.6488,0.515886
+Loans,9,20,Gaus,0.303549,58.8402,0.515886
+Loans,9,20,SS,0.315501,61.1571,0.515886
+Loans,9,20,linearni,0.95562,185.238,0.515886
+Loans,9,20,proizvod,0.358438,69.4801,0.515886
+Loans,9,20,ucestalost,0.37058,71.8336,0.515886
+Breast Cancer,0,2,Frank,2.02806,3.62798,55.9006
+Breast Cancer,0,2,Gaus,1.95011,3.48854,55.9006
+Breast Cancer,0,2,SS,2.1946,3.92589,55.9006
+Breast Cancer,0,2,linearni,2.16621,3.87512,55.9006
+Breast Cancer,0,2,proizvod,4.40563,7.88119,55.9006
+Breast Cancer,0,2,ucestalost,2.21439,3.9613,55.9006
+Breast Cancer,0,3,Frank,2.68014,6.10787,43.8801
+Breast Cancer,0,3,Gaus,2.1087,4.80559,43.8801
+Breast Cancer,0,3,SS,3.00297,6.84359,43.8801
+Breast Cancer,0,3,linearni,2.99889,6.83427,43.8801
+Breast Cancer,0,3,proizvod,7.604,17.329,43.8801
+Breast Cancer,0,3,ucestalost,2.42931,5.53625,43.8801
+Breast Cancer,0,5,Frank,3.33113,10.5898,31.4561
+Breast Cancer,0,5,Gaus,2.0387,6.48109,31.4561
+Breast Cancer,0,5,SS,4.23008,13.4475,31.4561
+Breast Cancer,0,5,linearni,3.82114,12.1475,31.4561
+Breast Cancer,0,5,proizvod,11.7193,37.2559,31.4561
+Breast Cancer,0,5,ucestalost,2.24781,7.14587,31.4561
+Breast Cancer,0,10,Frank,3.64643,22.9158,15.9123
+Breast Cancer,0,10,Gaus,2.26903,14.2596,15.9123
+Breast Cancer,0,10,SS,3.80452,23.9093,15.9123
+Breast Cancer,0,10,linearni,6.37583,40.0686,15.9123
+Breast Cancer,0,10,proizvod,12.3791,77.7959,15.9123
+Breast Cancer,0,10,ucestalost,2.47183,15.5341,15.9123
+Breast Cancer,0,15,Frank,3.24986,33.4825,9.70614
+Breast Cancer,0,15,Gaus,2.15423,22.1946,9.70614
+Breast Cancer,0,15,SS,2.77919,28.6333,9.70614
+Breast Cancer,0,15,linearni,9.69178,99.8521,9.70614
+Breast Cancer,0,15,proizvod,9.06698,93.4149,9.70614
+Breast Cancer,0,15,ucestalost,1.99338,20.5373,9.70614
+Breast Cancer,0,20,Frank,2.91531,45.6414,6.38743
+Breast Cancer,0,20,Gaus,2.07644,32.5083,6.38743
+Breast Cancer,0,20,SS,2.21876,34.7364,6.38743
+Breast Cancer,0,20,linearni,12.5075,195.814,6.38743
+Breast Cancer,0,20,proizvod,6.26867,98.1408,6.38743
+Breast Cancer,0,20,ucestalost,2.00871,31.4479,6.38743
+Breast Cancer,1,2,Frank,2.91059,5.03871,57.7646
+Breast Cancer,1,2,Gaus,2.84556,4.92613,57.7646
+Breast Cancer,1,2,SS,3.23684,5.60351,57.7646
+Breast Cancer,1,2,linearni,3.06279,5.30219,57.7646
+Breast Cancer,1,2,proizvod,5.83288,10.0977,57.7646
+Breast Cancer,1,2,ucestalost,2.82942,4.89818,57.7646
+Breast Cancer,1,3,Frank,3.29541,7.14305,46.1345
+Breast Cancer,1,3,Gaus,2.86169,6.20293,46.1345
+Breast Cancer,1,3,SS,4.06928,8.82046,46.1345
+Breast Cancer,1,3,linearni,3.34192,7.24386,46.1345
+Breast Cancer,1,3,proizvod,9.79289,21.2268,46.1345
+Breast Cancer,1,3,ucestalost,2.69554,5.84278,46.1345
+Breast Cancer,1,5,Frank,4.23406,12.6049,33.5906
+Breast Cancer,1,5,Gaus,2.35612,7.01421,33.5906
+Breast Cancer,1,5,SS,5.2513,15.6332,33.5906
+Breast Cancer,1,5,linearni,3.99932,11.9061,33.5906
+Breast Cancer,1,5,proizvod,13.8206,41.1443,33.5906
+Breast Cancer,1,5,ucestalost,2.31778,6.90009,33.5906
+Breast Cancer,1,10,Frank,5.06394,26.9866,18.7646
+Breast Cancer,1,10,Gaus,2.07797,11.0739,18.7646
+Breast Cancer,1,10,SS,4.83413,25.762,18.7646
+Breast Cancer,1,10,linearni,4.96737,26.472,18.7646
+Breast Cancer,1,10,proizvod,15.236,81.1951,18.7646
+Breast Cancer,1,10,ucestalost,1.89991,10.125,18.7646
+Breast Cancer,1,15,Frank,4.94395,40.7282,12.1389
+Breast Cancer,1,15,Gaus,1.53967,12.6838,12.1389
+Breast Cancer,1,15,SS,3.5016,28.8461,12.1389
+Breast Cancer,1,15,linearni,7.89627,65.0494,12.1389
+Breast Cancer,1,15,proizvod,11.5008,94.7435,12.1389
+Breast Cancer,1,15,ucestalost,1.39236,11.4703,12.1389
+Breast Cancer,1,20,Frank,4.85018,55.8599,8.68275
+Breast Cancer,1,20,Gaus,1.22945,14.1597,8.68275
+Breast Cancer,1,20,SS,2.68756,30.9528,8.68275
+Breast Cancer,1,20,linearni,10.6406,122.549,8.68275
+Breast Cancer,1,20,proizvod,8.56423,98.635,8.68275
+Breast Cancer,1,20,ucestalost,1.18619,13.6615,8.68275
+Breast Cancer,2,2,Frank,2.69623,4.70644,57.288
+Breast Cancer,2,2,Gaus,2.62185,4.57661,57.288
+Breast Cancer,2,2,SS,3.13747,5.47667,57.288
+Breast Cancer,2,2,linearni,2.71778,4.74407,57.288
+Breast Cancer,2,2,proizvod,6.03242,10.53,57.288
+Breast Cancer,2,2,ucestalost,2.53464,4.42439,57.288
+Breast Cancer,2,3,Frank,3.11377,6.77595,45.9532
+Breast Cancer,2,3,Gaus,2.83852,6.17698,45.9532
+Breast Cancer,2,3,SS,3.81484,8.30157,45.9532
+Breast Cancer,2,3,linearni,3.25663,7.08684,45.9532
+Breast Cancer,2,3,proizvod,9.60236,20.896,45.9532
+Breast Cancer,2,3,ucestalost,2.75569,5.99673,45.9532
+Breast Cancer,2,5,Frank,3.975,12.0236,33.0599
+Breast Cancer,2,5,Gaus,2.36891,7.16549,33.0599
+Breast Cancer,2,5,SS,5.0737,15.347,33.0599
+Breast Cancer,2,5,linearni,4.19243,12.6813,33.0599
+Breast Cancer,2,5,proizvod,13.2913,40.2035,33.0599
+Breast Cancer,2,5,ucestalost,2.34413,7.09055,33.0599
+Breast Cancer,2,10,Frank,4.29984,24.5152,17.5395
+Breast Cancer,2,10,Gaus,2.02525,11.5468,17.5395
+Breast Cancer,2,10,SS,4.31636,24.6094,17.5395
+Breast Cancer,2,10,linearni,5.79372,33.0325,17.5395
+Breast Cancer,2,10,proizvod,14.0111,79.8832,17.5395
+Breast Cancer,2,10,ucestalost,2.1126,12.0448,17.5395
+Breast Cancer,2,15,Frank,4.05772,36.6885,11.0599
+Breast Cancer,2,15,Gaus,1.72377,15.5857,11.0599
+Breast Cancer,2,15,SS,3.19164,28.8576,11.0599
+Breast Cancer,2,15,linearni,8.94715,80.8969,11.0599
+Breast Cancer,2,15,proizvod,10.422,94.2316,11.0599
+Breast Cancer,2,15,ucestalost,1.71068,15.4673,11.0599
+Breast Cancer,2,20,Frank,3.71863,49.5721,7.50146
+Breast Cancer,2,20,Gaus,1.55064,20.6711,7.50146
+Breast Cancer,2,20,SS,2.39125,31.8771,7.50146
+Breast Cancer,2,20,linearni,11.8379,157.808,7.50146
+Breast Cancer,2,20,proizvod,7.38292,98.4198,7.50146
+Breast Cancer,2,20,ucestalost,1.47147,19.6157,7.50146
+Breast Cancer,3,2,Frank,2.34167,4.21678,55.5322
+Breast Cancer,3,2,Gaus,2.32055,4.17874,55.5322
+Breast Cancer,3,2,SS,2.26686,4.08207,55.5322
+Breast Cancer,3,2,linearni,2.57048,4.62882,55.5322
+Breast Cancer,3,2,proizvod,4.1446,7.46342,55.5322
+Breast Cancer,3,2,ucestalost,2.34971,4.23126,55.5322
+Breast Cancer,3,3,Frank,2.50196,5.65415,44.25
+Breast Cancer,3,3,Gaus,2.20686,4.98726,44.25
+Breast Cancer,3,3,SS,2.78272,6.28864,44.25
+Breast Cancer,3,3,linearni,2.7519,6.21897,44.25
+Breast Cancer,3,3,proizvod,7.83913,17.7156,44.25
+Breast Cancer,3,3,ucestalost,2.19317,4.95632,44.25
+Breast Cancer,3,5,Frank,4.01586,12.1801,32.9708
+Breast Cancer,3,5,Gaus,2.25439,6.83753,32.9708
+Breast Cancer,3,5,SS,5.11132,15.5026,32.9708
+Breast Cancer,3,5,linearni,3.90466,11.8428,32.9708
+Breast Cancer,3,5,proizvod,13.2006,40.0373,32.9708
+Breast Cancer,3,5,ucestalost,2.03858,6.18299,32.9708
+Breast Cancer,3,10,Frank,5.08018,27.9981,18.1447
+Breast Cancer,3,10,Gaus,2.05113,11.3043,18.1447
+Breast Cancer,3,10,SS,4.87469,26.8656,18.1447
+Breast Cancer,3,10,linearni,5.0649,27.9139,18.1447
+Breast Cancer,3,10,proizvod,14.6141,80.5418,18.1447
+Breast Cancer,3,10,ucestalost,1.59703,8.8016,18.1447
+Breast Cancer,3,15,Frank,5.07833,43.474,11.6813
+Breast Cancer,3,15,Gaus,1.7991,15.4015,11.6813
+Breast Cancer,3,15,SS,3.67531,31.4632,11.6813
+Breast Cancer,3,15,linearni,7.65101,65.498,11.6813
+Breast Cancer,3,15,proizvod,11.0429,94.5352,11.6813
+Breast Cancer,3,15,ucestalost,1.54519,13.2279,11.6813
+Breast Cancer,3,20,Frank,4.93252,59.0866,8.34795
+Breast Cancer,3,20,Gaus,1.60824,19.2651,8.34795
+Breast Cancer,3,20,SS,2.95758,35.4288,8.34795
+Breast Cancer,3,20,linearni,10.2422,122.691,8.34795
+Breast Cancer,3,20,proizvod,8.22937,98.5795,8.34795
+Breast Cancer,3,20,ucestalost,1.33555,15.9985,8.34795
+Breast Cancer,4,2,Frank,3.8901,6.4794,60.038
+Breast Cancer,4,2,Gaus,3.86898,6.44422,60.038
+Breast Cancer,4,2,SS,4.52055,7.52948,60.038
+Breast Cancer,4,2,linearni,3.52897,5.8779,60.038
+Breast Cancer,4,2,proizvod,7.57949,12.6245,60.038
+Breast Cancer,4,2,ucestalost,3.59171,5.9824,60.038
+Breast Cancer,4,3,Frank,4.46054,9.21114,48.4254
+Breast Cancer,4,3,Gaus,4.11318,8.49384,48.4254
+Breast Cancer,4,3,SS,5.68248,11.7345,48.4254
+Breast Cancer,4,3,linearni,4.12943,8.5274,48.4254
+Breast Cancer,4,3,proizvod,11.9205,24.6163,48.4254
+Breast Cancer,4,3,ucestalost,3.64145,7.5197,48.4254
+Breast Cancer,4,5,Frank,7.06602,19.1019,36.9912
+Breast Cancer,4,5,Gaus,5.0058,13.5324,36.9912
+Breast Cancer,4,5,SS,8.38879,22.6778,36.9912
+Breast Cancer,4,5,linearni,6.02496,16.2875,36.9912
+Breast Cancer,4,5,proizvod,17.2003,46.4982,36.9912
+Breast Cancer,4,5,ucestalost,4.48122,12.1143,36.9912
+Breast Cancer,4,10,Frank,8.06678,37.0936,21.7471
+Breast Cancer,4,10,Gaus,4.69642,21.5956,21.7471
+Breast Cancer,4,10,SS,7.7145,35.4737,21.7471
+Breast Cancer,4,10,linearni,4.83881,22.2504,21.7471
+Breast Cancer,4,10,proizvod,18.2132,83.7502,21.7471
+Breast Cancer,4,10,ucestalost,4.26672,19.6198,21.7471
+Breast Cancer,4,15,Frank,7.74155,52.4435,14.7617
+Breast Cancer,4,15,Gaus,3.72714,25.2487,14.7617
+Breast Cancer,4,15,SS,5.958,40.3612,14.7617
+Breast Cancer,4,15,linearni,6.02708,40.8292,14.7617
+Breast Cancer,4,15,proizvod,14.1219,95.6659,14.7617
+Breast Cancer,4,15,ucestalost,3.73425,25.2969,14.7617
+Breast Cancer,4,20,Frank,6.97839,65.6925,10.6228
+Breast Cancer,4,20,Gaus,2.91909,27.4794,10.6228
+Breast Cancer,4,20,SS,4.55837,42.9111,10.6228
+Breast Cancer,4,20,linearni,8.58219,80.7902,10.6228
+Breast Cancer,4,20,proizvod,10.5039,98.8803,10.6228
+Breast Cancer,4,20,ucestalost,2.83905,26.726,10.6228
+Breast Cancer,5,2,Frank,3.46521,6.15557,56.2939
+Breast Cancer,5,2,Gaus,3.55085,6.30771,56.2939
+Breast Cancer,5,2,SS,3.68461,6.54531,56.2939
+Breast Cancer,5,2,linearni,3.80957,6.7673,56.2939
+Breast Cancer,5,2,proizvod,6.07252,10.7872,56.2939
+Breast Cancer,5,2,ucestalost,3.40506,6.04872,56.2939
+Breast Cancer,5,3,Frank,4.08905,9.11193,44.8757
+Breast Cancer,5,3,Gaus,3.90588,8.70377,44.8757
+Breast Cancer,5,3,SS,4.49731,10.0217,44.8757
+Breast Cancer,5,3,linearni,4.25552,9.4829,44.8757
+Breast Cancer,5,3,proizvod,9.06535,20.201,44.8757
+Breast Cancer,5,3,ucestalost,3.73672,8.32683,44.8757
+Breast Cancer,5,5,Frank,4.50787,13.8486,32.5512
+Breast Cancer,5,5,Gaus,2.99852,9.21171,32.5512
+Breast Cancer,5,5,SS,5.24079,16.1001,32.5512
+Breast Cancer,5,5,linearni,4.33788,13.3263,32.5512
+Breast Cancer,5,5,proizvod,12.7851,39.277,32.5512
+Breast Cancer,5,5,ucestalost,3.1496,9.67584,32.5512
+Breast Cancer,5,10,Frank,5.17053,28.3067,18.2661
+Breast Cancer,5,10,Gaus,2.51516,13.7695,18.2661
+Breast Cancer,5,10,SS,4.85666,26.5884,18.2661
+Breast Cancer,5,10,linearni,4.5762,25.053,18.2661
+Breast Cancer,5,10,proizvod,14.7312,80.6477,18.2661
+Breast Cancer,5,10,ucestalost,2.73077,14.9499,18.2661
+Breast Cancer,5,15,Frank,5.51962,45.5309,12.1228
+Breast Cancer,5,15,Gaus,1.93631,15.9724,12.1228
+Breast Cancer,5,15,SS,3.88395,32.0383,12.1228
+Breast Cancer,5,15,linearni,7.11314,58.6757,12.1228
+Breast Cancer,5,15,proizvod,11.4832,94.7236,12.1228
+Breast Cancer,5,15,ucestalost,2.17971,17.9802,12.1228
+Breast Cancer,5,20,Frank,5.01522,59.5247,8.42544
+Breast Cancer,5,20,Gaus,1.46585,17.3979,8.42544
+Breast Cancer,5,20,SS,2.8926,34.3318,8.42544
+Breast Cancer,5,20,linearni,9.97115,118.346,8.42544
+Breast Cancer,5,20,proizvod,8.30648,98.5881,8.42544
+Breast Cancer,5,20,ucestalost,1.87655,22.2725,8.42544
+Breast Cancer,6,2,Frank,2.70561,4.70314,57.5278
+Breast Cancer,6,2,Gaus,2.73184,4.74874,57.5278
+Breast Cancer,6,2,SS,2.98063,5.1812,57.5278
+Breast Cancer,6,2,linearni,2.8904,5.02435,57.5278
+Breast Cancer,6,2,proizvod,5.5013,9.56285,57.5278
+Breast Cancer,6,2,ucestalost,2.60342,4.52549,57.5278
+Breast Cancer,6,3,Frank,2.93904,6.42414,45.75
+Breast Cancer,6,3,Gaus,2.64593,5.78346,45.75
+Breast Cancer,6,3,SS,3.62212,7.9172,45.75
+Breast Cancer,6,3,linearni,3.13574,6.85408,45.75
+Breast Cancer,6,3,proizvod,9.30573,20.3404,45.75
+Breast Cancer,6,3,ucestalost,2.44306,5.34002,45.75
+Breast Cancer,6,5,Frank,4.47252,13.2651,33.7164
+Breast Cancer,6,5,Gaus,2.66159,7.89407,33.7164
+Breast Cancer,6,5,SS,5.55447,16.4741,33.7164
+Breast Cancer,6,5,linearni,4.19366,12.438,33.7164
+Breast Cancer,6,5,proizvod,13.9229,41.2942,33.7164
+Breast Cancer,6,5,ucestalost,2.49708,7.40614,33.7164
+Breast Cancer,6,10,Frank,4.7311,26.1945,18.0614
+Breast Cancer,6,10,Gaus,2.08834,11.5624,18.0614
+Breast Cancer,6,10,SS,4.56323,25.2651,18.0614
+Breast Cancer,6,10,linearni,5.2239,28.923,18.0614
+Breast Cancer,6,10,proizvod,14.5257,80.4241,18.0614
+Breast Cancer,6,10,ucestalost,2.07592,11.4937,18.0614
+Breast Cancer,6,15,Frank,4.72503,40.5714,11.6462
+Breast Cancer,6,15,Gaus,1.56455,13.434,11.6462
+Breast Cancer,6,15,SS,3.38034,29.0253,11.6462
+Breast Cancer,6,15,linearni,8.07103,69.3018,11.6462
+Breast Cancer,6,15,proizvod,11.0065,94.5072,11.6462
+Breast Cancer,6,15,ucestalost,1.75734,15.0894,11.6462
+Breast Cancer,6,20,Frank,4.58335,55.4183,8.27047
+Breast Cancer,6,20,Gaus,1.21,14.6304,8.27047
+Breast Cancer,6,20,SS,2.49536,30.1719,8.27047
+Breast Cancer,6,20,linearni,10.7179,129.592,8.27047
+Breast Cancer,6,20,proizvod,8.15149,98.5614,8.27047
+Breast Cancer,6,20,ucestalost,1.36913,16.5544,8.27047
+Breast Cancer,7,2,Frank,2.23296,3.95225,56.4985
+Breast Cancer,7,2,Gaus,2.32479,4.11477,56.4985
+Breast Cancer,7,2,SS,2.25132,3.98473,56.4985
+Breast Cancer,7,2,linearni,2.71379,4.80329,56.4985
+Breast Cancer,7,2,proizvod,4.70778,8.33257,56.4985
+Breast Cancer,7,2,ucestalost,2.29607,4.06395,56.4985
+Breast Cancer,7,3,Frank,2.87777,6.38466,45.0731
+Breast Cancer,7,3,Gaus,2.37961,5.27946,45.0731
+Breast Cancer,7,3,SS,3.36386,7.46313,45.0731
+Breast Cancer,7,3,linearni,3.15817,7.00676,45.0731
+Breast Cancer,7,3,proizvod,8.75194,19.4172,45.0731
+Breast Cancer,7,3,ucestalost,2.38271,5.28632,45.0731
+Breast Cancer,7,5,Frank,3.96091,12.0385,32.902
+Breast Cancer,7,5,Gaus,2.46853,7.50266,32.902
+Breast Cancer,7,5,SS,4.9171,14.9447,32.902
+Breast Cancer,7,5,linearni,3.81569,11.5971,32.902
+Breast Cancer,7,5,proizvod,13.1042,39.8278,32.902
+Breast Cancer,7,5,ucestalost,2.41511,7.34029,32.902
+Breast Cancer,7,10,Frank,4.80531,26.6767,18.0132
+Breast Cancer,7,10,Gaus,2.22951,12.3771,18.0132
+Breast Cancer,7,10,SS,4.59968,25.5351,18.0132
+Breast Cancer,7,10,linearni,5.162,28.6568,18.0132
+Breast Cancer,7,10,proizvod,14.4759,80.363,18.0132
+Breast Cancer,7,10,ucestalost,1.96451,10.906,18.0132
+Breast Cancer,7,15,Frank,4.71778,40.6777,11.598
+Breast Cancer,7,15,Gaus,2.10928,18.1866,11.598
+Breast Cancer,7,15,SS,3.431,29.5828,11.598
+Breast Cancer,7,15,linearni,8.20294,70.7275,11.598
+Breast Cancer,7,15,proizvod,10.9577,94.4793,11.598
+Breast Cancer,7,15,ucestalost,1.71337,14.773,11.598
+Breast Cancer,7,20,Frank,4.56404,55.6967,8.19444
+Breast Cancer,7,20,Gaus,1.79672,21.9261,8.19444
+Breast Cancer,7,20,SS,2.69247,32.8573,8.19444
+Breast Cancer,7,20,linearni,10.6889,130.441,8.19444
+Breast Cancer,7,20,proizvod,8.07533,98.5463,8.19444
+Breast Cancer,7,20,ucestalost,1.50563,18.3738,8.19444
+Breast Cancer,8,2,Frank,2.95664,5.05586,58.4795
+Breast Cancer,8,2,Gaus,2.9641,5.06861,58.4795
+Breast Cancer,8,2,SS,3.50836,5.9993,58.4795
+Breast Cancer,8,2,linearni,2.87776,4.92097,58.4795
+Breast Cancer,8,2,proizvod,6.50697,11.1269,58.4795
+Breast Cancer,8,2,ucestalost,2.6084,4.46036,58.4795
+Breast Cancer,8,3,Frank,3.87882,8.28064,46.8421
+Breast Cancer,8,3,Gaus,3.53971,7.55669,46.8421
+Breast Cancer,8,3,SS,4.77836,10.201,46.8421
+Breast Cancer,8,3,linearni,3.69824,7.89512,46.8421
+Breast Cancer,8,3,proizvod,10.5837,22.5945,46.8421
+Breast Cancer,8,3,ucestalost,3.25906,6.95755,46.8421
+Breast Cancer,8,5,Frank,5.55033,15.7646,35.2076
+Breast Cancer,8,5,Gaus,3.60574,10.2414,35.2076
+Breast Cancer,8,5,SS,6.72186,19.0921,35.2076
+Breast Cancer,8,5,linearni,4.86084,13.8062,35.2076
+Breast Cancer,8,5,proizvod,15.4234,43.807,35.2076
+Breast Cancer,8,5,ucestalost,3.22287,9.15389,35.2076
+Breast Cancer,8,10,Frank,6.64936,32.5637,20.4196
+Breast Cancer,8,10,Gaus,3.2368,15.8515,20.4196
+Breast Cancer,8,10,SS,6.304,30.8723,20.4196
+Breast Cancer,8,10,linearni,4.49477,22.012,20.4196
+Breast Cancer,8,10,proizvod,16.8884,82.7069,20.4196
+Breast Cancer,8,10,ucestalost,2.95399,14.4665,20.4196
+Breast Cancer,8,15,Frank,6.82479,48.9069,13.9547
+Breast Cancer,8,15,Gaus,2.72011,19.4925,13.9547
+Breast Cancer,8,15,SS,5.04604,36.1602,13.9547
+Breast Cancer,8,15,linearni,6.38234,45.7362,13.9547
+Breast Cancer,8,15,proizvod,13.3158,95.4218,13.9547
+Breast Cancer,8,15,ucestalost,2.88077,20.6438,13.9547
+Breast Cancer,8,20,Frank,7.01904,65.1163,10.7792
+Breast Cancer,8,20,Gaus,2.73993,25.4186,10.7792
+Breast Cancer,8,20,SS,4.50347,41.7791,10.7792
+Breast Cancer,8,20,linearni,8.56485,79.4569,10.7792
+Breast Cancer,8,20,proizvod,10.6605,98.8981,10.7792
+Breast Cancer,8,20,ucestalost,3.15794,29.2965,10.7792
+Breast Cancer,9,2,Frank,3.08398,5.5497,55.5702
+Breast Cancer,9,2,Gaus,3.12491,5.62336,55.5702
+Breast Cancer,9,2,SS,2.96225,5.33065,55.5702
+Breast Cancer,9,2,linearni,3.61938,6.51317,55.5702
+Breast Cancer,9,2,proizvod,4.36318,7.85166,55.5702
+Breast Cancer,9,2,ucestalost,3.35983,6.04611,55.5702
+Breast Cancer,9,3,Frank,3.04646,6.84598,44.5
+Breast Cancer,9,3,Gaus,2.70598,6.08085,44.5
+Breast Cancer,9,3,SS,3.46614,7.78909,44.5
+Breast Cancer,9,3,linearni,3.34468,7.51612,44.5
+Breast Cancer,9,3,proizvod,8.13147,18.273,44.5
+Breast Cancer,9,3,ucestalost,2.85346,6.41227,44.5
+Breast Cancer,9,5,Frank,4.34978,13.1584,33.057
+Breast Cancer,9,5,Gaus,2.86347,8.66223,33.057
+Breast Cancer,9,5,SS,5.46895,16.544,33.057
+Breast Cancer,9,5,linearni,4.29552,12.9943,33.057
+Breast Cancer,9,5,proizvod,13.3193,40.2919,33.057
+Breast Cancer,9,5,ucestalost,2.59351,7.84557,33.057
+Breast Cancer,9,10,Frank,5.21716,28.6422,18.2149
+Breast Cancer,9,10,Gaus,2.43185,13.3509,18.2149
+Breast Cancer,9,10,SS,5.01119,27.5114,18.2149
+Breast Cancer,9,10,linearni,5.38022,29.5374,18.2149
+Breast Cancer,9,10,proizvod,14.6861,80.6269,18.2149
+Breast Cancer,9,10,ucestalost,2.1527,11.8184,18.2149
+Breast Cancer,9,15,Frank,5.03843,43.0516,11.7032
+Breast Cancer,9,15,Gaus,1.8941,16.1845,11.7032
+Breast Cancer,9,15,SS,3.61328,30.8742,11.7032
+Breast Cancer,9,15,linearni,7.82979,66.9029,11.7032
+Breast Cancer,9,15,proizvod,11.0651,94.5477,11.7032
+Breast Cancer,9,15,ucestalost,1.71626,14.6649,11.7032
+Breast Cancer,9,20,Frank,4.97716,58.8993,8.45029
+Breast Cancer,9,20,Gaus,1.64145,19.4247,8.45029
+Breast Cancer,9,20,SS,3.02341,35.7788,8.45029
+Breast Cancer,9,20,linearni,10.2696,121.529,8.45029
+Breast Cancer,9,20,proizvod,8.33175,98.5972,8.45029
+Breast Cancer,9,20,ucestalost,1.47719,17.481,8.45029
+Breast Cancer,10,2,Frank,2.50227,4.32746,57.8231
+Breast Cancer,10,2,Gaus,2.44283,4.22466,57.8231
+Breast Cancer,10,2,SS,2.88195,4.98408,57.8231
+Breast Cancer,10,2,linearni,2.5329,4.38043,57.8231
+Breast Cancer,10,2,proizvod,5.70242,9.86184,57.8231
+Breast Cancer,10,2,ucestalost,2.38232,4.12002,57.8231
+Breast Cancer,10,3,Frank,3.29075,7.07754,46.4956
+Breast Cancer,10,3,Gaus,2.81156,6.04694,46.4956
+Breast Cancer,10,3,SS,4.14634,8.91771,46.4956
+Breast Cancer,10,3,linearni,3.02484,6.50564,46.4956
+Breast Cancer,10,3,proizvod,10.0348,21.5822,46.4956
+Breast Cancer,10,3,ucestalost,2.49162,5.35883,46.4956
+Breast Cancer,10,5,Frank,4.89076,14.2656,34.2836
+Breast Cancer,10,5,Gaus,3.01698,8.80006,34.2836
+Breast Cancer,10,5,SS,6.05145,17.6511,34.2836
+Breast Cancer,10,5,linearni,4.64648,13.553,34.2836
+Breast Cancer,10,5,proizvod,14.4898,42.2644,34.2836
+Breast Cancer,10,5,ucestalost,2.78464,8.12235,34.2836
+Breast Cancer,10,10,Frank,5.32116,28.3619,18.7617
+Breast Cancer,10,10,Gaus,2.36686,12.6154,18.7617
+Breast Cancer,10,10,SS,5.17694,27.5931,18.7617
+Breast Cancer,10,10,linearni,5.35644,28.5499,18.7617
+Breast Cancer,10,10,proizvod,15.2229,81.1383,18.7617
+Breast Cancer,10,10,ucestalost,1.9914,10.6142,18.7617
+Breast Cancer,10,15,Frank,4.86389,41.0374,11.8523
+Breast Cancer,10,15,Gaus,1.51557,12.7871,11.8523
+Breast Cancer,10,15,SS,3.58318,30.2318,11.8523
+Breast Cancer,10,15,linearni,8.08468,68.2117,11.8523
+Breast Cancer,10,15,proizvod,11.2121,94.5983,11.8523
+Breast Cancer,10,15,ucestalost,1.45102,12.2425,11.8523
+Breast Cancer,10,20,Frank,4.53414,55.0275,8.23977
+Breast Cancer,10,20,Gaus,1.40487,17.0499,8.23977
+Breast Cancer,10,20,SS,2.74282,33.2876,8.23977
+Breast Cancer,10,20,linearni,10.8722,131.948,8.23977
+Breast Cancer,10,20,proizvod,8.12072,98.5552,8.23977
+Breast Cancer,10,20,ucestalost,1.44812,17.5748,8.23977
+Breast Cancer,11,2,Frank,2.87453,4.95396,58.0249
+Breast Cancer,11,2,Gaus,2.82118,4.86202,58.0249
+Breast Cancer,11,2,SS,3.18731,5.49301,58.0249
+Breast Cancer,11,2,linearni,2.79547,4.81771,58.0249
+Breast Cancer,11,2,proizvod,5.98426,10.3133,58.0249
+Breast Cancer,11,2,ucestalost,2.83667,4.88871,58.0249
+Breast Cancer,11,3,Frank,3.99209,8.65754,46.1111
+Breast Cancer,11,3,Gaus,3.62195,7.85482,46.1111
+Breast Cancer,11,3,SS,4.74725,10.2952,46.1111
+Breast Cancer,11,3,linearni,3.89313,8.44294,46.1111
+Breast Cancer,11,3,proizvod,9.88659,21.4408,46.1111
+Breast Cancer,11,3,ucestalost,3.39871,7.3707,46.1111
+Breast Cancer,11,5,Frank,4.50019,13.3518,33.7047
+Breast Cancer,11,5,Gaus,2.93999,8.72279,33.7047
+Breast Cancer,11,5,SS,5.52455,16.3911,33.7047
+Breast Cancer,11,5,linearni,4.28333,12.7084,33.7047
+Breast Cancer,11,5,proizvod,13.9216,41.3048,33.7047
+Breast Cancer,11,5,ucestalost,2.8338,8.40773,33.7047
+Breast Cancer,11,10,Frank,4.73802,26.4275,17.9284
+Breast Cancer,11,10,Gaus,2.26562,12.6371,17.9284
+Breast Cancer,11,10,SS,4.6124,25.7268,17.9284
+Breast Cancer,11,10,linearni,5.34848,29.8325,17.9284
+Breast Cancer,11,10,proizvod,14.3943,80.2879,17.9284
+Breast Cancer,11,10,ucestalost,2.50204,13.9558,17.9284
+Breast Cancer,11,15,Frank,4.02131,36.9304,10.8889
+Breast Cancer,11,15,Gaus,1.84248,16.9207,10.8889
+Breast Cancer,11,15,SS,2.89422,26.5795,10.8889
+Breast Cancer,11,15,linearni,8.74897,80.3477,10.8889
+Breast Cancer,11,15,proizvod,10.2494,94.127,10.8889
+Breast Cancer,11,15,ucestalost,2.2499,20.6624,10.8889
+Breast Cancer,11,20,Frank,3.75106,50.5661,7.41813
+Breast Cancer,11,20,Gaus,1.58837,21.412,7.41813
+Breast Cancer,11,20,SS,2.29696,30.9641,7.41813
+Breast Cancer,11,20,linearni,11.6213,156.661,7.41813
+Breast Cancer,11,20,proizvod,7.29917,98.3964,7.41813
+Breast Cancer,11,20,ucestalost,1.93822,26.1281,7.41813
+Breast Cancer,12,2,Frank,2.3113,4.00641,57.6901
+Breast Cancer,12,2,Gaus,2.21747,3.84377,57.6901
+Breast Cancer,12,2,SS,2.71028,4.698,57.6901
+Breast Cancer,12,2,linearni,2.50868,4.34855,57.6901
+Breast Cancer,12,2,proizvod,5.61883,9.73968,57.6901
+Breast Cancer,12,2,ucestalost,2.05206,3.55705,57.6901
+Breast Cancer,12,3,Frank,3.17555,6.88826,46.1009
+Breast Cancer,12,3,Gaus,2.52005,5.46638,46.1009
+Breast Cancer,12,3,SS,3.84447,8.33925,46.1009
+Breast Cancer,12,3,linearni,3.1752,6.8875,46.1009
+Breast Cancer,12,3,proizvod,9.60127,20.8267,46.1009
+Breast Cancer,12,3,ucestalost,2.28413,4.95464,46.1009
+Breast Cancer,12,5,Frank,4.12461,12.2839,33.5775
+Breast Cancer,12,5,Gaus,2.36685,7.04892,33.5775
+Breast Cancer,12,5,SS,5.23149,15.5803,33.5775
+Breast Cancer,12,5,linearni,4.06275,12.0996,33.5775
+Breast Cancer,12,5,proizvod,13.8076,41.1216,33.5775
+Breast Cancer,12,5,ucestalost,2.25141,6.70511,33.5775
+Breast Cancer,12,10,Frank,4.88813,26.4767,18.462
+Breast Cancer,12,10,Gaus,2.16397,11.7212,18.462
+Breast Cancer,12,10,SS,4.72554,25.5961,18.462
+Breast Cancer,12,10,linearni,5.17765,28.0449,18.462
+Breast Cancer,12,10,proizvod,14.9314,80.8764,18.462
+Breast Cancer,12,10,ucestalost,2.03412,11.0179,18.462
+Breast Cancer,12,15,Frank,5.03458,41.3453,12.1769
+Breast Cancer,12,15,Gaus,1.93951,15.9278,12.1769
+Breast Cancer,12,15,SS,3.72444,30.5861,12.1769
+Breast Cancer,12,15,linearni,8.02085,65.8694,12.1769
+Breast Cancer,12,15,proizvod,11.5382,94.7552,12.1769
+Breast Cancer,12,15,ucestalost,1.75796,14.4368,12.1769
+Breast Cancer,12,20,Frank,5.14609,57.216,8.99415
+Breast Cancer,12,20,Gaus,1.87292,20.8238,8.99415
+Breast Cancer,12,20,SS,3.09552,34.4171,8.99415
+Breast Cancer,12,20,linearni,10.4117,115.761,8.99415
+Breast Cancer,12,20,proizvod,8.87547,98.6805,8.99415
+Breast Cancer,12,20,ucestalost,1.58629,17.6369,8.99415
+Breast Cancer,13,2,Frank,2.70459,4.83985,55.8816
+Breast Cancer,13,2,Gaus,2.63191,4.70981,55.8816
+Breast Cancer,13,2,SS,2.78545,4.98456,55.8816
+Breast Cancer,13,2,linearni,3.02967,5.4216,55.8816
+Breast Cancer,13,2,proizvod,4.96484,8.88457,55.8816
+Breast Cancer,13,2,ucestalost,2.78622,4.98593,55.8816
+Breast Cancer,13,3,Frank,3.70388,8.45161,43.8246
+Breast Cancer,13,3,Gaus,3.35468,7.65479,43.8246
+Breast Cancer,13,3,SS,3.98028,9.0823,43.8246
+Breast Cancer,13,3,linearni,4.04935,9.2399,43.8246
+Breast Cancer,13,3,proizvod,8.28013,18.8938,43.8246
+Breast Cancer,13,3,ucestalost,3.55613,8.11447,43.8246
+Breast Cancer,13,5,Frank,3.51084,11.4823,30.576
+Breast Cancer,13,5,Gaus,3.07917,10.0706,30.576
+Breast Cancer,13,5,SS,4.01241,13.1227,30.576
+Breast Cancer,13,5,linearni,4.48778,14.6775,30.576
+Breast Cancer,13,5,proizvod,10.9377,35.7723,30.576
+Breast Cancer,13,5,ucestalost,3.74053,12.2335,30.576
+Breast Cancer,13,10,Frank,3.03842,20.1306,15.0936
+Breast Cancer,13,10,Gaus,3.04274,20.1592,15.0936
+Breast Cancer,13,10,SS,3.37242,22.3434,15.0936
+Breast Cancer,13,10,linearni,7.40728,49.0758,15.0936
+Breast Cancer,13,10,proizvod,11.5656,76.6259,15.0936
+Breast Cancer,13,10,ucestalost,3.97829,26.3575,15.0936
+Breast Cancer,13,15,Frank,2.65842,29.2812,9.07895
+Breast Cancer,13,15,Gaus,2.87936,31.7147,9.07895
+Breast Cancer,13,15,SS,2.64305,29.1118,9.07895
+Breast Cancer,13,15,linearni,11.1601,122.923,9.07895
+Breast Cancer,13,15,proizvod,8.44021,92.9647,9.07895
+Breast Cancer,13,15,ucestalost,3.42443,37.7184,9.07895
+Breast Cancer,13,20,Frank,2.29739,38.9736,5.89474
+Breast Cancer,13,20,Gaus,2.76844,46.9647,5.89474
+Breast Cancer,13,20,SS,2.41718,41.0058,5.89474
+Breast Cancer,13,20,linearni,13.9217,236.171,5.89474
+Breast Cancer,13,20,proizvod,5.77615,97.9883,5.89474
+Breast Cancer,13,20,ucestalost,3.08284,52.2983,5.89474
+Breast Cancer,14,2,Frank,2.8567,5.2307,54.614
+Breast Cancer,14,2,Gaus,2.99429,5.48264,54.614
+Breast Cancer,14,2,SS,2.57635,4.71738,54.614
+Breast Cancer,14,2,linearni,3.47596,6.3646,54.614
+Breast Cancer,14,2,proizvod,4.0388,7.39517,54.614
+Breast Cancer,14,2,ucestalost,3.22709,5.90889,54.614
+Breast Cancer,14,3,Frank,3.12234,7.21953,43.2485
+Breast Cancer,14,3,Gaus,3.05583,7.06575,43.2485
+Breast Cancer,14,3,SS,3.02451,6.99332,43.2485
+Breast Cancer,14,3,linearni,3.63443,8.40359,43.2485
+Breast Cancer,14,3,proizvod,7.34049,16.9728,43.2485
+Breast Cancer,14,3,ucestalost,3.18229,7.35814,43.2485
+Breast Cancer,14,5,Frank,3.8132,12.0057,31.7617
+Breast Cancer,14,5,Gaus,2.51844,7.92918,31.7617
+Breast Cancer,14,5,SS,4.46511,14.0581,31.7617
+Breast Cancer,14,5,linearni,3.80492,11.9796,31.7617
+Breast Cancer,14,5,proizvod,12.0081,37.807,31.7617
+Breast Cancer,14,5,ucestalost,2.66639,8.39499,31.7617
+Breast Cancer,14,10,Frank,5.14391,28.2787,18.1901
+Breast Cancer,14,10,Gaus,2.29756,12.6309,18.1901
+Breast Cancer,14,10,SS,4.78336,26.2966,18.1901
+Breast Cancer,14,10,linearni,4.49881,24.7323,18.1901
+Breast Cancer,14,10,proizvod,14.6637,80.6138,18.1901
+Breast Cancer,14,10,ucestalost,2.34037,12.8662,18.1901
+Breast Cancer,14,15,Frank,5.48158,45.4638,12.057
+Breast Cancer,14,15,Gaus,1.84287,15.2846,12.057
+Breast Cancer,14,15,SS,3.77712,31.3271,12.057
+Breast Cancer,14,15,linearni,7.01675,58.1964,12.057
+Breast Cancer,14,15,proizvod,11.4193,94.7104,12.057
+Breast Cancer,14,15,ucestalost,2.12451,17.6205,12.057
+Breast Cancer,14,20,Frank,5.54769,62.0036,8.94737
+Breast Cancer,14,20,Gaus,1.5967,17.8454,8.94737
+Breast Cancer,14,20,SS,3.25416,36.37,8.94737
+Breast Cancer,14,20,linearni,9.47134,105.856,8.94737
+Breast Cancer,14,20,proizvod,8.82894,98.6764,8.94737
+Breast Cancer,14,20,ucestalost,1.93865,21.6672,8.94737
+Breast Cancer,15,2,Frank,2.20756,3.87978,56.8991
+Breast Cancer,15,2,Gaus,2.2638,3.97862,56.8991
+Breast Cancer,15,2,SS,2.3787,4.18055,56.8991
+Breast Cancer,15,2,linearni,2.52662,4.44053,56.8991
+Breast Cancer,15,2,proizvod,5.01273,8.80985,56.8991
+Breast Cancer,15,2,ucestalost,2.20052,3.86741,56.8991
+Breast Cancer,15,3,Frank,2.66261,5.81619,45.7792
+Breast Cancer,15,3,Gaus,2.50014,5.4613,45.7792
+Breast Cancer,15,3,SS,3.40656,7.44128,45.7792
+Breast Cancer,15,3,linearni,2.97299,6.49419,45.7792
+Breast Cancer,15,3,proizvod,9.33455,20.3904,45.7792
+Breast Cancer,15,3,ucestalost,2.24326,4.90018,45.7792
+Breast Cancer,15,5,Frank,4.58244,13.4413,34.0921
+Breast Cancer,15,5,Gaus,2.70729,7.9411,34.0921
+Breast Cancer,15,5,SS,5.79649,17.0024,34.0921
+Breast Cancer,15,5,linearni,4.24271,12.4448,34.0921
+Breast Cancer,15,5,proizvod,14.2871,41.9072,34.0921
+Breast Cancer,15,5,ucestalost,2.39635,7.02906,34.0921
+Breast Cancer,15,10,Frank,5.32881,28.3738,18.7807
+Breast Cancer,15,10,Gaus,2.06776,11.01,18.7807
+Breast Cancer,15,10,SS,5.10256,27.1691,18.7807
+Breast Cancer,15,10,linearni,5.08681,27.0853,18.7807
+Breast Cancer,15,10,proizvod,15.2408,81.1515,18.7807
+Breast Cancer,15,10,ucestalost,1.9715,10.4975,18.7807
+Breast Cancer,15,15,Frank,4.89814,41.3825,11.8363
+Breast Cancer,15,15,Gaus,1.32718,11.2129,11.8363
+Breast Cancer,15,15,SS,3.51248,29.6756,11.8363
+Breast Cancer,15,15,linearni,7.95949,67.2467,11.8363
+Breast Cancer,15,15,proizvod,11.1955,94.5868,11.8363
+Breast Cancer,15,15,ucestalost,1.49868,12.6618,11.8363
+Breast Cancer,15,20,Frank,4.56551,55.4378,8.23538
+Breast Cancer,15,20,Gaus,1.08105,13.1269,8.23538
+Breast Cancer,15,20,SS,2.54931,30.9555,8.23538
+Breast Cancer,15,20,linearni,10.761,130.668,8.23538
+Breast Cancer,15,20,proizvod,8.11602,98.5506,8.23538
+Breast Cancer,15,20,ucestalost,1.33211,16.1754,8.23538
+Breast Cancer,16,2,Frank,2.22391,3.91687,56.7778
+Breast Cancer,16,2,Gaus,2.35187,4.14224,56.7778
+Breast Cancer,16,2,SS,2.386,4.20235,56.7778
+Breast Cancer,16,2,linearni,2.5467,4.48538,56.7778
+Breast Cancer,16,2,proizvod,5.13461,9.04334,56.7778
+Breast Cancer,16,2,ucestalost,2.14649,3.7805,56.7778
+Breast Cancer,16,3,Frank,3.2812,7.16378,45.8026
+Breast Cancer,16,3,Gaus,3.01007,6.57183,45.8026
+Breast Cancer,16,3,SS,4.0018,8.73706,45.8026
+Breast Cancer,16,3,linearni,3.35725,7.32982,45.8026
+Breast Cancer,16,3,proizvod,9.49214,20.724,45.8026
+Breast Cancer,16,3,ucestalost,2.7204,5.93941,45.8026
+Breast Cancer,16,5,Frank,4.96664,14.5036,34.2442
+Breast Cancer,16,5,Gaus,3.12245,9.11821,34.2442
+Breast Cancer,16,5,SS,6.07731,17.747,34.2442
+Breast Cancer,16,5,linearni,4.4648,13.0381,34.2442
+Breast Cancer,16,5,proizvod,14.4626,42.2338,34.2442
+Breast Cancer,16,5,ucestalost,2.84803,8.31685,34.2442
+Breast Cancer,16,10,Frank,5.73565,29.8978,19.1842
+Breast Cancer,16,10,Gaus,2.38046,12.4084,19.1842
+Breast Cancer,16,10,SS,5.42532,28.2801,19.1842
+Breast Cancer,16,10,linearni,4.77689,24.9001,19.1842
+Breast Cancer,16,10,proizvod,15.6535,81.5958,19.1842
+Breast Cancer,16,10,ucestalost,2.25182,11.7379,19.1842
+Breast Cancer,16,15,Frank,5.4592,44.0601,12.3904
+Breast Cancer,16,15,Gaus,1.65907,13.39,12.3904
+Breast Cancer,16,15,SS,3.85958,31.1499,12.3904
+Breast Cancer,16,15,linearni,7.40519,59.7658,12.3904
+Breast Cancer,16,15,proizvod,11.7517,94.8455,12.3904
+Breast Cancer,16,15,ucestalost,1.69879,13.7106,12.3904
+Breast Cancer,16,20,Frank,5.5606,60.4394,9.20029
+Breast Cancer,16,20,Gaus,1.54031,16.742,9.20029
+Breast Cancer,16,20,SS,3.24691,35.2914,9.20029
+Breast Cancer,16,20,linearni,9.75127,105.989,9.20029
+Breast Cancer,16,20,proizvod,9.08157,98.7096,9.20029
+Breast Cancer,16,20,ucestalost,1.58814,17.2619,9.20029
+Breast Cancer,17,2,Frank,2.39223,4.15555,57.5673
+Breast Cancer,17,2,Gaus,2.41641,4.19755,57.5673
+Breast Cancer,17,2,SS,2.76645,4.8056,57.5673
+Breast Cancer,17,2,linearni,2.60903,4.53213,57.5673
+Breast Cancer,17,2,proizvod,5.56495,9.66686,57.5673
+Breast Cancer,17,2,ucestalost,2.16208,3.75574,57.5673
+Breast Cancer,17,3,Frank,2.89882,6.2602,46.3056
+Breast Cancer,17,3,Gaus,2.59629,5.60686,46.3056
+Breast Cancer,17,3,SS,3.83989,8.2925,46.3056
+Breast Cancer,17,3,linearni,3.01067,6.50175,46.3056
+Breast Cancer,17,3,proizvod,9.84481,21.2605,46.3056
+Breast Cancer,17,3,ucestalost,2.21605,4.78572,46.3056
+Breast Cancer,17,5,Frank,4.71511,13.7927,34.1857
+Breast Cancer,17,5,Gaus,2.87321,8.40471,34.1857
+Breast Cancer,17,5,SS,5.94895,17.4019,34.1857
+Breast Cancer,17,5,linearni,4.28992,12.5489,34.1857
+Breast Cancer,17,5,proizvod,14.417,42.1726,34.1857
+Breast Cancer,17,5,ucestalost,2.40097,7.02332,34.1857
+Breast Cancer,17,10,Frank,6.43534,32.4998,19.8012
+Breast Cancer,17,10,Gaus,3.2712,16.5202,19.8012
+Breast Cancer,17,10,SS,6.0829,30.7199,19.8012
+Breast Cancer,17,10,linearni,4.55885,23.0231,19.8012
+Breast Cancer,17,10,proizvod,16.2763,82.1986,19.8012
+Breast Cancer,17,10,ucestalost,2.76329,13.9552,19.8012
+Breast Cancer,17,15,Frank,6.38504,48.333,13.2105
+Breast Cancer,17,15,Gaus,2.58802,19.5906,13.2105
+Breast Cancer,17,15,SS,4.64148,35.1347,13.2105
+Breast Cancer,17,15,linearni,6.54656,49.5556,13.2105
+Breast Cancer,17,15,proizvod,12.5733,95.1764,13.2105
+Breast Cancer,17,15,ucestalost,2.44696,18.5228,13.2105
+Breast Cancer,17,20,Frank,6.24134,63.8223,9.77924
+Breast Cancer,17,20,Gaus,2.28187,23.3338,9.77924
+Breast Cancer,17,20,SS,3.86501,39.5226,9.77924
+Breast Cancer,17,20,linearni,9.01723,92.2079,9.77924
+Breast Cancer,17,20,proizvod,9.66091,98.79,9.77924
+Breast Cancer,17,20,ucestalost,2.3057,23.5775,9.77924
+Breast Cancer,18,2,Frank,2.76438,4.77834,57.8523
+Breast Cancer,18,2,Gaus,2.76887,4.7861,57.8523
+Breast Cancer,18,2,SS,3.1446,5.43555,57.8523
+Breast Cancer,18,2,linearni,2.69732,4.66242,57.8523
+Breast Cancer,18,2,proizvod,5.84113,10.0966,57.8523
+Breast Cancer,18,2,ucestalost,2.44789,4.23128,57.8523
+Breast Cancer,18,3,Frank,3.86916,8.31764,46.5175
+Breast Cancer,18,3,Gaus,3.55663,7.64578,46.5175
+Breast Cancer,18,3,SS,4.71605,10.1382,46.5175
+Breast Cancer,18,3,linearni,3.7863,8.1395,46.5175
+Breast Cancer,18,3,proizvod,10.0886,21.6877,46.5175
+Breast Cancer,18,3,ucestalost,3.06471,6.5883,46.5175
+Breast Cancer,18,5,Frank,5.25047,15.2297,34.4751
+Breast Cancer,18,5,Gaus,3.36197,9.75187,34.4751
+Breast Cancer,18,5,SS,6.44586,18.6971,34.4751
+Breast Cancer,18,5,linearni,4.77017,13.8365,34.4751
+Breast Cancer,18,5,proizvod,14.6898,42.6097,34.4751
+Breast Cancer,18,5,ucestalost,2.84054,8.23938,34.4751
+Breast Cancer,18,10,Frank,5.75233,30.4866,18.8684
+Breast Cancer,18,10,Gaus,2.61579,13.8633,18.8684
+Breast Cancer,18,10,SS,5.55084,29.4187,18.8684
+Breast Cancer,18,10,linearni,5.23799,27.7606,18.8684
+Breast Cancer,18,10,proizvod,15.3348,81.2723,18.8684
+Breast Cancer,18,10,ucestalost,2.40521,12.7473,18.8684
+Breast Cancer,18,15,Frank,5.38818,44.7163,12.0497
+Breast Cancer,18,15,Gaus,1.77147,14.7013,12.0497
+Breast Cancer,18,15,SS,3.91539,32.4936,12.0497
+Breast Cancer,18,15,linearni,7.48453,62.1138,12.0497
+Breast Cancer,18,15,proizvod,11.4101,94.6922,12.0497
+Breast Cancer,18,15,ucestalost,1.92765,15.9975,12.0497
+Breast Cancer,18,20,Frank,4.81835,58.2083,8.27778
+Breast Cancer,18,20,Gaus,1.39516,16.8543,8.27778
+Breast Cancer,18,20,SS,2.92791,35.3707,8.27778
+Breast Cancer,18,20,linearni,10.3516,125.053,8.27778
+Breast Cancer,18,20,proizvod,8.1588,98.5626,8.27778
+Breast Cancer,18,20,ucestalost,1.5462,18.6789,8.27778
+Breast Cancer,19,2,Frank,3.27772,5.95349,55.0556
+Breast Cancer,19,2,Gaus,3.3514,6.08731,55.0556
+Breast Cancer,19,2,SS,3.24925,5.90177,55.0556
+Breast Cancer,19,2,linearni,3.82337,6.94456,55.0556
+Breast Cancer,19,2,proizvod,5.32376,9.6698,55.0556
+Breast Cancer,19,2,ucestalost,3.3132,6.01792,55.0556
+Breast Cancer,19,3,Frank,2.97213,6.76067,43.962
+Breast Cancer,19,3,Gaus,2.97451,6.7661,43.962
+Breast Cancer,19,3,SS,3.0166,6.86184,43.962
+Breast Cancer,19,3,linearni,3.50226,7.96658,43.962
+Breast Cancer,19,3,proizvod,7.90934,17.9913,43.962
+Breast Cancer,19,3,ucestalost,2.95758,6.72759,43.962
+Breast Cancer,19,5,Frank,3.3981,10.6869,31.7968
+Breast Cancer,19,5,Gaus,2.25987,7.10723,31.7968
+Breast Cancer,19,5,SS,4.06192,12.7746,31.7968
+Breast Cancer,19,5,linearni,3.76372,11.8368,31.7968
+Breast Cancer,19,5,proizvod,12.0353,37.8508,31.7968
+Breast Cancer,19,5,ucestalost,2.53584,7.97514,31.7968
+Breast Cancer,19,10,Frank,4.50364,25.2893,17.8085
+Breast Cancer,19,10,Gaus,1.85689,10.427,17.8085
+Breast Cancer,19,10,SS,4.31157,24.2108,17.8085
+Breast Cancer,19,10,linearni,5.15856,28.9669,17.8085
+Breast Cancer,19,10,proizvod,14.2771,80.1701,17.8085
+Breast Cancer,19,10,ucestalost,2.10347,11.8116,17.8085
+Breast Cancer,19,15,Frank,4.96171,41.5501,11.9415
+Breast Cancer,19,15,Gaus,1.5277,12.7932,11.9415
+Breast Cancer,19,15,SS,3.61009,30.2314,11.9415
+Breast Cancer,19,15,linearni,7.96728,66.7192,11.9415
+Breast Cancer,19,15,proizvod,11.3025,94.6489,11.9415
+Breast Cancer,19,15,ucestalost,1.83131,15.3356,11.9415
+Breast Cancer,19,20,Frank,4.62982,55.6457,8.32018
+Breast Cancer,19,20,Gaus,1.34821,16.2041,8.32018
+Breast Cancer,19,20,SS,2.69542,32.3962,8.32018
+Breast Cancer,19,20,linearni,10.7578,129.298,8.32018
+Breast Cancer,19,20,proizvod,8.20145,98.5731,8.32018
+Breast Cancer,19,20,ucestalost,1.53158,18.4081,8.32018
+WineQuality,0,2,Frank,3.67767,6.67624,55.0859
+WineQuality,0,2,Gaus,3.65739,6.63943,55.0859
+WineQuality,0,2,SS,3.89807,7.07634,55.0859
+WineQuality,0,2,linearni,4.07183,7.39178,55.0859
+WineQuality,0,2,proizvod,4.90999,8.91333,55.0859
+WineQuality,0,2,ucestalost,3.46534,6.29079,55.0859
+WineQuality,0,3,Frank,3.95921,9.72703,40.7031
+WineQuality,0,3,Gaus,3.48285,8.55672,40.7031
+WineQuality,0,3,SS,4.10056,10.0743,40.7031
+WineQuality,0,3,linearni,3.92107,9.63335,40.7031
+WineQuality,0,3,proizvod,5.23347,12.8577,40.7031
+WineQuality,0,3,ucestalost,3.05141,7.49675,40.7031
+WineQuality,0,5,Frank,3.34031,14.9069,22.4078
+WineQuality,0,5,Gaus,2.55646,11.4088,22.4078
+WineQuality,0,5,SS,3.39165,15.136,22.4078
+WineQuality,0,5,linearni,3.31626,14.7996,22.4078
+WineQuality,0,5,proizvod,3.92008,17.4943,22.4078
+WineQuality,0,5,ucestalost,2.48449,11.0876,22.4078
+WineQuality,0,10,Frank,1.66092,33.2808,4.99062
+WineQuality,0,10,Gaus,1.25854,25.2181,4.99062
+WineQuality,0,10,SS,1.65547,33.1717,4.99062
+WineQuality,0,10,linearni,1.72076,34.4798,4.99062
+WineQuality,0,10,proizvod,1.77397,35.546,4.99062
+WineQuality,0,10,ucestalost,1.47278,29.511,4.99062
+WineQuality,1,2,Frank,3.48191,6.35458,54.7938
+WineQuality,1,2,Gaus,3.47363,6.33947,54.7938
+WineQuality,1,2,SS,3.69443,6.74242,54.7938
+WineQuality,1,2,linearni,3.85532,7.03605,54.7938
+WineQuality,1,2,proizvod,4.7282,8.62908,54.7938
+WineQuality,1,2,ucestalost,3.31569,6.05122,54.7938
+WineQuality,1,3,Frank,4.2127,10.3709,40.6203
+WineQuality,1,3,Gaus,3.92116,9.65319,40.6203
+WineQuality,1,3,SS,4.49169,11.0577,40.6203
+WineQuality,1,3,linearni,3.91977,9.64977,40.6203
+WineQuality,1,3,proizvod,5.50792,13.5595,40.6203
+WineQuality,1,3,ucestalost,3.43604,8.45892,40.6203
+WineQuality,1,5,Frank,3.64018,15.9308,22.85
+WineQuality,1,5,Gaus,3.15963,13.8277,22.85
+WineQuality,1,5,SS,3.84762,16.8386,22.85
+WineQuality,1,5,linearni,3.51527,15.3841,22.85
+WineQuality,1,5,proizvod,4.0255,17.6171,22.85
+WineQuality,1,5,ucestalost,2.90887,12.7303,22.85
+WineQuality,1,10,Frank,2.54548,39.8704,6.38438
+WineQuality,1,10,Gaus,2.07118,32.4413,6.38438
+WineQuality,1,10,SS,2.51779,39.4368,6.38438
+WineQuality,1,10,linearni,2.30551,36.1117,6.38438
+WineQuality,1,10,proizvod,2.75899,43.2148,6.38438
+WineQuality,1,10,ucestalost,2.0961,32.8318,6.38438
+WineQuality,2,2,Frank,3.59517,6.33929,56.7125
+WineQuality,2,2,Gaus,3.55433,6.26728,56.7125
+WineQuality,2,2,SS,3.75466,6.62052,56.7125
+WineQuality,2,2,linearni,3.45663,6.095,56.7125
+WineQuality,2,2,proizvod,4.6536,8.2056,56.7125
+WineQuality,2,2,ucestalost,3.37487,5.95083,56.7125
+WineQuality,2,3,Frank,4.65721,11.1064,41.9328
+WineQuality,2,3,Gaus,4.04641,9.64974,41.9328
+WineQuality,2,3,SS,4.9334,11.765,41.9328
+WineQuality,2,3,linearni,4.49323,10.7153,41.9328
+WineQuality,2,3,proizvod,6.16533,14.7029,41.9328
+WineQuality,2,3,ucestalost,3.36967,8.03589,41.9328
+WineQuality,2,5,Frank,4.85551,19.9854,24.2953
+WineQuality,2,5,Gaus,3.91716,16.1231,24.2953
+WineQuality,2,5,SS,4.98539,20.52,24.2953
+WineQuality,2,5,linearni,4.70375,19.3608,24.2953
+WineQuality,2,5,proizvod,5.65097,23.2595,24.2953
+WineQuality,2,5,ucestalost,3.10543,12.782,24.2953
+WineQuality,2,10,Frank,2.90884,48.0181,6.05781
+WineQuality,2,10,Gaus,2.07205,34.2046,6.05781
+WineQuality,2,10,SS,2.89412,47.7749,6.05781
+WineQuality,2,10,linearni,2.83399,46.7824,6.05781
+WineQuality,2,10,proizvod,3.11682,51.4512,6.05781
+WineQuality,2,10,ucestalost,1.69672,28.0089,6.05781
+WineQuality,3,2,Frank,3.45129,6.44404,53.5578
+WineQuality,3,2,Gaus,3.44674,6.43555,53.5578
+WineQuality,3,2,SS,3.67565,6.86297,53.5578
+WineQuality,3,2,linearni,3.97439,7.42076,53.5578
+WineQuality,3,2,proizvod,4.77817,8.92151,53.5578
+WineQuality,3,2,ucestalost,3.28009,6.12439,53.5578
+WineQuality,3,3,Frank,3.91143,10.0365,38.9719
+WineQuality,3,3,Gaus,3.31889,8.51611,38.9719
+WineQuality,3,3,SS,4.02049,10.3164,38.9719
+WineQuality,3,3,linearni,4.13343,10.6062,38.9719
+WineQuality,3,3,proizvod,5.2055,13.3571,38.9719
+WineQuality,3,3,ucestalost,3.14331,8.06559,38.9719
+WineQuality,3,5,Frank,3.88418,17.8288,21.7859
+WineQuality,3,5,Gaus,3.02402,13.8806,21.7859
+WineQuality,3,5,SS,3.86981,17.7629,21.7859
+WineQuality,3,5,linearni,3.92456,18.0142,21.7859
+WineQuality,3,5,proizvod,4.52148,20.7541,21.7859
+WineQuality,3,5,ucestalost,2.88953,13.2633,21.7859
+WineQuality,3,10,Frank,1.78447,37.8291,4.71719
+WineQuality,3,10,Gaus,1.32409,28.0694,4.71719
+WineQuality,3,10,SS,1.78979,37.9419,4.71719
+WineQuality,3,10,linearni,1.93595,41.0403,4.71719
+WineQuality,3,10,proizvod,1.84752,39.1656,4.71719
+WineQuality,3,10,ucestalost,1.39585,29.5907,4.71719
+WineQuality,4,2,Frank,3.2878,5.9945,54.8469
+WineQuality,4,2,Gaus,3.26873,5.95975,54.8469
+WineQuality,4,2,SS,3.52236,6.42217,54.8469
+WineQuality,4,2,linearni,3.82206,6.9686,54.8469
+WineQuality,4,2,proizvod,4.64126,8.46222,54.8469
+WineQuality,4,2,ucestalost,3.1661,5.77261,54.8469
+WineQuality,4,3,Frank,4.28703,10.7059,40.0438
+WineQuality,4,3,Gaus,3.78447,9.45084,40.0438
+WineQuality,4,3,SS,4.37245,10.9192,40.0438
+WineQuality,4,3,linearni,4.44738,11.1063,40.0438
+WineQuality,4,3,proizvod,5.42047,13.5364,40.0438
+WineQuality,4,3,ucestalost,3.47423,8.67608,40.0438
+WineQuality,4,5,Frank,3.71975,16.5357,22.4953
+WineQuality,4,5,Gaus,2.74626,12.2081,22.4953
+WineQuality,4,5,SS,3.77345,16.7744,22.4953
+WineQuality,4,5,linearni,3.66667,16.2997,22.4953
+WineQuality,4,5,proizvod,4.35197,19.3461,22.4953
+WineQuality,4,5,ucestalost,2.43056,10.8047,22.4953
+WineQuality,4,10,Frank,1.99217,37.0314,5.37969
+WineQuality,4,10,Gaus,1.34707,25.0399,5.37969
+WineQuality,4,10,SS,1.97575,36.7262,5.37969
+WineQuality,4,10,linearni,1.95057,36.258,5.37969
+WineQuality,4,10,proizvod,2.13961,39.772,5.37969
+WineQuality,4,10,ucestalost,1.21312,22.55,5.37969
+WineQuality,5,2,Frank,3.69881,6.54277,56.5328
+WineQuality,5,2,Gaus,3.67673,6.5037,56.5328
+WineQuality,5,2,SS,3.67864,6.50708,56.5328
+WineQuality,5,2,linearni,3.41727,6.04475,56.5328
+WineQuality,5,2,proizvod,4.38569,7.75778,56.5328
+WineQuality,5,2,ucestalost,3.68688,6.52166,56.5328
+WineQuality,5,3,Frank,4.40422,10.5415,41.7797
+WineQuality,5,3,Gaus,3.95705,9.47122,41.7797
+WineQuality,5,3,SS,4.69378,11.2346,41.7797
+WineQuality,5,3,linearni,4.39606,10.522,41.7797
+WineQuality,5,3,proizvod,6.06434,14.515,41.7797
+WineQuality,5,3,ucestalost,3.71396,8.8894,41.7797
+WineQuality,5,5,Frank,4.41203,18.1425,24.3188
+WineQuality,5,5,Gaus,3.55335,14.6116,24.3188
+WineQuality,5,5,SS,4.53473,18.6471,24.3188
+WineQuality,5,5,linearni,4.29127,17.6459,24.3188
+WineQuality,5,5,proizvod,5.16367,21.2333,24.3188
+WineQuality,5,5,ucestalost,3.15927,12.9911,24.3188
+WineQuality,5,10,Frank,2.81298,43.7499,6.42969
+WineQuality,5,10,Gaus,2.06984,32.192,6.42969
+WineQuality,5,10,SS,2.79208,43.4248,6.42969
+WineQuality,5,10,linearni,2.6771,41.6365,6.42969
+WineQuality,5,10,proizvod,3.02008,46.9709,6.42969
+WineQuality,5,10,ucestalost,1.74672,27.1665,6.42969
+WineQuality,6,2,Frank,5.23377,10.5,49.8453
+WineQuality,6,2,Gaus,5.27074,10.5742,49.8453
+WineQuality,6,2,SS,5.18922,10.4106,49.8453
+WineQuality,6,2,linearni,6.12552,12.289,49.8453
+WineQuality,6,2,proizvod,5.49359,11.0213,49.8453
+WineQuality,6,2,ucestalost,5.39666,10.8268,49.8453
+WineQuality,6,3,Frank,5.21137,14.9833,34.7812
+WineQuality,6,3,Gaus,4.99368,14.3574,34.7812
+WineQuality,6,3,SS,5.14494,14.7923,34.7812
+WineQuality,6,3,linearni,5.79926,16.6735,34.7812
+WineQuality,6,3,proizvod,5.73288,16.4827,34.7812
+WineQuality,6,3,ucestalost,5.4419,15.6461,34.7812
+WineQuality,6,5,Frank,3.55618,18.8204,18.8953
+WineQuality,6,5,Gaus,3.41504,18.0735,18.8953
+WineQuality,6,5,SS,3.33546,17.6523,18.8953
+WineQuality,6,5,linearni,3.81059,20.1669,18.8953
+WineQuality,6,5,proizvod,3.48884,18.4641,18.8953
+WineQuality,6,5,ucestalost,3.8854,20.5628,18.8953
+WineQuality,6,10,Frank,1.40712,32.0712,4.3875
+WineQuality,6,10,Gaus,1.12827,25.7157,4.3875
+WineQuality,6,10,SS,1.41043,32.1466,4.3875
+WineQuality,6,10,linearni,1.53781,35.0498,4.3875
+WineQuality,6,10,proizvod,1.45816,33.2345,4.3875
+WineQuality,6,10,ucestalost,1.64856,37.5739,4.3875
+WineQuality,7,2,Frank,4.24484,7.44463,57.0187
+WineQuality,7,2,Gaus,4.18227,7.3349,57.0187
+WineQuality,7,2,SS,4.42382,7.75853,57.0187
+WineQuality,7,2,linearni,4.13612,7.25397,57.0187
+WineQuality,7,2,proizvod,5.40617,9.48138,57.0187
+WineQuality,7,2,ucestalost,4.12819,7.24006,57.0187
+WineQuality,7,3,Frank,4.63291,10.9412,42.3438
+WineQuality,7,3,Gaus,4.33412,10.2356,42.3438
+WineQuality,7,3,SS,4.89088,11.5504,42.3438
+WineQuality,7,3,linearni,4.53523,10.7105,42.3438
+WineQuality,7,3,proizvod,6.12295,14.4601,42.3438
+WineQuality,7,3,ucestalost,3.75528,8.86855,42.3438
+WineQuality,7,5,Frank,5.18317,20.4831,25.3047
+WineQuality,7,5,Gaus,4.40352,17.402,25.3047
+WineQuality,7,5,SS,5.38936,21.2979,25.3047
+WineQuality,7,5,linearni,5.04061,19.9197,25.3047
+WineQuality,7,5,proizvod,5.90255,23.3259,25.3047
+WineQuality,7,5,ucestalost,3.90291,15.4237,25.3047
+WineQuality,7,10,Frank,2.27533,39.94,5.69688
+WineQuality,7,10,Gaus,1.48287,26.0295,5.69688
+WineQuality,7,10,SS,2.25543,39.5907,5.69688
+WineQuality,7,10,linearni,2.17838,38.2382,5.69688
+WineQuality,7,10,proizvod,2.42851,42.6287,5.69688
+WineQuality,7,10,ucestalost,1.36942,24.0381,5.69688
+WineQuality,8,2,Frank,3.41288,6.19338,55.1053
+WineQuality,8,2,Gaus,3.37745,6.12908,55.1053
+WineQuality,8,2,SS,3.38998,6.15182,55.1053
+WineQuality,8,2,linearni,3.27265,5.9389,55.1053
+WineQuality,8,2,proizvod,3.89284,7.06437,55.1053
+WineQuality,8,2,ucestalost,3.42358,6.21279,55.1053
+WineQuality,8,3,Frank,4.25268,10.4199,40.8129
+WineQuality,8,3,Gaus,3.99229,9.78192,40.8129
+WineQuality,8,3,SS,4.43184,10.8589,40.8129
+WineQuality,8,3,linearni,4.19099,10.2688,40.8129
+WineQuality,8,3,proizvod,5.36223,13.1386,40.8129
+WineQuality,8,3,ucestalost,3.95674,9.69482,40.8129
+WineQuality,8,5,Frank,4.50398,18.8991,23.8318
+WineQuality,8,5,Gaus,3.82687,16.0578,23.8318
+WineQuality,8,5,SS,4.70425,19.7394,23.8318
+WineQuality,8,5,linearni,4.32735,18.1579,23.8318
+WineQuality,8,5,proizvod,5.10376,21.4158,23.8318
+WineQuality,8,5,ucestalost,4.1135,17.2606,23.8318
+WineQuality,8,10,Frank,3.09567,46.2171,6.69811
+WineQuality,8,10,Gaus,2.47126,36.8949,6.69811
+WineQuality,8,10,SS,3.11622,46.5239,6.69811
+WineQuality,8,10,linearni,2.96422,44.2546,6.69811
+WineQuality,8,10,proizvod,3.23753,48.3349,6.69811
+WineQuality,8,10,ucestalost,2.55191,38.099,6.69811
+WineQuality,9,2,Frank,3.44214,6.28539,54.7642
+WineQuality,9,2,Gaus,3.45312,6.30543,54.7642
+WineQuality,9,2,SS,3.39548,6.20018,54.7642
+WineQuality,9,2,linearni,3.65976,6.68277,54.7642
+WineQuality,9,2,proizvod,4.02957,7.35805,54.7642
+WineQuality,9,2,ucestalost,3.30673,6.03813,54.7642
+WineQuality,9,3,Frank,3.80378,9.57986,39.706
+WineQuality,9,3,Gaus,3.42855,8.63484,39.706
+WineQuality,9,3,SS,3.88372,9.78121,39.706
+WineQuality,9,3,linearni,3.97761,10.0177,39.706
+WineQuality,9,3,proizvod,4.9367,12.4332,39.706
+WineQuality,9,3,ucestalost,2.95873,7.45159,39.706
+WineQuality,9,5,Frank,3.50807,15.6681,22.3899
+WineQuality,9,5,Gaus,2.6138,11.674,22.3899
+WineQuality,9,5,SS,3.52846,15.7591,22.3899
+WineQuality,9,5,linearni,3.534,15.7839,22.3899
+WineQuality,9,5,proizvod,3.98659,17.8053,22.3899
+WineQuality,9,5,ucestalost,2.49162,11.1283,22.3899
+WineQuality,9,10,Frank,2.05566,38.0722,5.39937
+WineQuality,9,10,Gaus,1.3225,24.4937,5.39937
+WineQuality,9,10,SS,2.04657,37.9039,5.39937
+WineQuality,9,10,linearni,2.03759,37.7376,5.39937
+WineQuality,9,10,proizvod,2.18541,40.4752,5.39937
+WineQuality,9,10,ucestalost,1.18895,22.0201,5.39937
