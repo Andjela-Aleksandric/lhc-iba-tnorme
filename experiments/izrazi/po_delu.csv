@@ -1,0 +1,1901 @@
+skup,deo,izraz,model,mae
+Wine,0,ako-onda-inace,Frank,5.99684
+Wine,0,ako-onda-inace,linearni,6.1991
+Wine,0,ako-onda-inace,minimum,10.0541
+Wine,0,ako-onda-inace,proizvod,8.0835
+Wine,0,ako-onda-inace,ucestalost,5.94077
+Wine,0,ekvivalencija,Frank,6.53749
+Wine,0,ekvivalencija,linearni,6.98022
+Wine,0,ekvivalencija,minimum,25.9268
+Wine,0,ekvivalencija,proizvod,10.2355
+Wine,0,ekvivalencija,ucestalost,6.16604
+Wine,1,ako-onda-inace,Frank,5.49406
+Wine,1,ako-onda-inace,linearni,5.67996
+Wine,1,ako-onda-inace,minimum,9.59895
+Wine,1,ako-onda-inace,proizvod,7.64141
+Wine,1,ako-onda-inace,ucestalost,5.16052
+Wine,1,ekvivalencija,Frank,6.27572
+Wine,1,ekvivalencija,linearni,6.68926
+Wine,1,ekvivalencija,minimum,25.6
+Wine,1,ekvivalencija,proizvod,10.0727
+Wine,1,ekvivalencija,ucestalost,5.67746
+Wine,2,ako-onda-inace,Frank,5.5642
+Wine,2,ako-onda-inace,linearni,5.89377
+Wine,2,ako-onda-inace,minimum,9.09535
+Wine,2,ako-onda-inace,proizvod,6.9722
+Wine,2,ako-onda-inace,ucestalost,5.59704
+Wine,2,ekvivalencija,Frank,5.70436
+Wine,2,ekvivalencija,linearni,6.22153
+Wine,2,ekvivalencija,minimum,25.8391
+Wine,2,ekvivalencija,proizvod,9.98022
+Wine,2,ekvivalencija,ucestalost,5.54588
+Wine,3,ako-onda-inace,Frank,5.09382
+Wine,3,ako-onda-inace,linearni,5.3364
+Wine,3,ako-onda-inace,minimum,9.29234
+Wine,3,ako-onda-inace,proizvod,7.17946
+Wine,3,ako-onda-inace,ucestalost,4.78364
+Wine,3,ekvivalencija,Frank,6.03494
+Wine,3,ekvivalencija,linearni,6.44293
+Wine,3,ekvivalencija,minimum,24.999
+Wine,3,ekvivalencija,proizvod,11.0453
+Wine,3,ekvivalencija,ucestalost,5.5498
+Wine,4,ako-onda-inace,Frank,4.95284
+Wine,4,ako-onda-inace,linearni,5.47878
+Wine,4,ako-onda-inace,minimum,9.71594
+Wine,4,ako-onda-inace,proizvod,7.21077
+Wine,4,ako-onda-inace,ucestalost,4.7964
+Wine,4,ekvivalencija,Frank,6.1435
+Wine,4,ekvivalencija,linearni,7.023
+Wine,4,ekvivalencija,minimum,26.1032
+Wine,4,ekvivalencija,proizvod,10.6916
+Wine,4,ekvivalencija,ucestalost,5.55605
+Wine,5,ako-onda-inace,Frank,4.89984
+Wine,5,ako-onda-inace,linearni,5.22124
+Wine,5,ako-onda-inace,minimum,10.1654
+Wine,5,ako-onda-inace,proizvod,8.40279
+Wine,5,ako-onda-inace,ucestalost,4.91604
+Wine,5,ekvivalencija,Frank,5.86989
+Wine,5,ekvivalencija,linearni,6.31857
+Wine,5,ekvivalencija,minimum,24.6826
+Wine,5,ekvivalencija,proizvod,10.2115
+Wine,5,ekvivalencija,ucestalost,5.36816
+Wine,6,ako-onda-inace,Frank,6.06612
+Wine,6,ako-onda-inace,linearni,6.31823
+Wine,6,ako-onda-inace,minimum,10.0262
+Wine,6,ako-onda-inace,proizvod,7.97568
+Wine,6,ako-onda-inace,ucestalost,6.04031
+Wine,6,ekvivalencija,Frank,6.50806
+Wine,6,ekvivalencija,linearni,7.0152
+Wine,6,ekvivalencija,minimum,26.5388
+Wine,6,ekvivalencija,proizvod,9.88343
+Wine,6,ekvivalencija,ucestalost,6.24264
+Wine,7,ako-onda-inace,Frank,5.70927
+Wine,7,ako-onda-inace,linearni,6.08705
+Wine,7,ako-onda-inace,minimum,8.63779
+Wine,7,ako-onda-inace,proizvod,6.54485
+Wine,7,ako-onda-inace,ucestalost,5.44336
+Wine,7,ekvivalencija,Frank,6.95181
+Wine,7,ekvivalencija,linearni,7.49984
+Wine,7,ekvivalencija,minimum,25.2634
+Wine,7,ekvivalencija,proizvod,10.8007
+Wine,7,ekvivalencija,ucestalost,6.23036
+Wine,8,ako-onda-inace,Frank,5.72909
+Wine,8,ako-onda-inace,linearni,6.02898
+Wine,8,ako-onda-inace,minimum,10.0841
+Wine,8,ako-onda-inace,proizvod,7.864
+Wine,8,ako-onda-inace,ucestalost,5.65482
+Wine,8,ekvivalencija,Frank,6.41888
+Wine,8,ekvivalencija,linearni,7.02197
+Wine,8,ekvivalencija,minimum,26.7835
+Wine,8,ekvivalencija,proizvod,11.2021
+Wine,8,ekvivalencija,ucestalost,6.08395
+Wine,9,ako-onda-inace,Frank,5.48188
+Wine,9,ako-onda-inace,linearni,5.74056
+Wine,9,ako-onda-inace,minimum,9.52789
+Wine,9,ako-onda-inace,proizvod,7.42781
+Wine,9,ako-onda-inace,ucestalost,5.23371
+Wine,9,ekvivalencija,Frank,6.20688
+Wine,9,ekvivalencija,linearni,6.75993
+Wine,9,ekvivalencija,minimum,24.8822
+Wine,9,ekvivalencija,proizvod,10.6085
+Wine,9,ekvivalencija,ucestalost,5.75485
+Wine,10,ako-onda-inace,Frank,6.02449
+Wine,10,ako-onda-inace,linearni,6.19073
+Wine,10,ako-onda-inace,minimum,9.68295
+Wine,10,ako-onda-inace,proizvod,7.9739
+Wine,10,ako-onda-inace,ucestalost,5.51912
+Wine,10,ekvivalencija,Frank,5.79106
+Wine,10,ekvivalencija,linearni,6.00088
+Wine,10,ekvivalencija,minimum,25.0959
+Wine,10,ekvivalencija,proizvod,9.39877
+Wine,10,ekvivalencija,ucestalost,5.4462
+Wine,11,ako-onda-inace,Frank,5.76177
+Wine,11,ako-onda-inace,linearni,6.01481
+Wine,11,ako-onda-inace,minimum,8.74738
+Wine,11,ako-onda-inace,proizvod,7.02279
+Wine,11,ako-onda-inace,ucestalost,5.8257
+Wine,11,ekvivalencija,Frank,6.60855
+Wine,11,ekvivalencija,linearni,7.08237
+Wine,11,ekvivalencija,minimum,22.933
+Wine,11,ekvivalencija,proizvod,10.1109
+Wine,11,ekvivalencija,ucestalost,6.95119
+Wine,12,ako-onda-inace,Frank,5.05968
+Wine,12,ako-onda-inace,linearni,5.40106
+Wine,12,ako-onda-inace,minimum,8.67607
+Wine,12,ako-onda-inace,proizvod,6.4393
+Wine,12,ako-onda-inace,ucestalost,4.86998
+Wine,12,ekvivalencija,Frank,6.28297
+Wine,12,ekvivalencija,linearni,6.77109
+Wine,12,ekvivalencija,minimum,24.387
+Wine,12,ekvivalencija,proizvod,9.83621
+Wine,12,ekvivalencija,ucestalost,5.79262
+Wine,13,ako-onda-inace,Frank,5.67983
+Wine,13,ako-onda-inace,linearni,6.00088
+Wine,13,ako-onda-inace,minimum,9.09454
+Wine,13,ako-onda-inace,proizvod,6.69675
+Wine,13,ako-onda-inace,ucestalost,5.46344
+Wine,13,ekvivalencija,Frank,6.02825
+Wine,13,ekvivalencija,linearni,6.52549
+Wine,13,ekvivalencija,minimum,24.5962
+Wine,13,ekvivalencija,proizvod,9.45105
+Wine,13,ekvivalencija,ucestalost,5.7205
+Wine,14,ako-onda-inace,Frank,5.75624
+Wine,14,ako-onda-inace,linearni,5.93203
+Wine,14,ako-onda-inace,minimum,8.41621
+Wine,14,ako-onda-inace,proizvod,6.65161
+Wine,14,ako-onda-inace,ucestalost,5.65342
+Wine,14,ekvivalencija,Frank,6.55064
+Wine,14,ekvivalencija,linearni,6.83143
+Wine,14,ekvivalencija,minimum,24.9598
+Wine,14,ekvivalencija,proizvod,8.66973
+Wine,14,ekvivalencija,ucestalost,6.38972
+Wine,15,ako-onda-inace,Frank,4.69144
+Wine,15,ako-onda-inace,linearni,4.91254
+Wine,15,ako-onda-inace,minimum,8.95665
+Wine,15,ako-onda-inace,proizvod,7.11181
+Wine,15,ako-onda-inace,ucestalost,4.61442
+Wine,15,ekvivalencija,Frank,5.55111
+Wine,15,ekvivalencija,linearni,5.85545
+Wine,15,ekvivalencija,minimum,25.2839
+Wine,15,ekvivalencija,proizvod,8.72319
+Wine,15,ekvivalencija,ucestalost,5.34321
+Wine,16,ako-onda-inace,Frank,5.51878
+Wine,16,ako-onda-inace,linearni,5.89477
+Wine,16,ako-onda-inace,minimum,9.70954
+Wine,16,ako-onda-inace,proizvod,7.6863
+Wine,16,ako-onda-inace,ucestalost,5.31699
+Wine,16,ekvivalencija,Frank,6.38368
+Wine,16,ekvivalencija,linearni,6.8394
+Wine,16,ekvivalencija,minimum,24.7498
+Wine,16,ekvivalencija,proizvod,10.4072
+Wine,16,ekvivalencija,ucestalost,6.2734
+Wine,17,ako-onda-inace,Frank,5.3002
+Wine,17,ako-onda-inace,linearni,5.42994
+Wine,17,ako-onda-inace,minimum,9.61934
+Wine,17,ako-onda-inace,proizvod,7.95337
+Wine,17,ako-onda-inace,ucestalost,5.113
+Wine,17,ekvivalencija,Frank,5.52997
+Wine,17,ekvivalencija,linearni,5.9908
+Wine,17,ekvivalencija,minimum,26.3691
+Wine,17,ekvivalencija,proizvod,9.60931
+Wine,17,ekvivalencija,ucestalost,5.29078
+Wine,18,ako-onda-inace,Frank,5.82453
+Wine,18,ako-onda-inace,linearni,6.03977
+Wine,18,ako-onda-inace,minimum,9.70032
+Wine,18,ako-onda-inace,proizvod,7.65712
+Wine,18,ako-onda-inace,ucestalost,5.89307
+Wine,18,ekvivalencija,Frank,5.92236
+Wine,18,ekvivalencija,linearni,6.41033
+Wine,18,ekvivalencija,minimum,26.2531
+Wine,18,ekvivalencija,proizvod,9.98588
+Wine,18,ekvivalencija,ucestalost,6.07167
+Wine,19,ako-onda-inace,Frank,5.37807
+Wine,19,ako-onda-inace,linearni,5.66564
+Wine,19,ako-onda-inace,minimum,9.56851
+Wine,19,ako-onda-inace,proizvod,7.82905
+Wine,19,ako-onda-inace,ucestalost,5.2582
+Wine,19,ekvivalencija,Frank,5.97501
+Wine,19,ekvivalencija,linearni,6.54168
+Wine,19,ekvivalencija,minimum,25.8876
+Wine,19,ekvivalencija,proizvod,9.92217
+Wine,19,ekvivalencija,ucestalost,5.51639
+Wine,20,ako-onda-inace,Frank,6.49431
+Wine,20,ako-onda-inace,linearni,6.59038
+Wine,20,ako-onda-inace,minimum,9.29746
+Wine,20,ako-onda-inace,proizvod,7.83168
+Wine,20,ako-onda-inace,ucestalost,6.28592
+Wine,20,ekvivalencija,Frank,6.42316
+Wine,20,ekvivalencija,linearni,6.62618
+Wine,20,ekvivalencija,minimum,24.3917
+Wine,20,ekvivalencija,proizvod,9.58736
+Wine,20,ekvivalencija,ucestalost,6.12383
+Wine,21,ako-onda-inace,Frank,4.69404
+Wine,21,ako-onda-inace,linearni,4.91764
+Wine,21,ako-onda-inace,minimum,9.21014
+Wine,21,ako-onda-inace,proizvod,6.9215
+Wine,21,ako-onda-inace,ucestalost,4.38664
+Wine,21,ekvivalencija,Frank,5.57384
+Wine,21,ekvivalencija,linearni,6.08012
+Wine,21,ekvivalencija,minimum,24.5018
+Wine,21,ekvivalencija,proizvod,10.2748
+Wine,21,ekvivalencija,ucestalost,5.14199
+Wine,22,ako-onda-inace,Frank,6.28244
+Wine,22,ako-onda-inace,linearni,6.41232
+Wine,22,ako-onda-inace,minimum,9.15754
+Wine,22,ako-onda-inace,proizvod,7.59671
+Wine,22,ako-onda-inace,ucestalost,5.82706
+Wine,22,ekvivalencija,Frank,6.14204
+Wine,22,ekvivalencija,linearni,6.36665
+Wine,22,ekvivalencija,minimum,25.082
+Wine,22,ekvivalencija,proizvod,9.91623
+Wine,22,ekvivalencija,ucestalost,5.56037
+Wine,23,ako-onda-inace,Frank,5.21649
+Wine,23,ako-onda-inace,linearni,5.57099
+Wine,23,ako-onda-inace,minimum,9.17721
+Wine,23,ako-onda-inace,proizvod,7.03521
+Wine,23,ako-onda-inace,ucestalost,5.08048
+Wine,23,ekvivalencija,Frank,6.45677
+Wine,23,ekvivalencija,linearni,7.00399
+Wine,23,ekvivalencija,minimum,26.1307
+Wine,23,ekvivalencija,proizvod,9.70368
+Wine,23,ekvivalencija,ucestalost,6.49951
+Wine,24,ako-onda-inace,Frank,5.88379
+Wine,24,ako-onda-inace,linearni,5.96045
+Wine,24,ako-onda-inace,minimum,9.96121
+Wine,24,ako-onda-inace,proizvod,8.5771
+Wine,24,ako-onda-inace,ucestalost,5.58603
+Wine,24,ekvivalencija,Frank,6.60142
+Wine,24,ekvivalencija,linearni,6.80936
+Wine,24,ekvivalencija,minimum,25.9747
+Wine,24,ekvivalencija,proizvod,10.8796
+Wine,24,ekvivalencija,ucestalost,6.01924
+Wine,25,ako-onda-inace,Frank,5.61331
+Wine,25,ako-onda-inace,linearni,5.83921
+Wine,25,ako-onda-inace,minimum,9.02442
+Wine,25,ako-onda-inace,proizvod,7.27985
+Wine,25,ako-onda-inace,ucestalost,5.43083
+Wine,25,ekvivalencija,Frank,6.48386
+Wine,25,ekvivalencija,linearni,6.90229
+Wine,25,ekvivalencija,minimum,25.932
+Wine,25,ekvivalencija,proizvod,10.433
+Wine,25,ekvivalencija,ucestalost,6.23811
+Wine,26,ako-onda-inace,Frank,5.83321
+Wine,26,ako-onda-inace,linearni,5.96688
+Wine,26,ako-onda-inace,minimum,9.19655
+Wine,26,ako-onda-inace,proizvod,7.85912
+Wine,26,ako-onda-inace,ucestalost,6.00818
+Wine,26,ekvivalencija,Frank,6.70516
+Wine,26,ekvivalencija,linearni,6.91474
+Wine,26,ekvivalencija,minimum,24.0361
+Wine,26,ekvivalencija,proizvod,9.41147
+Wine,26,ekvivalencija,ucestalost,6.69631
+Wine,27,ako-onda-inace,Frank,6.57237
+Wine,27,ako-onda-inace,linearni,6.7908
+Wine,27,ako-onda-inace,minimum,10.2995
+Wine,27,ako-onda-inace,proizvod,8.55315
+Wine,27,ako-onda-inace,ucestalost,6.46564
+Wine,27,ekvivalencija,Frank,6.29173
+Wine,27,ekvivalencija,linearni,6.70397
+Wine,27,ekvivalencija,minimum,24.5754
+Wine,27,ekvivalencija,proizvod,10.4909
+Wine,27,ekvivalencija,ucestalost,5.84069
+Wine,28,ako-onda-inace,Frank,5.00799
+Wine,28,ako-onda-inace,linearni,5.24887
+Wine,28,ako-onda-inace,minimum,9.81727
+Wine,28,ako-onda-inace,proizvod,7.84992
+Wine,28,ako-onda-inace,ucestalost,4.62657
+Wine,28,ekvivalencija,Frank,5.72437
+Wine,28,ekvivalencija,linearni,6.21258
+Wine,28,ekvivalencija,minimum,24.2821
+Wine,28,ekvivalencija,proizvod,10.3263
+Wine,28,ekvivalencija,ucestalost,4.91421
+Wine,29,ako-onda-inace,Frank,4.75192
+Wine,29,ako-onda-inace,linearni,4.8672
+Wine,29,ako-onda-inace,minimum,9.36959
+Wine,29,ako-onda-inace,proizvod,7.59232
+Wine,29,ako-onda-inace,ucestalost,4.55979
+Wine,29,ekvivalencija,Frank,6.10267
+Wine,29,ekvivalencija,linearni,6.44713
+Wine,29,ekvivalencija,minimum,26.1039
+Wine,29,ekvivalencija,proizvod,10.0643
+Wine,29,ekvivalencija,ucestalost,5.71618
+Wine,30,ako-onda-inace,Frank,5.13599
+Wine,30,ako-onda-inace,linearni,5.34287
+Wine,30,ako-onda-inace,minimum,8.89956
+Wine,30,ako-onda-inace,proizvod,7.07759
+Wine,30,ako-onda-inace,ucestalost,4.95597
+Wine,30,ekvivalencija,Frank,6.10223
+Wine,30,ekvivalencija,linearni,6.51365
+Wine,30,ekvivalencija,minimum,25.7011
+Wine,30,ekvivalencija,proizvod,9.85733
+Wine,30,ekvivalencija,ucestalost,5.68266
+Wine,31,ako-onda-inace,Frank,5.08398
+Wine,31,ako-onda-inace,linearni,5.47502
+Wine,31,ako-onda-inace,minimum,8.74124
+Wine,31,ako-onda-inace,proizvod,6.4876
+Wine,31,ako-onda-inace,ucestalost,5.02576
+Wine,31,ekvivalencija,Frank,5.29166
+Wine,31,ekvivalencija,linearni,5.91202
+Wine,31,ekvivalencija,minimum,25.6591
+Wine,31,ekvivalencija,proizvod,9.1734
+Wine,31,ekvivalencija,ucestalost,5.39969
+Wine,32,ako-onda-inace,Frank,6.1108
+Wine,32,ako-onda-inace,linearni,6.17512
+Wine,32,ako-onda-inace,minimum,9.43399
+Wine,32,ako-onda-inace,proizvod,7.89208
+Wine,32,ako-onda-inace,ucestalost,5.95849
+Wine,32,ekvivalencija,Frank,6.28131
+Wine,32,ekvivalencija,linearni,6.46233
+Wine,32,ekvivalencija,minimum,25.0928
+Wine,32,ekvivalencija,proizvod,9.47104
+Wine,32,ekvivalencija,ucestalost,6.19093
+Wine,33,ako-onda-inace,Frank,4.3397
+Wine,33,ako-onda-inace,linearni,4.62543
+Wine,33,ako-onda-inace,minimum,9.13027
+Wine,33,ako-onda-inace,proizvod,6.97745
+Wine,33,ako-onda-inace,ucestalost,4.01979
+Wine,33,ekvivalencija,Frank,5.79257
+Wine,33,ekvivalencija,linearni,6.22809
+Wine,33,ekvivalencija,minimum,25.6031
+Wine,33,ekvivalencija,proizvod,10.328
+Wine,33,ekvivalencija,ucestalost,5.06521
+Wine,34,ako-onda-inace,Frank,5.07393
+Wine,34,ako-onda-inace,linearni,5.37798
+Wine,34,ako-onda-inace,minimum,8.08771
+Wine,34,ako-onda-inace,proizvod,6.04833
+Wine,34,ako-onda-inace,ucestalost,5.03971
+Wine,34,ekvivalencija,Frank,5.50301
+Wine,34,ekvivalencija,linearni,5.99701
+Wine,34,ekvivalencija,minimum,24.7617
+Wine,34,ekvivalencija,proizvod,8.81254
+Wine,34,ekvivalencija,ucestalost,5.165
+Wine,35,ako-onda-inace,Frank,5.58874
+Wine,35,ako-onda-inace,linearni,5.88527
+Wine,35,ako-onda-inace,minimum,9.68092
+Wine,35,ako-onda-inace,proizvod,7.58979
+Wine,35,ako-onda-inace,ucestalost,5.42719
+Wine,35,ekvivalencija,Frank,6.23564
+Wine,35,ekvivalencija,linearni,6.76461
+Wine,35,ekvivalencija,minimum,24.7185
+Wine,35,ekvivalencija,proizvod,10.8831
+Wine,35,ekvivalencija,ucestalost,5.98229
+Wine,36,ako-onda-inace,Frank,5.11349
+Wine,36,ako-onda-inace,linearni,5.37124
+Wine,36,ako-onda-inace,minimum,8.96614
+Wine,36,ako-onda-inace,proizvod,7.14511
+Wine,36,ako-onda-inace,ucestalost,4.60159
+Wine,36,ekvivalencija,Frank,6.20993
+Wine,36,ekvivalencija,linearni,6.50174
+Wine,36,ekvivalencija,minimum,26.2197
+Wine,36,ekvivalencija,proizvod,9.32256
+Wine,36,ekvivalencija,ucestalost,5.60628
+Wine,37,ako-onda-inace,Frank,4.77445
+Wine,37,ako-onda-inace,linearni,4.99384
+Wine,37,ako-onda-inace,minimum,9.01559
+Wine,37,ako-onda-inace,proizvod,7.01793
+Wine,37,ako-onda-inace,ucestalost,4.72976
+Wine,37,ekvivalencija,Frank,5.26508
+Wine,37,ekvivalencija,linearni,5.62383
+Wine,37,ekvivalencija,minimum,24.515
+Wine,37,ekvivalencija,proizvod,9.98224
+Wine,37,ekvivalencija,ucestalost,5.24033
+Wine,38,ako-onda-inace,Frank,5.47052
+Wine,38,ako-onda-inace,linearni,5.4889
+Wine,38,ako-onda-inace,minimum,8.18124
+Wine,38,ako-onda-inace,proizvod,6.75224
+Wine,38,ako-onda-inace,ucestalost,5.41062
+Wine,38,ekvivalencija,Frank,6.29084
+Wine,38,ekvivalencija,linearni,6.52
+Wine,38,ekvivalencija,minimum,24.7696
+Wine,38,ekvivalencija,proizvod,9.19463
+Wine,38,ekvivalencija,ucestalost,5.94479
+Wine,39,ako-onda-inace,Frank,5.51092
+Wine,39,ako-onda-inace,linearni,5.92285
+Wine,39,ako-onda-inace,minimum,9.58464
+Wine,39,ako-onda-inace,proizvod,7.53404
+Wine,39,ako-onda-inace,ucestalost,5.35107
+Wine,39,ekvivalencija,Frank,6.75234
+Wine,39,ekvivalencija,linearni,7.28457
+Wine,39,ekvivalencija,minimum,24.3752
+Wine,39,ekvivalencija,proizvod,9.65991
+Wine,39,ekvivalencija,ucestalost,6.65251
+Breast Cancer,0,ako-onda-inace,Frank,2.90894
+Breast Cancer,0,ako-onda-inace,linearni,3.21101
+Breast Cancer,0,ako-onda-inace,minimum,6.60657
+Breast Cancer,0,ako-onda-inace,proizvod,4.94483
+Breast Cancer,0,ako-onda-inace,ucestalost,2.86146
+Breast Cancer,0,ekvivalencija,Frank,3.4169
+Breast Cancer,0,ekvivalencija,linearni,4.05489
+Breast Cancer,0,ekvivalencija,minimum,17.1646
+Breast Cancer,0,ekvivalencija,proizvod,11.5681
+Breast Cancer,0,ekvivalencija,ucestalost,3.08662
+Breast Cancer,1,ako-onda-inace,Frank,2.92899
+Breast Cancer,1,ako-onda-inace,linearni,3.50433
+Breast Cancer,1,ako-onda-inace,minimum,7.08473
+Breast Cancer,1,ako-onda-inace,proizvod,5.05588
+Breast Cancer,1,ako-onda-inace,ucestalost,2.8738
+Breast Cancer,1,ekvivalencija,Frank,3.98057
+Breast Cancer,1,ekvivalencija,linearni,4.72073
+Breast Cancer,1,ekvivalencija,minimum,18.1216
+Breast Cancer,1,ekvivalencija,proizvod,10.8338
+Breast Cancer,1,ekvivalencija,ucestalost,3.61138
+Breast Cancer,2,ako-onda-inace,Frank,3.00227
+Breast Cancer,2,ako-onda-inace,linearni,3.47857
+Breast Cancer,2,ako-onda-inace,minimum,7.26081
+Breast Cancer,2,ako-onda-inace,proizvod,5.38466
+Breast Cancer,2,ako-onda-inace,ucestalost,2.91545
+Breast Cancer,2,ekvivalencija,Frank,3.66348
+Breast Cancer,2,ekvivalencija,linearni,4.50925
+Breast Cancer,2,ekvivalencija,minimum,19.1527
+Breast Cancer,2,ekvivalencija,proizvod,10.9516
+Breast Cancer,2,ekvivalencija,ucestalost,3.51514
+Breast Cancer,3,ako-onda-inace,Frank,2.78595
+Breast Cancer,3,ako-onda-inace,linearni,3.30954
+Breast Cancer,3,ako-onda-inace,minimum,7.16923
+Breast Cancer,3,ako-onda-inace,proizvod,5.27306
+Breast Cancer,3,ako-onda-inace,ucestalost,2.65523
+Breast Cancer,3,ekvivalencija,Frank,3.01036
+Breast Cancer,3,ekvivalencija,linearni,3.83092
+Breast Cancer,3,ekvivalencija,minimum,17.8148
+Breast Cancer,3,ekvivalencija,proizvod,12.3257
+Breast Cancer,3,ekvivalencija,ucestalost,2.81125
+Breast Cancer,4,ako-onda-inace,Frank,3.14155
+Breast Cancer,4,ako-onda-inace,linearni,3.57427
+Breast Cancer,4,ako-onda-inace,minimum,6.97868
+Breast Cancer,4,ako-onda-inace,proizvod,4.79296
+Breast Cancer,4,ako-onda-inace,ucestalost,2.87984
+Breast Cancer,4,ekvivalencija,Frank,4.03204
+Breast Cancer,4,ekvivalencija,linearni,4.66547
+Breast Cancer,4,ekvivalencija,minimum,17.5688
+Breast Cancer,4,ekvivalencija,proizvod,12.2239
+Breast Cancer,4,ekvivalencija,ucestalost,3.44096
+Breast Cancer,5,ako-onda-inace,Frank,3.22518
+Breast Cancer,5,ako-onda-inace,linearni,3.82602
+Breast Cancer,5,ako-onda-inace,minimum,7.21767
+Breast Cancer,5,ako-onda-inace,proizvod,5.03429
+Breast Cancer,5,ako-onda-inace,ucestalost,3.13463
+Breast Cancer,5,ekvivalencija,Frank,3.91906
+Breast Cancer,5,ekvivalencija,linearni,4.8692
+Breast Cancer,5,ekvivalencija,minimum,16.7316
+Breast Cancer,5,ekvivalencija,proizvod,13.1593
+Breast Cancer,5,ekvivalencija,ucestalost,3.91403
+Breast Cancer,6,ako-onda-inace,Frank,2.88226
+Breast Cancer,6,ako-onda-inace,linearni,3.42464
+Breast Cancer,6,ako-onda-inace,minimum,7.15548
+Breast Cancer,6,ako-onda-inace,proizvod,4.60897
+Breast Cancer,6,ako-onda-inace,ucestalost,2.70006
+Breast Cancer,6,ekvivalencija,Frank,3.45842
+Breast Cancer,6,ekvivalencija,linearni,4.51173
+Breast Cancer,6,ekvivalencija,minimum,18.4071
+Breast Cancer,6,ekvivalencija,proizvod,11.3708
+Breast Cancer,6,ekvivalencija,ucestalost,3.15551
+Breast Cancer,7,ako-onda-inace,Frank,2.7132
+Breast Cancer,7,ako-onda-inace,linearni,3.34357
+Breast Cancer,7,ako-onda-inace,minimum,7.0464
+Breast Cancer,7,ako-onda-inace,proizvod,4.39935
+Breast Cancer,7,ako-onda-inace,ucestalost,2.52194
+Breast Cancer,7,ekvivalencija,Frank,3.60173
+Breast Cancer,7,ekvivalencija,linearni,4.70928
+Breast Cancer,7,ekvivalencija,minimum,17.8294
+Breast Cancer,7,ekvivalencija,proizvod,11.6482
+Breast Cancer,7,ekvivalencija,ucestalost,2.92571
+Breast Cancer,8,ako-onda-inace,Frank,3.43683
+Breast Cancer,8,ako-onda-inace,linearni,4.06031
+Breast Cancer,8,ako-onda-inace,minimum,7.28557
+Breast Cancer,8,ako-onda-inace,proizvod,4.83465
+Breast Cancer,8,ako-onda-inace,ucestalost,3.3587
+Breast Cancer,8,ekvivalencija,Frank,3.64212
+Breast Cancer,8,ekvivalencija,linearni,4.70962
+Breast Cancer,8,ekvivalencija,minimum,18.0376
+Breast Cancer,8,ekvivalencija,proizvod,11.7274
+Breast Cancer,8,ekvivalencija,ucestalost,3.33782
+Breast Cancer,9,ako-onda-inace,Frank,3.17545
+Breast Cancer,9,ako-onda-inace,linearni,3.83221
+Breast Cancer,9,ako-onda-inace,minimum,7.859
+Breast Cancer,9,ako-onda-inace,proizvod,5.4289
+Breast Cancer,9,ako-onda-inace,ucestalost,2.9942
+Breast Cancer,9,ekvivalencija,Frank,3.57376
+Breast Cancer,9,ekvivalencija,linearni,4.57225
+Breast Cancer,9,ekvivalencija,minimum,18.0578
+Breast Cancer,9,ekvivalencija,proizvod,11.7199
+Breast Cancer,9,ekvivalencija,ucestalost,3.23282
+Breast Cancer,10,ako-onda-inace,Frank,2.70464
+Breast Cancer,10,ako-onda-inace,linearni,3.16329
+Breast Cancer,10,ako-onda-inace,minimum,7.65492
+Breast Cancer,10,ako-onda-inace,proizvod,5.48628
+Breast Cancer,10,ako-onda-inace,ucestalost,2.60727
+Breast Cancer,10,ekvivalencija,Frank,3.28974
+Breast Cancer,10,ekvivalencija,linearni,4.28511
+Breast Cancer,10,ekvivalencija,minimum,16.8908
+Breast Cancer,10,ekvivalencija,proizvod,12.5274
+Breast Cancer,10,ekvivalencija,ucestalost,2.95075
+Breast Cancer,11,ako-onda-inace,Frank,3.42673
+Breast Cancer,11,ako-onda-inace,linearni,4.15058
+Breast Cancer,11,ako-onda-inace,minimum,7.88052
+Breast Cancer,11,ako-onda-inace,proizvod,5.57981
+Breast Cancer,11,ako-onda-inace,ucestalost,3.40715
+Breast Cancer,11,ekvivalencija,Frank,3.52048
+Breast Cancer,11,ekvivalencija,linearni,4.71095
+Breast Cancer,11,ekvivalencija,minimum,17.4677
+Breast Cancer,11,ekvivalencija,proizvod,12.0927
+Breast Cancer,11,ekvivalencija,ucestalost,3.48729
+Breast Cancer,12,ako-onda-inace,Frank,2.79596
+Breast Cancer,12,ako-onda-inace,linearni,3.32391
+Breast Cancer,12,ako-onda-inace,minimum,7.1894
+Breast Cancer,12,ako-onda-inace,proizvod,5.02751
+Breast Cancer,12,ako-onda-inace,ucestalost,2.80887
+Breast Cancer,12,ekvivalencija,Frank,3.14776
+Breast Cancer,12,ekvivalencija,linearni,4.06342
+Breast Cancer,12,ekvivalencija,minimum,18.9451
+Breast Cancer,12,ekvivalencija,proizvod,10.4583
+Breast Cancer,12,ekvivalencija,ucestalost,3.52061
+Breast Cancer,13,ako-onda-inace,Frank,3.14921
+Breast Cancer,13,ako-onda-inace,linearni,3.70826
+Breast Cancer,13,ako-onda-inace,minimum,7.26487
+Breast Cancer,13,ako-onda-inace,proizvod,5.18253
+Breast Cancer,13,ako-onda-inace,ucestalost,3.17172
+Breast Cancer,13,ekvivalencija,Frank,3.4547
+Breast Cancer,13,ekvivalencija,linearni,4.34149
+Breast Cancer,13,ekvivalencija,minimum,19.543
+Breast Cancer,13,ekvivalencija,proizvod,10.2754
+Breast Cancer,13,ekvivalencija,ucestalost,3.38469
+Breast Cancer,14,ako-onda-inace,Frank,3.45585
+Breast Cancer,14,ako-onda-inace,linearni,4.00719
+Breast Cancer,14,ako-onda-inace,minimum,7.3002
+Breast Cancer,14,ako-onda-inace,proizvod,5.07849
+Breast Cancer,14,ako-onda-inace,ucestalost,3.39393
+Breast Cancer,14,ekvivalencija,Frank,4.35197
+Breast Cancer,14,ekvivalencija,linearni,5.04199
+Breast Cancer,14,ekvivalencija,minimum,16.8418
+Breast Cancer,14,ekvivalencija,proizvod,12.6129
+Breast Cancer,14,ekvivalencija,ucestalost,4.22826
+Breast Cancer,15,ako-onda-inace,Frank,2.99803
+Breast Cancer,15,ako-onda-inace,linearni,3.81128
+Breast Cancer,15,ako-onda-inace,minimum,7.39264
+Breast Cancer,15,ako-onda-inace,proizvod,4.88628
+Breast Cancer,15,ako-onda-inace,ucestalost,2.94317
+Breast Cancer,15,ekvivalencija,Frank,3.24774
+Breast Cancer,15,ekvivalencija,linearni,4.5221
+Breast Cancer,15,ekvivalencija,minimum,19.7946
+Breast Cancer,15,ekvivalencija,proizvod,10.599
+Breast Cancer,15,ekvivalencija,ucestalost,3.24641
+Breast Cancer,16,ako-onda-inace,Frank,2.90361
+Breast Cancer,16,ako-onda-inace,linearni,3.52015
+Breast Cancer,16,ako-onda-inace,minimum,7.24984
+Breast Cancer,16,ako-onda-inace,proizvod,5.14378
+Breast Cancer,16,ako-onda-inace,ucestalost,2.81819
+Breast Cancer,16,ekvivalencija,Frank,3.08686
+Breast Cancer,16,ekvivalencija,linearni,4.08835
+Breast Cancer,16,ekvivalencija,minimum,17.3111
+Breast Cancer,16,ekvivalencija,proizvod,11.5786
+Breast Cancer,16,ekvivalencija,ucestalost,2.85226
+Breast Cancer,17,ako-onda-inace,Frank,2.83657
+Breast Cancer,17,ako-onda-inace,linearni,3.56887
+Breast Cancer,17,ako-onda-inace,minimum,7.25679
+Breast Cancer,17,ako-onda-inace,proizvod,4.76561
+Breast Cancer,17,ako-onda-inace,ucestalost,2.66539
+Breast Cancer,17,ekvivalencija,Frank,3.42628
+Breast Cancer,17,ekvivalencija,linearni,4.61624
+Breast Cancer,17,ekvivalencija,minimum,17.9417
+Breast Cancer,17,ekvivalencija,proizvod,11.3627
+Breast Cancer,17,ekvivalencija,ucestalost,3.05984
+Breast Cancer,18,ako-onda-inace,Frank,3.03773
+Breast Cancer,18,ako-onda-inace,linearni,3.62653
+Breast Cancer,18,ako-onda-inace,minimum,7.04169
+Breast Cancer,18,ako-onda-inace,proizvod,4.77177
+Breast Cancer,18,ako-onda-inace,ucestalost,2.92897
+Breast Cancer,18,ekvivalencija,Frank,3.77107
+Breast Cancer,18,ekvivalencija,linearni,4.65366
+Breast Cancer,18,ekvivalencija,minimum,17.8522
+Breast Cancer,18,ekvivalencija,proizvod,11.1896
+Breast Cancer,18,ekvivalencija,ucestalost,3.52684
+Breast Cancer,19,ako-onda-inace,Frank,2.86194
+Breast Cancer,19,ako-onda-inace,linearni,3.6052
+Breast Cancer,19,ako-onda-inace,minimum,7.4908
+Breast Cancer,19,ako-onda-inace,proizvod,5.01856
+Breast Cancer,19,ako-onda-inace,ucestalost,2.82702
+Breast Cancer,19,ekvivalencija,Frank,3.43546
+Breast Cancer,19,ekvivalencija,linearni,4.82762
+Breast Cancer,19,ekvivalencija,minimum,16.2486
+Breast Cancer,19,ekvivalencija,proizvod,12.6802
+Breast Cancer,19,ekvivalencija,ucestalost,3.08376
+Breast Cancer,20,ako-onda-inace,Frank,2.53188
+Breast Cancer,20,ako-onda-inace,linearni,3.29069
+Breast Cancer,20,ako-onda-inace,minimum,7.37832
+Breast Cancer,20,ako-onda-inace,proizvod,5.25373
+Breast Cancer,20,ako-onda-inace,ucestalost,2.36097
+Breast Cancer,20,ekvivalencija,Frank,3.05363
+Breast Cancer,20,ekvivalencija,linearni,4.2708
+Breast Cancer,20,ekvivalencija,minimum,17.2434
+Breast Cancer,20,ekvivalencija,proizvod,12.4636
+Breast Cancer,20,ekvivalencija,ucestalost,2.69044
+Breast Cancer,21,ako-onda-inace,Frank,2.59824
+Breast Cancer,21,ako-onda-inace,linearni,3.29625
+Breast Cancer,21,ako-onda-inace,minimum,7.21989
+Breast Cancer,21,ako-onda-inace,proizvod,4.95536
+Breast Cancer,21,ako-onda-inace,ucestalost,2.583
+Breast Cancer,21,ekvivalencija,Frank,3.17733
+Breast Cancer,21,ekvivalencija,linearni,4.04017
+Breast Cancer,21,ekvivalencija,minimum,17.7976
+Breast Cancer,21,ekvivalencija,proizvod,11.103
+Breast Cancer,21,ekvivalencija,ucestalost,3.15204
+Breast Cancer,22,ako-onda-inace,Frank,3.02874
+Breast Cancer,22,ako-onda-inace,linearni,3.68711
+Breast Cancer,22,ako-onda-inace,minimum,7.94472
+Breast Cancer,22,ako-onda-inace,proizvod,5.70591
+Breast Cancer,22,ako-onda-inace,ucestalost,2.88988
+Breast Cancer,22,ekvivalencija,Frank,3.78606
+Breast Cancer,22,ekvivalencija,linearni,4.83295
+Breast Cancer,22,ekvivalencija,minimum,19.6116
+Breast Cancer,22,ekvivalencija,proizvod,10.3229
+Breast Cancer,22,ekvivalencija,ucestalost,3.60088
+Breast Cancer,23,ako-onda-inace,Frank,3.65439
+Breast Cancer,23,ako-onda-inace,linearni,3.81471
+Breast Cancer,23,ako-onda-inace,minimum,7.21997
+Breast Cancer,23,ako-onda-inace,proizvod,5.52919
+Breast Cancer,23,ako-onda-inace,ucestalost,3.66319
+Breast Cancer,23,ekvivalencija,Frank,3.77477
+Breast Cancer,23,ekvivalencija,linearni,4.36781
+Breast Cancer,23,ekvivalencija,minimum,19.6451
+Breast Cancer,23,ekvivalencija,proizvod,9.68535
+Breast Cancer,23,ekvivalencija,ucestalost,3.73026
+Breast Cancer,24,ako-onda-inace,Frank,3.11677
+Breast Cancer,24,ako-onda-inace,linearni,3.76931
+Breast Cancer,24,ako-onda-inace,minimum,7.75916
+Breast Cancer,24,ako-onda-inace,proizvod,5.3529
+Breast Cancer,24,ako-onda-inace,ucestalost,3.26399
+Breast Cancer,24,ekvivalencija,Frank,3.60912
+Breast Cancer,24,ekvivalencija,linearni,4.71131
+Breast Cancer,24,ekvivalencija,minimum,18.3301
+Breast Cancer,24,ekvivalencija,proizvod,10.9515
+Breast Cancer,24,ekvivalencija,ucestalost,3.53277
+Breast Cancer,25,ako-onda-inace,Frank,3.16516
+Breast Cancer,25,ako-onda-inace,linearni,3.81289
+Breast Cancer,25,ako-onda-inace,minimum,7.83886
+Breast Cancer,25,ako-onda-inace,proizvod,5.27893
+Breast Cancer,25,ako-onda-inace,ucestalost,3.10683
+Breast Cancer,25,ekvivalencija,Frank,3.64528
+Breast Cancer,25,ekvivalencija,linearni,4.64174
+Breast Cancer,25,ekvivalencija,minimum,19.3549
+Breast Cancer,25,ekvivalencija,proizvod,11.2059
+Breast Cancer,25,ekvivalencija,ucestalost,3.49796
+Breast Cancer,26,ako-onda-inace,Frank,2.59701
+Breast Cancer,26,ako-onda-inace,linearni,3.10618
+Breast Cancer,26,ako-onda-inace,minimum,6.85387
+Breast Cancer,26,ako-onda-inace,proizvod,4.65725
+Breast Cancer,26,ako-onda-inace,ucestalost,2.51918
+Breast Cancer,26,ekvivalencija,Frank,2.96388
+Breast Cancer,26,ekvivalencija,linearni,3.99514
+Breast Cancer,26,ekvivalencija,minimum,17.3382
+Breast Cancer,26,ekvivalencija,proizvod,11.9958
+Breast Cancer,26,ekvivalencija,ucestalost,2.73122
+Breast Cancer,27,ako-onda-inace,Frank,3.17877
+Breast Cancer,27,ako-onda-inace,linearni,3.74997
+Breast Cancer,27,ako-onda-inace,minimum,7.17819
+Breast Cancer,27,ako-onda-inace,proizvod,5.01404
+Breast Cancer,27,ako-onda-inace,ucestalost,3.10007
+Breast Cancer,27,ekvivalencija,Frank,3.36469
+Breast Cancer,27,ekvivalencija,linearni,4.34604
+Breast Cancer,27,ekvivalencija,minimum,18.884
+Breast Cancer,27,ekvivalencija,proizvod,10.547
+Breast Cancer,27,ekvivalencija,ucestalost,3.10867
+Breast Cancer,28,ako-onda-inace,Frank,3.05056
+Breast Cancer,28,ako-onda-inace,linearni,3.69369
+Breast Cancer,28,ako-onda-inace,minimum,7.00434
+Breast Cancer,28,ako-onda-inace,proizvod,4.85046
+Breast Cancer,28,ako-onda-inace,ucestalost,3.01896
+Breast Cancer,28,ekvivalencija,Frank,4.06693
+Breast Cancer,28,ekvivalencija,linearni,4.94308
+Breast Cancer,28,ekvivalencija,minimum,16.2492
+Breast Cancer,28,ekvivalencija,proizvod,13.1951
+Breast Cancer,28,ekvivalencija,ucestalost,3.80997
+Breast Cancer,29,ako-onda-inace,Frank,3.24812
+Breast Cancer,29,ako-onda-inace,linearni,3.73698
+Breast Cancer,29,ako-onda-inace,minimum,7.25548
+Breast Cancer,29,ako-onda-inace,proizvod,5.11767
+Breast Cancer,29,ako-onda-inace,ucestalost,3.12087
+Breast Cancer,29,ekvivalencija,Frank,3.61838
+Breast Cancer,29,ekvivalencija,linearni,4.53036
+Breast Cancer,29,ekvivalencija,minimum,18.6198
+Breast Cancer,29,ekvivalencija,proizvod,11.0116
+Breast Cancer,29,ekvivalencija,ucestalost,3.49483
+Breast Cancer,30,ako-onda-inace,Frank,3.21492
+Breast Cancer,30,ako-onda-inace,linearni,3.61703
+Breast Cancer,30,ako-onda-inace,minimum,6.71582
+Breast Cancer,30,ako-onda-inace,proizvod,4.69426
+Breast Cancer,30,ako-onda-inace,ucestalost,3.10752
+Breast Cancer,30,ekvivalencija,Frank,3.88918
+Breast Cancer,30,ekvivalencija,linearni,4.57034
+Breast Cancer,30,ekvivalencija,minimum,19.2646
+Breast Cancer,30,ekvivalencija,proizvod,10.2433
+Breast Cancer,30,ekvivalencija,ucestalost,3.75011
+Breast Cancer,31,ako-onda-inace,Frank,2.76484
+Breast Cancer,31,ako-onda-inace,linearni,2.9953
+Breast Cancer,31,ako-onda-inace,minimum,6.90682
+Breast Cancer,31,ako-onda-inace,proizvod,5.53199
+Breast Cancer,31,ako-onda-inace,ucestalost,2.72269
+Breast Cancer,31,ekvivalencija,Frank,3.93683
+Breast Cancer,31,ekvivalencija,linearni,4.3877
+Breast Cancer,31,ekvivalencija,minimum,20.3112
+Breast Cancer,31,ekvivalencija,proizvod,9.55731
+Breast Cancer,31,ekvivalencija,ucestalost,3.68945
+Breast Cancer,32,ako-onda-inace,Frank,2.63064
+Breast Cancer,32,ako-onda-inace,linearni,3.15166
+Breast Cancer,32,ako-onda-inace,minimum,7.48566
+Breast Cancer,32,ako-onda-inace,proizvod,5.25316
+Breast Cancer,32,ako-onda-inace,ucestalost,2.55533
+Breast Cancer,32,ekvivalencija,Frank,3.29056
+Breast Cancer,32,ekvivalencija,linearni,4.19925
+Breast Cancer,32,ekvivalencija,minimum,18.9851
+Breast Cancer,32,ekvivalencija,proizvod,10.5353
+Breast Cancer,32,ekvivalencija,ucestalost,2.92319
+Breast Cancer,33,ako-onda-inace,Frank,2.97227
+Breast Cancer,33,ako-onda-inace,linearni,3.38642
+Breast Cancer,33,ako-onda-inace,minimum,6.99605
+Breast Cancer,33,ako-onda-inace,proizvod,5.19711
+Breast Cancer,33,ako-onda-inace,ucestalost,2.96741
+Breast Cancer,33,ekvivalencija,Frank,3.20211
+Breast Cancer,33,ekvivalencija,linearni,4.07935
+Breast Cancer,33,ekvivalencija,minimum,16.75
+Breast Cancer,33,ekvivalencija,proizvod,12.6496
+Breast Cancer,33,ekvivalencija,ucestalost,2.73155
+Breast Cancer,34,ako-onda-inace,Frank,2.77672
+Breast Cancer,34,ako-onda-inace,linearni,3.47941
+Breast Cancer,34,ako-onda-inace,minimum,7.14026
+Breast Cancer,34,ako-onda-inace,proizvod,4.97621
+Breast Cancer,34,ako-onda-inace,ucestalost,2.69589
+Breast Cancer,34,ekvivalencija,Frank,3.22906
+Breast Cancer,34,ekvivalencija,linearni,4.24377
+Breast Cancer,34,ekvivalencija,minimum,19.0047
+Breast Cancer,34,ekvivalencija,proizvod,10.694
+Breast Cancer,34,ekvivalencija,ucestalost,3.38112
+Breast Cancer,35,ako-onda-inace,Frank,3.53508
+Breast Cancer,35,ako-onda-inace,linearni,4.30552
+Breast Cancer,35,ako-onda-inace,minimum,8.59394
+Breast Cancer,35,ako-onda-inace,proizvod,5.94977
+Breast Cancer,35,ako-onda-inace,ucestalost,3.54164
+Breast Cancer,35,ekvivalencija,Frank,4.08199
+Breast Cancer,35,ekvivalencija,linearni,5.3907
+Breast Cancer,35,ekvivalencija,minimum,15.5269
+Breast Cancer,35,ekvivalencija,proizvod,14.7926
+Breast Cancer,35,ekvivalencija,ucestalost,3.96418
+Breast Cancer,36,ako-onda-inace,Frank,3.11844
+Breast Cancer,36,ako-onda-inace,linearni,3.559
+Breast Cancer,36,ako-onda-inace,minimum,7.03052
+Breast Cancer,36,ako-onda-inace,proizvod,5.53332
+Breast Cancer,36,ako-onda-inace,ucestalost,3.074
+Breast Cancer,36,ekvivalencija,Frank,3.60214
+Breast Cancer,36,ekvivalencija,linearni,4.0728
+Breast Cancer,36,ekvivalencija,minimum,19.2798
+Breast Cancer,36,ekvivalencija,proizvod,10.8775
+Breast Cancer,36,ekvivalencija,ucestalost,3.26923
+Breast Cancer,37,ako-onda-inace,Frank,3.05996
+Breast Cancer,37,ako-onda-inace,linearni,3.35292
+Breast Cancer,37,ako-onda-inace,minimum,6.89947
+Breast Cancer,37,ako-onda-inace,proizvod,5.13263
+Breast Cancer,37,ako-onda-inace,ucestalost,3.089
+Breast Cancer,37,ekvivalencija,Frank,3.56306
+Breast Cancer,37,ekvivalencija,linearni,4.22604
+Breast Cancer,37,ekvivalencija,minimum,20.3283
+Breast Cancer,37,ekvivalencija,proizvod,9.87929
+Breast Cancer,37,ekvivalencija,ucestalost,3.50772
+Breast Cancer,38,ako-onda-inace,Frank,3.26953
+Breast Cancer,38,ako-onda-inace,linearni,3.83513
+Breast Cancer,38,ako-onda-inace,minimum,7.12287
+Breast Cancer,38,ako-onda-inace,proizvod,4.67019
+Breast Cancer,38,ako-onda-inace,ucestalost,3.17448
+Breast Cancer,38,ekvivalencija,Frank,4.25165
+Breast Cancer,38,ekvivalencija,linearni,5.12872
+Breast Cancer,38,ekvivalencija,minimum,18.856
+Breast Cancer,38,ekvivalencija,proizvod,11.5617
+Breast Cancer,38,ekvivalencija,ucestalost,3.63636
+Breast Cancer,39,ako-onda-inace,Frank,2.54839
+Breast Cancer,39,ako-onda-inace,linearni,3.13728
+Breast Cancer,39,ako-onda-inace,minimum,7.81239
+Breast Cancer,39,ako-onda-inace,proizvod,6.03025
+Breast Cancer,39,ako-onda-inace,ucestalost,2.45484
+Breast Cancer,39,ekvivalencija,Frank,3.01602
+Breast Cancer,39,ekvivalencija,linearni,4.00925
+Breast Cancer,39,ekvivalencija,minimum,18.4397
+Breast Cancer,39,ekvivalencija,proizvod,11.3855
+Breast Cancer,39,ekvivalencija,ucestalost,2.83261
+Diabetes,0,ako-onda-inace,Frank,3.85156
+Diabetes,0,ako-onda-inace,linearni,4.0804
+Diabetes,0,ako-onda-inace,minimum,7.23193
+Diabetes,0,ako-onda-inace,proizvod,5.28189
+Diabetes,0,ako-onda-inace,ucestalost,3.90511
+Diabetes,0,ekvivalencija,Frank,4.03598
+Diabetes,0,ekvivalencija,linearni,4.65632
+Diabetes,0,ekvivalencija,minimum,22.4891
+Diabetes,0,ekvivalencija,proizvod,7.87129
+Diabetes,0,ekvivalencija,ucestalost,4.03615
+Diabetes,1,ako-onda-inace,Frank,4.17298
+Diabetes,1,ako-onda-inace,linearni,4.42343
+Diabetes,1,ako-onda-inace,minimum,7.90082
+Diabetes,1,ako-onda-inace,proizvod,5.70548
+Diabetes,1,ako-onda-inace,ucestalost,4.31445
+Diabetes,1,ekvivalencija,Frank,3.68393
+Diabetes,1,ekvivalencija,linearni,4.11046
+Diabetes,1,ekvivalencija,minimum,20.7891
+Diabetes,1,ekvivalencija,proizvod,9.91749
+Diabetes,1,ekvivalencija,ucestalost,3.97636
+Diabetes,2,ako-onda-inace,Frank,4.31834
+Diabetes,2,ako-onda-inace,linearni,4.54542
+Diabetes,2,ako-onda-inace,minimum,7.46804
+Diabetes,2,ako-onda-inace,proizvod,5.56957
+Diabetes,2,ako-onda-inace,ucestalost,4.27438
+Diabetes,2,ekvivalencija,Frank,3.54667
+Diabetes,2,ekvivalencija,linearni,4.17344
+Diabetes,2,ekvivalencija,minimum,21.5209
+Diabetes,2,ekvivalencija,proizvod,9.14965
+Diabetes,2,ekvivalencija,ucestalost,3.52988
+Diabetes,3,ako-onda-inace,Frank,3.94249
+Diabetes,3,ako-onda-inace,linearni,4.09874
+Diabetes,3,ako-onda-inace,minimum,6.79023
+Diabetes,3,ako-onda-inace,proizvod,5.19957
+Diabetes,3,ako-onda-inace,ucestalost,3.96781
+Diabetes,3,ekvivalencija,Frank,4.20474
+Diabetes,3,ekvivalencija,linearni,4.54731
+Diabetes,3,ekvivalencija,minimum,22.1569
+Diabetes,3,ekvivalencija,proizvod,7.96072
+Diabetes,3,ekvivalencija,ucestalost,4.37991
+Diabetes,4,ako-onda-inace,Frank,3.75526
+Diabetes,4,ako-onda-inace,linearni,3.93418
+Diabetes,4,ako-onda-inace,minimum,7.38657
+Diabetes,4,ako-onda-inace,proizvod,5.6088
+Diabetes,4,ako-onda-inace,ucestalost,3.84027
+Diabetes,4,ekvivalencija,Frank,3.58002
+Diabetes,4,ekvivalencija,linearni,3.93808
+Diabetes,4,ekvivalencija,minimum,20.6304
+Diabetes,4,ekvivalencija,proizvod,9.80474
+Diabetes,4,ekvivalencija,ucestalost,3.75021
+Diabetes,5,ako-onda-inace,Frank,4.70099
+Diabetes,5,ako-onda-inace,linearni,5.04458
+Diabetes,5,ako-onda-inace,minimum,9.03008
+Diabetes,5,ako-onda-inace,proizvod,7.10183
+Diabetes,5,ako-onda-inace,ucestalost,4.76683
+Diabetes,5,ekvivalencija,Frank,3.98811
+Diabetes,5,ekvivalencija,linearni,4.93635
+Diabetes,5,ekvivalencija,minimum,21.2497
+Diabetes,5,ekvivalencija,proizvod,9.86557
+Diabetes,5,ekvivalencija,ucestalost,4.19539
+Diabetes,6,ako-onda-inace,Frank,3.7896
+Diabetes,6,ako-onda-inace,linearni,3.90057
+Diabetes,6,ako-onda-inace,minimum,7.32211
+Diabetes,6,ako-onda-inace,proizvod,5.34547
+Diabetes,6,ako-onda-inace,ucestalost,3.72151
+Diabetes,6,ekvivalencija,Frank,3.57557
+Diabetes,6,ekvivalencija,linearni,3.96165
+Diabetes,6,ekvivalencija,minimum,20.9814
+Diabetes,6,ekvivalencija,proizvod,9.22769
+Diabetes,6,ekvivalencija,ucestalost,3.47649
+Diabetes,7,ako-onda-inace,Frank,3.11642
+Diabetes,7,ako-onda-inace,linearni,3.43169
+Diabetes,7,ako-onda-inace,minimum,6.59991
+Diabetes,7,ako-onda-inace,proizvod,4.15813
+Diabetes,7,ako-onda-inace,ucestalost,3.1668
+Diabetes,7,ekvivalencija,Frank,3.92374
+Diabetes,7,ekvivalencija,linearni,4.34371
+Diabetes,7,ekvivalencija,minimum,22.3065
+Diabetes,7,ekvivalencija,proizvod,8.45267
+Diabetes,7,ekvivalencija,ucestalost,4.01303
+Diabetes,8,ako-onda-inace,Frank,3.15686
+Diabetes,8,ako-onda-inace,linearni,3.56345
+Diabetes,8,ako-onda-inace,minimum,7.79718
+Diabetes,8,ako-onda-inace,proizvod,5.19466
+Diabetes,8,ako-onda-inace,ucestalost,3.30486
+Diabetes,8,ekvivalencija,Frank,3.50078
+Diabetes,8,ekvivalencija,linearni,4.26162
+Diabetes,8,ekvivalencija,minimum,21.1539
+Diabetes,8,ekvivalencija,proizvod,9.64619
+Diabetes,8,ekvivalencija,ucestalost,3.70112
+Diabetes,9,ako-onda-inace,Frank,3.31939
+Diabetes,9,ako-onda-inace,linearni,3.5553
+Diabetes,9,ako-onda-inace,minimum,7.63903
+Diabetes,9,ako-onda-inace,proizvod,5.73123
+Diabetes,9,ako-onda-inace,ucestalost,3.49294
+Diabetes,9,ekvivalencija,Frank,3.4263
+Diabetes,9,ekvivalencija,linearni,3.80221
+Diabetes,9,ekvivalencija,minimum,19.972
+Diabetes,9,ekvivalencija,proizvod,10.3644
+Diabetes,9,ekvivalencija,ucestalost,4.00223
+Diabetes,10,ako-onda-inace,Frank,4.02561
+Diabetes,10,ako-onda-inace,linearni,4.35035
+Diabetes,10,ako-onda-inace,minimum,7.69367
+Diabetes,10,ako-onda-inace,proizvod,5.69324
+Diabetes,10,ako-onda-inace,ucestalost,4.12631
+Diabetes,10,ekvivalencija,Frank,4.10641
+Diabetes,10,ekvivalencija,linearni,4.76887
+Diabetes,10,ekvivalencija,minimum,21.2338
+Diabetes,10,ekvivalencija,proizvod,9.47794
+Diabetes,10,ekvivalencija,ucestalost,4.14008
+Diabetes,11,ako-onda-inace,Frank,3.32801
+Diabetes,11,ako-onda-inace,linearni,3.64825
+Diabetes,11,ako-onda-inace,minimum,6.98145
+Diabetes,11,ako-onda-inace,proizvod,5.07111
+Diabetes,11,ako-onda-inace,ucestalost,3.36853
+Diabetes,11,ekvivalencija,Frank,3.78114
+Diabetes,11,ekvivalencija,linearni,4.49183
+Diabetes,11,ekvivalencija,minimum,22.2612
+Diabetes,11,ekvivalencija,proizvod,9.02817
+Diabetes,11,ekvivalencija,ucestalost,3.80939
+Diabetes,12,ako-onda-inace,Frank,3.9295
+Diabetes,12,ako-onda-inace,linearni,4.06487
+Diabetes,12,ako-onda-inace,minimum,7.22352
+Diabetes,12,ako-onda-inace,proizvod,5.50169
+Diabetes,12,ako-onda-inace,ucestalost,3.98302
+Diabetes,12,ekvivalencija,Frank,3.98918
+Diabetes,12,ekvivalencija,linearni,4.42239
+Diabetes,12,ekvivalencija,minimum,21.766
+Diabetes,12,ekvivalencija,proizvod,8.99426
+Diabetes,12,ekvivalencija,ucestalost,3.82715
+Diabetes,13,ako-onda-inace,Frank,4.64082
+Diabetes,13,ako-onda-inace,linearni,4.84932
+Diabetes,13,ako-onda-inace,minimum,8.71536
+Diabetes,13,ako-onda-inace,proizvod,6.76954
+Diabetes,13,ako-onda-inace,ucestalost,4.59657
+Diabetes,13,ekvivalencija,Frank,3.59169
+Diabetes,13,ekvivalencija,linearni,4.32832
+Diabetes,13,ekvivalencija,minimum,21.6295
+Diabetes,13,ekvivalencija,proizvod,9.80535
+Diabetes,13,ekvivalencija,ucestalost,3.5309
+Diabetes,14,ako-onda-inace,Frank,3.5925
+Diabetes,14,ako-onda-inace,linearni,3.73206
+Diabetes,14,ako-onda-inace,minimum,6.95244
+Diabetes,14,ako-onda-inace,proizvod,5.05973
+Diabetes,14,ako-onda-inace,ucestalost,3.638
+Diabetes,14,ekvivalencija,Frank,3.62557
+Diabetes,14,ekvivalencija,linearni,4.05982
+Diabetes,14,ekvivalencija,minimum,21.279
+Diabetes,14,ekvivalencija,proizvod,9.7818
+Diabetes,14,ekvivalencija,ucestalost,3.62357
+Diabetes,15,ako-onda-inace,Frank,2.77727
+Diabetes,15,ako-onda-inace,linearni,3.09504
+Diabetes,15,ako-onda-inace,minimum,7.46537
+Diabetes,15,ako-onda-inace,proizvod,5.16132
+Diabetes,15,ako-onda-inace,ucestalost,2.902
+Diabetes,15,ekvivalencija,Frank,3.12453
+Diabetes,15,ekvivalencija,linearni,3.66291
+Diabetes,15,ekvivalencija,minimum,20.8061
+Diabetes,15,ekvivalencija,proizvod,9.81108
+Diabetes,15,ekvivalencija,ucestalost,3.18841
+Diabetes,16,ako-onda-inace,Frank,3.8606
+Diabetes,16,ako-onda-inace,linearni,4.35
+Diabetes,16,ako-onda-inace,minimum,8.44861
+Diabetes,16,ako-onda-inace,proizvod,5.80959
+Diabetes,16,ako-onda-inace,ucestalost,3.91735
+Diabetes,16,ekvivalencija,Frank,3.83553
+Diabetes,16,ekvivalencija,linearni,4.83711
+Diabetes,16,ekvivalencija,minimum,20.6264
+Diabetes,16,ekvivalencija,proizvod,10.2426
+Diabetes,16,ekvivalencija,ucestalost,3.97572
+Diabetes,17,ako-onda-inace,Frank,4.70474
+Diabetes,17,ako-onda-inace,linearni,4.80726
+Diabetes,17,ako-onda-inace,minimum,7.50841
+Diabetes,17,ako-onda-inace,proizvod,5.7108
+Diabetes,17,ako-onda-inace,ucestalost,4.73697
+Diabetes,17,ekvivalencija,Frank,4.6103
+Diabetes,17,ekvivalencija,linearni,5.16121
+Diabetes,17,ekvivalencija,minimum,21.8813
+Diabetes,17,ekvivalencija,proizvod,9.02647
+Diabetes,17,ekvivalencija,ucestalost,4.57034
+Diabetes,18,ako-onda-inace,Frank,3.82188
+Diabetes,18,ako-onda-inace,linearni,3.98408
+Diabetes,18,ako-onda-inace,minimum,7.22127
+Diabetes,18,ako-onda-inace,proizvod,5.26406
+Diabetes,18,ako-onda-inace,ucestalost,3.8948
+Diabetes,18,ekvivalencija,Frank,3.91691
+Diabetes,18,ekvivalencija,linearni,4.22575
+Diabetes,18,ekvivalencija,minimum,21.4075
+Diabetes,18,ekvivalencija,proizvod,8.87067
+Diabetes,18,ekvivalencija,ucestalost,3.94586
+Diabetes,19,ako-onda-inace,Frank,4.23448
+Diabetes,19,ako-onda-inace,linearni,4.45493
+Diabetes,19,ako-onda-inace,minimum,7.85726
+Diabetes,19,ako-onda-inace,proizvod,5.62969
+Diabetes,19,ako-onda-inace,ucestalost,4.34124
+Diabetes,19,ekvivalencija,Frank,3.54946
+Diabetes,19,ekvivalencija,linearni,4.01148
+Diabetes,19,ekvivalencija,minimum,21.1936
+Diabetes,19,ekvivalencija,proizvod,9.81104
+Diabetes,19,ekvivalencija,ucestalost,3.68141
+Diabetes,20,ako-onda-inace,Frank,2.8567
+Diabetes,20,ako-onda-inace,linearni,2.99279
+Diabetes,20,ako-onda-inace,minimum,6.83563
+Diabetes,20,ako-onda-inace,proizvod,4.51685
+Diabetes,20,ako-onda-inace,ucestalost,2.99275
+Diabetes,20,ekvivalencija,Frank,3.60879
+Diabetes,20,ekvivalencija,linearni,4.01518
+Diabetes,20,ekvivalencija,minimum,21.0968
+Diabetes,20,ekvivalencija,proizvod,10.7595
+Diabetes,20,ekvivalencija,ucestalost,3.91184
+Diabetes,21,ako-onda-inace,Frank,2.89833
+Diabetes,21,ako-onda-inace,linearni,3.42289
+Diabetes,21,ako-onda-inace,minimum,7.09872
+Diabetes,21,ako-onda-inace,proizvod,4.3852
+Diabetes,21,ako-onda-inace,ucestalost,2.80416
+Diabetes,21,ekvivalencija,Frank,3.32825
+Diabetes,21,ekvivalencija,linearni,4.31644
+Diabetes,21,ekvivalencija,minimum,20.8177
+Diabetes,21,ekvivalencija,proizvod,9.37312
+Diabetes,21,ekvivalencija,ucestalost,3.36616
+Diabetes,22,ako-onda-inace,Frank,3.75316
+Diabetes,22,ako-onda-inace,linearni,4.08828
+Diabetes,22,ako-onda-inace,minimum,7.56865
+Diabetes,22,ako-onda-inace,proizvod,5.32376
+Diabetes,22,ako-onda-inace,ucestalost,3.83903
+Diabetes,22,ekvivalencija,Frank,3.60913
+Diabetes,22,ekvivalencija,linearni,4.33303
+Diabetes,22,ekvivalencija,minimum,21.4727
+Diabetes,22,ekvivalencija,proizvod,9.57027
+Diabetes,22,ekvivalencija,ucestalost,3.73465
+Diabetes,23,ako-onda-inace,Frank,4.92943
+Diabetes,23,ako-onda-inace,linearni,5.29606
+Diabetes,23,ako-onda-inace,minimum,8.48489
+Diabetes,23,ako-onda-inace,proizvod,6.11353
+Diabetes,23,ako-onda-inace,ucestalost,5.10525
+Diabetes,23,ekvivalencija,Frank,4.14883
+Diabetes,23,ekvivalencija,linearni,5.18881
+Diabetes,23,ekvivalencija,minimum,20.8457
+Diabetes,23,ekvivalencija,proizvod,10.8235
+Diabetes,23,ekvivalencija,ucestalost,4.2721
+Diabetes,24,ako-onda-inace,Frank,3.50977
+Diabetes,24,ako-onda-inace,linearni,3.84288
+Diabetes,24,ako-onda-inace,minimum,7.89997
+Diabetes,24,ako-onda-inace,proizvod,5.60498
+Diabetes,24,ako-onda-inace,ucestalost,3.65713
+Diabetes,24,ekvivalencija,Frank,3.9719
+Diabetes,24,ekvivalencija,linearni,4.63456
+Diabetes,24,ekvivalencija,minimum,22.3882
+Diabetes,24,ekvivalencija,proizvod,9.20839
+Diabetes,24,ekvivalencija,ucestalost,4.25771
+Diabetes,25,ako-onda-inace,Frank,3.1476
+Diabetes,25,ako-onda-inace,linearni,3.33926
+Diabetes,25,ako-onda-inace,minimum,7.31144
+Diabetes,25,ako-onda-inace,proizvod,5.57851
+Diabetes,25,ako-onda-inace,ucestalost,3.12798
+Diabetes,25,ekvivalencija,Frank,3.77162
+Diabetes,25,ekvivalencija,linearni,4.10973
+Diabetes,25,ekvivalencija,minimum,21.8649
+Diabetes,25,ekvivalencija,proizvod,8.92872
+Diabetes,25,ekvivalencija,ucestalost,3.78345
+Diabetes,26,ako-onda-inace,Frank,3.59745
+Diabetes,26,ako-onda-inace,linearni,3.68315
+Diabetes,26,ako-onda-inace,minimum,6.38643
+Diabetes,26,ako-onda-inace,proizvod,4.68304
+Diabetes,26,ako-onda-inace,ucestalost,3.60701
+Diabetes,26,ekvivalencija,Frank,4.21238
+Diabetes,26,ekvivalencija,linearni,4.44893
+Diabetes,26,ekvivalencija,minimum,21.7194
+Diabetes,26,ekvivalencija,proizvod,8.36923
+Diabetes,26,ekvivalencija,ucestalost,4.3662
+Diabetes,27,ako-onda-inace,Frank,4.5192
+Diabetes,27,ako-onda-inace,linearni,4.78062
+Diabetes,27,ako-onda-inace,minimum,8.66619
+Diabetes,27,ako-onda-inace,proizvod,6.72928
+Diabetes,27,ako-onda-inace,ucestalost,4.55926
+Diabetes,27,ekvivalencija,Frank,3.82655
+Diabetes,27,ekvivalencija,linearni,4.63345
+Diabetes,27,ekvivalencija,minimum,20.9012
+Diabetes,27,ekvivalencija,proizvod,9.99988
+Diabetes,27,ekvivalencija,ucestalost,4.07641
+Diabetes,28,ako-onda-inace,Frank,4.22659
+Diabetes,28,ako-onda-inace,linearni,4.45226
+Diabetes,28,ako-onda-inace,minimum,8.35947
+Diabetes,28,ako-onda-inace,proizvod,6.52543
+Diabetes,28,ako-onda-inace,ucestalost,4.28883
+Diabetes,28,ekvivalencija,Frank,3.80505
+Diabetes,28,ekvivalencija,linearni,4.14011
+Diabetes,28,ekvivalencija,minimum,21.3246
+Diabetes,28,ekvivalencija,proizvod,9.80691
+Diabetes,28,ekvivalencija,ucestalost,4.02231
+Diabetes,29,ako-onda-inace,Frank,3.35934
+Diabetes,29,ako-onda-inace,linearni,3.81968
+Diabetes,29,ako-onda-inace,minimum,6.99768
+Diabetes,29,ako-onda-inace,proizvod,4.33274
+Diabetes,29,ako-onda-inace,ucestalost,3.5335
+Diabetes,29,ekvivalencija,Frank,4.02661
+Diabetes,29,ekvivalencija,linearni,4.79065
+Diabetes,29,ekvivalencija,minimum,20.0497
+Diabetes,29,ekvivalencija,proizvod,10.6492
+Diabetes,29,ekvivalencija,ucestalost,4.21095
+Diabetes,30,ako-onda-inace,Frank,4.55651
+Diabetes,30,ako-onda-inace,linearni,4.66776
+Diabetes,30,ako-onda-inace,minimum,8.2207
+Diabetes,30,ako-onda-inace,proizvod,6.78548
+Diabetes,30,ako-onda-inace,ucestalost,4.54422
+Diabetes,30,ekvivalencija,Frank,4.0181
+Diabetes,30,ekvivalencija,linearni,4.48751
+Diabetes,30,ekvivalencija,minimum,20.7199
+Diabetes,30,ekvivalencija,proizvod,9.8364
+Diabetes,30,ekvivalencija,ucestalost,3.83905
+Diabetes,31,ako-onda-inace,Frank,3.61259
+Diabetes,31,ako-onda-inace,linearni,3.87738
+Diabetes,31,ako-onda-inace,minimum,8.30277
+Diabetes,31,ako-onda-inace,proizvod,6.13918
+Diabetes,31,ako-onda-inace,ucestalost,3.68567
+Diabetes,31,ekvivalencija,Frank,4.01781
+Diabetes,31,ekvivalencija,linearni,4.56063
+Diabetes,31,ekvivalencija,minimum,22.0209
+Diabetes,31,ekvivalencija,proizvod,9.93185
+Diabetes,31,ekvivalencija,ucestalost,4.03909
+Diabetes,32,ako-onda-inace,Frank,3.25608
+Diabetes,32,ako-onda-inace,linearni,3.59732
+Diabetes,32,ako-onda-inace,minimum,7.75847
+Diabetes,32,ako-onda-inace,proizvod,5.30996
+Diabetes,32,ako-onda-inace,ucestalost,3.49679
+Diabetes,32,ekvivalencija,Frank,3.74816
+Diabetes,32,ekvivalencija,linearni,4.40985
+Diabetes,32,ekvivalencija,minimum,20.5409
+Diabetes,32,ekvivalencija,proizvod,10.9973
+Diabetes,32,ekvivalencija,ucestalost,4.22843
+Diabetes,33,ako-onda-inace,Frank,4.17815
+Diabetes,33,ako-onda-inace,linearni,4.4817
+Diabetes,33,ako-onda-inace,minimum,7.64067
+Diabetes,33,ako-onda-inace,proizvod,5.5766
+Diabetes,33,ako-onda-inace,ucestalost,4.21463
+Diabetes,33,ekvivalencija,Frank,4.12584
+Diabetes,33,ekvivalencija,linearni,4.83203
+Diabetes,33,ekvivalencija,minimum,22.0945
+Diabetes,33,ekvivalencija,proizvod,9.26095
+Diabetes,33,ekvivalencija,ucestalost,4.12173
+Diabetes,34,ako-onda-inace,Frank,4.35047
+Diabetes,34,ako-onda-inace,linearni,4.55275
+Diabetes,34,ako-onda-inace,minimum,7.22938
+Diabetes,34,ako-onda-inace,proizvod,5.47287
+Diabetes,34,ako-onda-inace,ucestalost,4.42727
+Diabetes,34,ekvivalencija,Frank,4.58849
+Diabetes,34,ekvivalencija,linearni,4.99826
+Diabetes,34,ekvivalencija,minimum,21.6899
+Diabetes,34,ekvivalencija,proizvod,9.22106
+Diabetes,34,ekvivalencija,ucestalost,4.64024
+Diabetes,35,ako-onda-inace,Frank,3.30135
+Diabetes,35,ako-onda-inace,linearni,3.85914
+Diabetes,35,ako-onda-inace,minimum,7.91438
+Diabetes,35,ako-onda-inace,proizvod,5.0872
+Diabetes,35,ako-onda-inace,ucestalost,3.41993
+Diabetes,35,ekvivalencija,Frank,3.72196
+Diabetes,35,ekvivalencija,linearni,4.65869
+Diabetes,35,ekvivalencija,minimum,20.5311
+Diabetes,35,ekvivalencija,proizvod,10.036
+Diabetes,35,ekvivalencija,ucestalost,3.92998
+Diabetes,36,ako-onda-inace,Frank,3.95345
+Diabetes,36,ako-onda-inace,linearni,3.89306
+Diabetes,36,ako-onda-inace,minimum,6.61727
+Diabetes,36,ako-onda-inace,proizvod,5.25476
+Diabetes,36,ako-onda-inace,ucestalost,3.82283
+Diabetes,36,ekvivalencija,Frank,4.06166
+Diabetes,36,ekvivalencija,linearni,4.21
+Diabetes,36,ekvivalencija,minimum,21.8654
+Diabetes,36,ekvivalencija,proizvod,8.83565
+Diabetes,36,ekvivalencija,ucestalost,4.01
+Diabetes,37,ako-onda-inace,Frank,3.22035
+Diabetes,37,ako-onda-inace,linearni,3.56943
+Diabetes,37,ako-onda-inace,minimum,7.47938
+Diabetes,37,ako-onda-inace,proizvod,5.1875
+Diabetes,37,ako-onda-inace,ucestalost,3.20329
+Diabetes,37,ekvivalencija,Frank,3.56665
+Diabetes,37,ekvivalencija,linearni,4.23513
+Diabetes,37,ekvivalencija,minimum,21.8687
+Diabetes,37,ekvivalencija,proizvod,9.00581
+Diabetes,37,ekvivalencija,ucestalost,3.52743
+Diabetes,38,ako-onda-inace,Frank,4.11459
+Diabetes,38,ako-onda-inace,linearni,4.57119
+Diabetes,38,ako-onda-inace,minimum,8.75036
+Diabetes,38,ako-onda-inace,proizvod,6.14919
+Diabetes,38,ako-onda-inace,ucestalost,4.16204
+Diabetes,38,ekvivalencija,Frank,4.28137
+Diabetes,38,ekvivalencija,linearni,5.16891
+Diabetes,38,ekvivalencija,minimum,20.1921
+Diabetes,38,ekvivalencija,proizvod,9.8181
+Diabetes,38,ekvivalencija,ucestalost,4.56766
+Diabetes,39,ako-onda-inace,Frank,3.4012
+Diabetes,39,ako-onda-inace,linearni,4.13027
+Diabetes,39,ako-onda-inace,minimum,8.35415
+Diabetes,39,ako-onda-inace,proizvod,5.23719
+Diabetes,39,ako-onda-inace,ucestalost,3.48205
+Diabetes,39,ekvivalencija,Frank,3.61858
+Diabetes,39,ekvivalencija,linearni,4.81153
+Diabetes,39,ekvivalencija,minimum,21.2747
+Diabetes,39,ekvivalencija,proizvod,9.91817
+Diabetes,39,ekvivalencija,ucestalost,3.8191
+Iris,0,ako-onda-inace,Frank,4.81421
+Iris,0,ako-onda-inace,linearni,5.02558
+Iris,0,ako-onda-inace,minimum,10.9142
+Iris,0,ako-onda-inace,proizvod,10.5423
+Iris,0,ako-onda-inace,ucestalost,4.44248
+Iris,0,ekvivalencija,Frank,6.07857
+Iris,0,ekvivalencija,linearni,6.34036
+Iris,0,ekvivalencija,minimum,22.1693
+Iris,0,ekvivalencija,proizvod,16.9808
+Iris,0,ekvivalencija,ucestalost,5.04997
+Iris,1,ako-onda-inace,Frank,4.7378
+Iris,1,ako-onda-inace,linearni,5.15499
+Iris,1,ako-onda-inace,minimum,11.1238
+Iris,1,ako-onda-inace,proizvod,10.3566
+Iris,1,ako-onda-inace,ucestalost,3.6018
+Iris,1,ekvivalencija,Frank,5.86115
+Iris,1,ekvivalencija,linearni,6.86181
+Iris,1,ekvivalencija,minimum,20.4997
+Iris,1,ekvivalencija,proizvod,16.3374
+Iris,1,ekvivalencija,ucestalost,3.96825
+Iris,2,ako-onda-inace,Frank,5.86295
+Iris,2,ako-onda-inace,linearni,6.18866
+Iris,2,ako-onda-inace,minimum,11.9547
+Iris,2,ako-onda-inace,proizvod,10.8834
+Iris,2,ako-onda-inace,ucestalost,5.32726
+Iris,2,ekvivalencija,Frank,7.35927
+Iris,2,ekvivalencija,linearni,7.55224
+Iris,2,ekvivalencija,minimum,20.6937
+Iris,2,ekvivalencija,proizvod,17.1586
+Iris,2,ekvivalencija,ucestalost,6.65491
+Iris,3,ako-onda-inace,Frank,3.63767
+Iris,3,ako-onda-inace,linearni,4.0747
+Iris,3,ako-onda-inace,minimum,10.6281
+Iris,3,ako-onda-inace,proizvod,10.1985
+Iris,3,ako-onda-inace,ucestalost,2.47012
+Iris,3,ekvivalencija,Frank,4.95892
+Iris,3,ekvivalencija,linearni,5.62836
+Iris,3,ekvivalencija,minimum,19.0417
+Iris,3,ekvivalencija,proizvod,17.0688
+Iris,3,ekvivalencija,ucestalost,2.9806
+Iris,4,ako-onda-inace,Frank,4.48516
+Iris,4,ako-onda-inace,linearni,4.87994
+Iris,4,ako-onda-inace,minimum,10.9171
+Iris,4,ako-onda-inace,proizvod,10.3718
+Iris,4,ako-onda-inace,ucestalost,3.26279
+Iris,4,ekvivalencija,Frank,6.03153
+Iris,4,ekvivalencija,linearni,6.45212
+Iris,4,ekvivalencija,minimum,18.6302
+Iris,4,ekvivalencija,proizvod,17.3409
+Iris,4,ekvivalencija,ucestalost,4.21517
+Iris,5,ako-onda-inace,Frank,5.22398
+Iris,5,ako-onda-inace,linearni,5.69656
+Iris,5,ako-onda-inace,minimum,11.3796
+Iris,5,ako-onda-inace,proizvod,10.6362
+Iris,5,ako-onda-inace,ucestalost,4.83343
+Iris,5,ekvivalencija,Frank,6.47099
+Iris,5,ekvivalencija,linearni,6.88209
+Iris,5,ekvivalencija,minimum,18.8771
+Iris,5,ekvivalencija,proizvod,16.575
+Iris,5,ekvivalencija,ucestalost,5.61434
+Iris,6,ako-onda-inace,Frank,5.43585
+Iris,6,ako-onda-inace,linearni,5.74959
+Iris,6,ako-onda-inace,minimum,10.7799
+Iris,6,ako-onda-inace,proizvod,10.2276
+Iris,6,ako-onda-inace,ucestalost,4.53067
+Iris,6,ekvivalencija,Frank,6.14136
+Iris,6,ekvivalencija,linearni,6.86082
+Iris,6,ekvivalencija,minimum,19.8354
+Iris,6,ekvivalencija,proizvod,15.9782
+Iris,6,ekvivalencija,ucestalost,5.16167
+Iris,7,ako-onda-inace,Frank,5.88157
+Iris,7,ako-onda-inace,linearni,6.04566
+Iris,7,ako-onda-inace,minimum,10.2234
+Iris,7,ako-onda-inace,proizvod,10.1234
+Iris,7,ako-onda-inace,ucestalost,4.99804
+Iris,7,ekvivalencija,Frank,7.18068
+Iris,7,ekvivalencija,linearni,7.611
+Iris,7,ekvivalencija,minimum,20.4174
+Iris,7,ekvivalencija,proizvod,14.7535
+Iris,7,ekvivalencija,ucestalost,4.95591
+Iris,8,ako-onda-inace,Frank,5.81396
+Iris,8,ako-onda-inace,linearni,6.04097
+Iris,8,ako-onda-inace,minimum,12.0811
+Iris,8,ako-onda-inace,proizvod,11.81
+Iris,8,ako-onda-inace,ucestalost,4.94611
+Iris,8,ekvivalencija,Frank,6.94264
+Iris,8,ekvivalencija,linearni,7.70279
+Iris,8,ekvivalencija,minimum,21.7049
+Iris,8,ekvivalencija,proizvod,18.0499
+Iris,8,ekvivalencija,ucestalost,5.67901
+Iris,9,ako-onda-inace,Frank,6.26228
+Iris,9,ako-onda-inace,linearni,6.47733
+Iris,9,ako-onda-inace,minimum,12.1644
+Iris,9,ako-onda-inace,proizvod,12.1779
+Iris,9,ako-onda-inace,ucestalost,6.02783
+Iris,9,ekvivalencija,Frank,7.64345
+Iris,9,ekvivalencija,linearni,8.16897
+Iris,9,ekvivalencija,minimum,23.2628
+Iris,9,ekvivalencija,proizvod,18.4058
+Iris,9,ekvivalencija,ucestalost,6.87243
+Iris,10,ako-onda-inace,Frank,3.96558
+Iris,10,ako-onda-inace,linearni,4.67399
+Iris,10,ako-onda-inace,minimum,10.4321
+Iris,10,ako-onda-inace,proizvod,9.33636
+Iris,10,ako-onda-inace,ucestalost,3.72526
+Iris,10,ekvivalencija,Frank,5.90457
+Iris,10,ekvivalencija,linearni,6.86862
+Iris,10,ekvivalencija,minimum,19.8707
+Iris,10,ekvivalencija,proizvod,15.0863
+Iris,10,ekvivalencija,ucestalost,5.10288
+Iris,11,ako-onda-inace,Frank,5.54491
+Iris,11,ako-onda-inace,linearni,5.95281
+Iris,11,ako-onda-inace,minimum,11.7382
+Iris,11,ako-onda-inace,proizvod,10.5386
+Iris,11,ako-onda-inace,ucestalost,4.89614
+Iris,11,ekvivalencija,Frank,6.55414
+Iris,11,ekvivalencija,linearni,7.40828
+Iris,11,ekvivalencija,minimum,21.7931
+Iris,11,ekvivalencija,proizvod,16.579
+Iris,11,ekvivalencija,ucestalost,5.097
+Iris,12,ako-onda-inace,Frank,5.67802
+Iris,12,ako-onda-inace,linearni,6.15937
+Iris,12,ako-onda-inace,minimum,13.1609
+Iris,12,ako-onda-inace,proizvod,11.8805
+Iris,12,ako-onda-inace,ucestalost,5.21556
+Iris,12,ekvivalencija,Frank,6.97849
+Iris,12,ekvivalencija,linearni,7.53767
+Iris,12,ekvivalencija,minimum,21.1523
+Iris,12,ekvivalencija,proizvod,18.9384
+Iris,12,ekvivalencija,ucestalost,6.5726
+Iris,13,ako-onda-inace,Frank,5.82724
+Iris,13,ako-onda-inace,linearni,6.00621
+Iris,13,ako-onda-inace,minimum,11.4717
+Iris,13,ako-onda-inace,proizvod,10.998
+Iris,13,ako-onda-inace,ucestalost,5.60553
+Iris,13,ekvivalencija,Frank,5.69591
+Iris,13,ekvivalencija,linearni,5.78306
+Iris,13,ekvivalencija,minimum,18.4245
+Iris,13,ekvivalencija,proizvod,16.9803
+Iris,13,ekvivalencija,ucestalost,5.1264
+Iris,14,ako-onda-inace,Frank,5.36366
+Iris,14,ako-onda-inace,linearni,5.21926
+Iris,14,ako-onda-inace,minimum,11.6823
+Iris,14,ako-onda-inace,proizvod,11.3766
+Iris,14,ako-onda-inace,ucestalost,4.66098
+Iris,14,ekvivalencija,Frank,6.6867
+Iris,14,ekvivalencija,linearni,6.73496
+Iris,14,ekvivalencija,minimum,23.4509
+Iris,14,ekvivalencija,proizvod,17.1437
+Iris,14,ekvivalencija,ucestalost,5.56731
+Iris,15,ako-onda-inace,Frank,7.48109
+Iris,15,ako-onda-inace,linearni,7.45458
+Iris,15,ako-onda-inace,minimum,12.1507
+Iris,15,ako-onda-inace,proizvod,12.0197
+Iris,15,ako-onda-inace,ucestalost,6.3688
+Iris,15,ekvivalencija,Frank,8.50548
+Iris,15,ekvivalencija,linearni,9.00771
+Iris,15,ekvivalencija,minimum,23.3745
+Iris,15,ekvivalencija,proizvod,16.9148
+Iris,15,ekvivalencija,ucestalost,6.45503
+Iris,16,ako-onda-inace,Frank,5.12926
+Iris,16,ako-onda-inace,linearni,5.35197
+Iris,16,ako-onda-inace,minimum,9.1603
+Iris,16,ako-onda-inace,proizvod,8.65107
+Iris,16,ako-onda-inace,ucestalost,6.0533
+Iris,16,ekvivalencija,Frank,6.71243
+Iris,16,ekvivalencija,linearni,6.92408
+Iris,16,ekvivalencija,minimum,17.9659
+Iris,16,ekvivalencija,proizvod,14.2481
+Iris,16,ekvivalencija,ucestalost,7.68959
+Iris,17,ako-onda-inace,Frank,4.96595
+Iris,17,ako-onda-inace,linearni,5.21918
+Iris,17,ako-onda-inace,minimum,10.5222
+Iris,17,ako-onda-inace,proizvod,10.0331
+Iris,17,ako-onda-inace,ucestalost,4.65608
+Iris,17,ekvivalencija,Frank,5.78406
+Iris,17,ekvivalencija,linearni,6.53071
+Iris,17,ekvivalencija,minimum,20.194
+Iris,17,ekvivalencija,proizvod,16.2212
+Iris,17,ekvivalencija,ucestalost,5.35567
+Iris,18,ako-onda-inace,Frank,4.84567
+Iris,18,ako-onda-inace,linearni,4.81645
+Iris,18,ako-onda-inace,minimum,10.7084
+Iris,18,ako-onda-inace,proizvod,11.0028
+Iris,18,ako-onda-inace,ucestalost,4.30433
+Iris,18,ekvivalencija,Frank,5.74935
+Iris,18,ekvivalencija,linearni,5.85738
+Iris,18,ekvivalencija,minimum,19.806
+Iris,18,ekvivalencija,proizvod,17.9587
+Iris,18,ekvivalencija,ucestalost,5.55556
+Iris,19,ako-onda-inace,Frank,4.58938
+Iris,19,ako-onda-inace,linearni,4.79748
+Iris,19,ako-onda-inace,minimum,10.3498
+Iris,19,ako-onda-inace,proizvod,9.78363
+Iris,19,ako-onda-inace,ucestalost,4.10739
+Iris,19,ekvivalencija,Frank,5.5576
+Iris,19,ekvivalencija,linearni,5.83773
+Iris,19,ekvivalencija,minimum,20.0294
+Iris,19,ekvivalencija,proizvod,16.6509
+Iris,19,ekvivalencija,ucestalost,4.50911
+Iris,20,ako-onda-inace,Frank,5.24103
+Iris,20,ako-onda-inace,linearni,5.21685
+Iris,20,ako-onda-inace,minimum,10.1646
+Iris,20,ako-onda-inace,proizvod,9.92604
+Iris,20,ako-onda-inace,ucestalost,5.57123
+Iris,20,ekvivalencija,Frank,4.75685
+Iris,20,ekvivalencija,linearni,4.76873
+Iris,20,ekvivalencija,minimum,20.7937
+Iris,20,ekvivalencija,proizvod,14.9735
+Iris,20,ekvivalencija,ucestalost,5.02646
+Iris,21,ako-onda-inace,Frank,5.37271
+Iris,21,ako-onda-inace,linearni,5.53327
+Iris,21,ako-onda-inace,minimum,9.97159
+Iris,21,ako-onda-inace,proizvod,10.0661
+Iris,21,ako-onda-inace,ucestalost,5.33608
+Iris,21,ekvivalencija,Frank,6.69824
+Iris,21,ekvivalencija,linearni,7.05192
+Iris,21,ekvivalencija,minimum,18.8948
+Iris,21,ekvivalencija,proizvod,15.9859
+Iris,21,ekvivalencija,ucestalost,6.83128
+Iris,22,ako-onda-inace,Frank,5.12565
+Iris,22,ako-onda-inace,linearni,5.30733
+Iris,22,ako-onda-inace,minimum,10.8769
+Iris,22,ako-onda-inace,proizvod,10.4739
+Iris,22,ako-onda-inace,ucestalost,5.0245
+Iris,22,ekvivalencija,Frank,6.64995
+Iris,22,ekvivalencija,linearni,7.17035
+Iris,22,ekvivalencija,minimum,22.2163
+Iris,22,ekvivalencija,proizvod,16.1403
+Iris,22,ekvivalencija,ucestalost,5.88477
+Iris,23,ako-onda-inace,Frank,7.15334
+Iris,23,ako-onda-inace,linearni,7.077
+Iris,23,ako-onda-inace,minimum,11.2826
+Iris,23,ako-onda-inace,proizvod,11.5912
+Iris,23,ako-onda-inace,ucestalost,6.72154
+Iris,23,ekvivalencija,Frank,6.4622
+Iris,23,ekvivalencija,linearni,6.07683
+Iris,23,ekvivalencija,minimum,19.4709
+Iris,23,ekvivalencija,proizvod,16.7995
+Iris,23,ekvivalencija,ucestalost,6.17284
+Iris,24,ako-onda-inace,Frank,4.35457
+Iris,24,ako-onda-inace,linearni,4.79215
+Iris,24,ako-onda-inace,minimum,11.0847
+Iris,24,ako-onda-inace,proizvod,10.4394
+Iris,24,ako-onda-inace,ucestalost,2.9659
+Iris,24,ekvivalencija,Frank,5.94206
+Iris,24,ekvivalencija,linearni,6.65129
+Iris,24,ekvivalencija,minimum,19.6649
+Iris,24,ekvivalencija,proizvod,17.9043
+Iris,24,ekvivalencija,ucestalost,4.05056
+Iris,25,ako-onda-inace,Frank,5.08643
+Iris,25,ako-onda-inace,linearni,5.3822
+Iris,25,ako-onda-inace,minimum,10.2871
+Iris,25,ako-onda-inace,proizvod,9.79124
+Iris,25,ako-onda-inace,ucestalost,4.71291
+Iris,25,ekvivalencija,Frank,6.18824
+Iris,25,ekvivalencija,linearni,6.57151
+Iris,25,ekvivalencija,minimum,19.0417
+Iris,25,ekvivalencija,proizvod,14.8076
+Iris,25,ekvivalencija,ucestalost,4.99118
+Iris,26,ako-onda-inace,Frank,5.66419
+Iris,26,ako-onda-inace,linearni,5.71752
+Iris,26,ako-onda-inace,minimum,10.9612
+Iris,26,ako-onda-inace,proizvod,10.8449
+Iris,26,ako-onda-inace,ucestalost,5.16069
+Iris,26,ekvivalencija,Frank,6.30055
+Iris,26,ekvivalencija,linearni,6.33439
+Iris,26,ekvivalencija,minimum,20.6937
+Iris,26,ekvivalencija,proizvod,15.9093
+Iris,26,ekvivalencija,ucestalost,5.66725
+Iris,27,ako-onda-inace,Frank,5.05054
+Iris,27,ako-onda-inace,linearni,5.30955
+Iris,27,ako-onda-inace,minimum,11.5177
+Iris,27,ako-onda-inace,proizvod,11.2254
+Iris,27,ako-onda-inace,ucestalost,4.21125
+Iris,27,ekvivalencija,Frank,5.92913
+Iris,27,ekvivalencija,linearni,6.2409
+Iris,27,ekvivalencija,minimum,20.6055
+Iris,27,ekvivalencija,proizvod,17.2502
+Iris,27,ekvivalencija,ucestalost,4.80306
+Iris,28,ako-onda-inace,Frank,4.01844
+Iris,28,ako-onda-inace,linearni,4.2719
+Iris,28,ako-onda-inace,minimum,10.0049
+Iris,28,ako-onda-inace,proizvod,9.71098
+Iris,28,ako-onda-inace,ucestalost,3.81246
+Iris,28,ekvivalencija,Frank,5.4238
+Iris,28,ekvivalencija,linearni,5.88699
+Iris,28,ekvivalencija,minimum,19.0123
+Iris,28,ekvivalencija,proizvod,15.3936
+Iris,28,ekvivalencija,ucestalost,4.63257
+Iris,29,ako-onda-inace,Frank,3.81147
+Iris,29,ako-onda-inace,linearni,4.20705
+Iris,29,ako-onda-inace,minimum,10.3576
+Iris,29,ako-onda-inace,proizvod,9.90118
+Iris,29,ako-onda-inace,ucestalost,3.25397
+Iris,29,ekvivalencija,Frank,4.71352
+Iris,29,ekvivalencija,linearni,5.32366
+Iris,29,ekvivalencija,minimum,20.2116
+Iris,29,ekvivalencija,proizvod,16.2479
+Iris,29,ekvivalencija,ucestalost,2.90417
+Iris,30,ako-onda-inace,Frank,6.13824
+Iris,30,ako-onda-inace,linearni,6.44465
+Iris,30,ako-onda-inace,minimum,12.2016
+Iris,30,ako-onda-inace,proizvod,11.7896
+Iris,30,ako-onda-inace,ucestalost,5.05291
+Iris,30,ekvivalencija,Frank,7.32892
+Iris,30,ekvivalencija,linearni,7.68844
+Iris,30,ekvivalencija,minimum,22.087
+Iris,30,ekvivalencija,proizvod,18.4397
+Iris,30,ekvivalencija,ucestalost,5.97884
+Iris,31,ako-onda-inace,Frank,5.24313
+Iris,31,ako-onda-inace,linearni,5.35127
+Iris,31,ako-onda-inace,minimum,11.4727
+Iris,31,ako-onda-inace,proizvod,10.7112
+Iris,31,ako-onda-inace,ucestalost,4.75995
+Iris,31,ekvivalencija,Frank,6.10032
+Iris,31,ekvivalencija,linearni,6.5773
+Iris,31,ekvivalencija,minimum,21.9929
+Iris,31,ekvivalencija,proizvod,15.847
+Iris,31,ekvivalencija,ucestalost,6.00235
+Iris,32,ako-onda-inace,Frank,6.38114
+Iris,32,ako-onda-inace,linearni,6.44052
+Iris,32,ako-onda-inace,minimum,13.4842
+Iris,32,ako-onda-inace,proizvod,12.4567
+Iris,32,ako-onda-inace,ucestalost,5.98276
+Iris,32,ekvivalencija,Frank,7.19931
+Iris,32,ekvivalencija,linearni,7.21334
+Iris,32,ekvivalencija,minimum,22.0929
+Iris,32,ekvivalencija,proizvod,19.1622
+Iris,32,ekvivalencija,ucestalost,6.0435
+Iris,33,ako-onda-inace,Frank,4.56331
+Iris,33,ako-onda-inace,linearni,4.9235
+Iris,33,ako-onda-inace,minimum,10.3635
+Iris,33,ako-onda-inace,proizvod,9.78954
+Iris,33,ako-onda-inace,ucestalost,4.48168
+Iris,33,ekvivalencija,Frank,4.78872
+Iris,33,ekvivalencija,linearni,5.35516
+Iris,33,ekvivalencija,minimum,20.435
+Iris,33,ekvivalencija,proizvod,14.97
+Iris,33,ekvivalencija,ucestalost,4.84421
+Iris,34,ako-onda-inace,Frank,4.58312
+Iris,34,ako-onda-inace,linearni,4.82725
+Iris,34,ako-onda-inace,minimum,8.34019
+Iris,34,ako-onda-inace,proizvod,9.01828
+Iris,34,ako-onda-inace,ucestalost,4.10445
+Iris,34,ekvivalencija,Frank,5.96943
+Iris,34,ekvivalencija,linearni,6.707
+Iris,34,ekvivalencija,minimum,19.953
+Iris,34,ekvivalencija,proizvod,13.3968
+Iris,34,ekvivalencija,ucestalost,4.89124
+Iris,35,ako-onda-inace,Frank,4.97749
+Iris,35,ako-onda-inace,linearni,5.25533
+Iris,35,ako-onda-inace,minimum,9.86381
+Iris,35,ako-onda-inace,proizvod,10.1297
+Iris,35,ako-onda-inace,ucestalost,4.09465
+Iris,35,ekvivalencija,Frank,5.91661
+Iris,35,ekvivalencija,linearni,6.62579
+Iris,35,ekvivalencija,minimum,19.5826
+Iris,35,ekvivalencija,proizvod,15.5944
+Iris,35,ekvivalencija,ucestalost,4.70899
+Iris,36,ako-onda-inace,Frank,6.94529
+Iris,36,ako-onda-inace,linearni,7.2828
+Iris,36,ako-onda-inace,minimum,13.4862
+Iris,36,ako-onda-inace,proizvod,12.5826
+Iris,36,ako-onda-inace,ucestalost,6.31589
+Iris,36,ekvivalencija,Frank,7.46893
+Iris,36,ekvivalencija,linearni,8.39919
+Iris,36,ekvivalencija,minimum,21.7049
+Iris,36,ekvivalencija,proizvod,20.1881
+Iris,36,ekvivalencija,ucestalost,6.5726
+Iris,37,ako-onda-inace,Frank,7.19315
+Iris,37,ako-onda-inace,linearni,7.4153
+Iris,37,ako-onda-inace,minimum,11.3953
+Iris,37,ako-onda-inace,proizvod,11.2644
+Iris,37,ako-onda-inace,ucestalost,7.34176
+Iris,37,ekvivalencija,Frank,6.09667
+Iris,37,ekvivalencija,linearni,7.02342
+Iris,37,ekvivalencija,minimum,17.7307
+Iris,37,ekvivalencija,proizvod,17.3548
+Iris,37,ekvivalencija,ucestalost,6.83128
+Iris,38,ako-onda-inace,Frank,5.44134
+Iris,38,ako-onda-inace,linearni,6.00967
+Iris,38,ako-onda-inace,minimum,11.2845
+Iris,38,ako-onda-inace,proizvod,10.5164
+Iris,38,ako-onda-inace,ucestalost,5.42328
+Iris,38,ekvivalencija,Frank,7.25927
+Iris,38,ekvivalencija,linearni,7.89969
+Iris,38,ekvivalencija,minimum,18.3422
+Iris,38,ekvivalencija,proizvod,16.7226
+Iris,38,ekvivalencija,ucestalost,7.17225
+Iris,39,ako-onda-inace,Frank,4.48923
+Iris,39,ako-onda-inace,linearni,4.76418
+Iris,39,ako-onda-inace,minimum,10.3047
+Iris,39,ako-onda-inace,proizvod,9.64158
+Iris,39,ako-onda-inace,ucestalost,4.25044
+Iris,39,ekvivalencija,Frank,5.65112
+Iris,39,ekvivalencija,linearni,5.70991
+Iris,39,ekvivalencija,minimum,20.3175
+Iris,39,ekvivalencija,proizvod,15.1743
+Iris,39,ekvivalencija,ucestalost,5.69077
+Diamonds,0,ako-onda-inace,Frank,0.940118
+Diamonds,0,ako-onda-inace,linearni,1.29879
+Diamonds,0,ako-onda-inace,minimum,7.08993
+Diamonds,0,ako-onda-inace,proizvod,6.95052
+Diamonds,0,ako-onda-inace,ucestalost,0.606466
+Diamonds,0,ekvivalencija,Frank,1.31783
+Diamonds,0,ekvivalencija,linearni,1.80737
+Diamonds,0,ekvivalencija,minimum,13.7931
+Diamonds,0,ekvivalencija,proizvod,14.4147
+Diamonds,0,ekvivalencija,ucestalost,0.640372
+Diamonds,1,ako-onda-inace,Frank,1.37519
+Diamonds,1,ako-onda-inace,linearni,1.65497
+Diamonds,1,ako-onda-inace,minimum,6.51032
+Diamonds,1,ako-onda-inace,proizvod,6.70156
+Diamonds,1,ako-onda-inace,ucestalost,1.26726
+Diamonds,1,ekvivalencija,Frank,1.40554
+Diamonds,1,ekvivalencija,linearni,1.85105
+Diamonds,1,ekvivalencija,minimum,13.4707
+Diamonds,1,ekvivalencija,proizvod,14.3903
+Diamonds,1,ekvivalencija,ucestalost,1.10072
+Diamonds,2,ako-onda-inace,Frank,1.96959
+Diamonds,2,ako-onda-inace,linearni,2.28364
+Diamonds,2,ako-onda-inace,minimum,6.77608
+Diamonds,2,ako-onda-inace,proizvod,6.34253
+Diamonds,2,ako-onda-inace,ucestalost,1.78264
+Diamonds,2,ekvivalencija,Frank,1.76053
+Diamonds,2,ekvivalencija,linearni,2.41746
+Diamonds,2,ekvivalencija,minimum,14.2229
+Diamonds,2,ekvivalencija,proizvod,14.8027
+Diamonds,2,ekvivalencija,ucestalost,1.44671
+Diamonds,3,ako-onda-inace,Frank,0.915205
+Diamonds,3,ako-onda-inace,linearni,1.33766
+Diamonds,3,ako-onda-inace,minimum,6.0529
+Diamonds,3,ako-onda-inace,proizvod,6.09618
+Diamonds,3,ako-onda-inace,ucestalost,0.728262
+Diamonds,3,ekvivalencija,Frank,1.42341
+Diamonds,3,ekvivalencija,linearni,2.05247
+Diamonds,3,ekvivalencija,minimum,13.7519
+Diamonds,3,ekvivalencija,proizvod,14.8112
+Diamonds,3,ekvivalencija,ucestalost,1.01352
+Diamonds,4,ako-onda-inace,Frank,1.27596
+Diamonds,4,ako-onda-inace,linearni,1.40029
+Diamonds,4,ako-onda-inace,minimum,5.99375
+Diamonds,4,ako-onda-inace,proizvod,6.09841
+Diamonds,4,ako-onda-inace,ucestalost,1.12224
+Diamonds,4,ekvivalencija,Frank,1.62381
+Diamonds,4,ekvivalencija,linearni,1.99759
+Diamonds,4,ekvivalencija,minimum,13.9378
+Diamonds,4,ekvivalencija,proizvod,13.828
+Diamonds,4,ekvivalencija,ucestalost,1.32751
+Diamonds,5,ako-onda-inace,Frank,0.95093
+Diamonds,5,ako-onda-inace,linearni,1.26203
+Diamonds,5,ako-onda-inace,minimum,7.27651
+Diamonds,5,ako-onda-inace,proizvod,7.00167
+Diamonds,5,ako-onda-inace,ucestalost,0.69149
+Diamonds,5,ekvivalencija,Frank,1.41249
+Diamonds,5,ekvivalencija,linearni,1.82146
+Diamonds,5,ekvivalencija,minimum,14.2155
+Diamonds,5,ekvivalencija,proizvod,13.8696
+Diamonds,5,ekvivalencija,ucestalost,0.886888
+Diamonds,6,ako-onda-inace,Frank,1.24717
+Diamonds,6,ako-onda-inace,linearni,1.50736
+Diamonds,6,ako-onda-inace,minimum,6.28381
+Diamonds,6,ako-onda-inace,proizvod,6.17706
+Diamonds,6,ako-onda-inace,ucestalost,1.04228
+Diamonds,6,ekvivalencija,Frank,1.56083
+Diamonds,6,ekvivalencija,linearni,2.05418
+Diamonds,6,ekvivalencija,minimum,13.7419
+Diamonds,6,ekvivalencija,proizvod,14.377
+Diamonds,6,ekvivalencija,ucestalost,1.18169
+Diamonds,7,ako-onda-inace,Frank,0.958615
+Diamonds,7,ako-onda-inace,linearni,1.26957
+Diamonds,7,ako-onda-inace,minimum,7.10427
+Diamonds,7,ako-onda-inace,proizvod,6.87882
+Diamonds,7,ako-onda-inace,ucestalost,0.629319
+Diamonds,7,ekvivalencija,Frank,1.26558
+Diamonds,7,ekvivalencija,linearni,1.80729
+Diamonds,7,ekvivalencija,minimum,13.7857
+Diamonds,7,ekvivalencija,proizvod,14.5747
+Diamonds,7,ekvivalencija,ucestalost,0.727064
+Diamonds,8,ako-onda-inace,Frank,0.82481
+Diamonds,8,ako-onda-inace,linearni,1.22845
+Diamonds,8,ako-onda-inace,minimum,6.74586
+Diamonds,8,ako-onda-inace,proizvod,6.36615
+Diamonds,8,ako-onda-inace,ucestalost,0.679685
+Diamonds,8,ekvivalencija,Frank,1.10929
+Diamonds,8,ekvivalencija,linearni,1.7467
+Diamonds,8,ekvivalencija,minimum,13.9956
+Diamonds,8,ekvivalencija,proizvod,14.4973
+Diamonds,8,ekvivalencija,ucestalost,0.819529
+Diamonds,9,ako-onda-inace,Frank,0.755186
+Diamonds,9,ako-onda-inace,linearni,1.08324
+Diamonds,9,ako-onda-inace,minimum,6.96385
+Diamonds,9,ako-onda-inace,proizvod,7.14561
+Diamonds,9,ako-onda-inace,ucestalost,0.605209
+Diamonds,9,ekvivalencija,Frank,1.17004
+Diamonds,9,ekvivalencija,linearni,1.6328
+Diamonds,9,ekvivalencija,minimum,14.0454
+Diamonds,9,ekvivalencija,proizvod,13.8331
+Diamonds,9,ekvivalencija,ucestalost,0.833443
+Housing,0,ako-onda-inace,Frank,3.19008
+Housing,0,ako-onda-inace,linearni,3.35404
+Housing,0,ako-onda-inace,minimum,7.8292
+Housing,0,ako-onda-inace,proizvod,5.79022
+Housing,0,ako-onda-inace,ucestalost,3.0073
+Housing,0,ekvivalencija,Frank,2.68188
+Housing,0,ekvivalencija,linearni,3.13812
+Housing,0,ekvivalencija,minimum,24.9061
+Housing,0,ekvivalencija,proizvod,8.36164
+Housing,0,ekvivalencija,ucestalost,2.38681
+Housing,1,ako-onda-inace,Frank,1.48573
+Housing,1,ako-onda-inace,linearni,1.91163
+Housing,1,ako-onda-inace,minimum,8.806
+Housing,1,ako-onda-inace,proizvod,6.61402
+Housing,1,ako-onda-inace,ucestalost,1.14098
+Housing,1,ekvivalencija,Frank,1.87818
+Housing,1,ekvivalencija,linearni,2.47537
+Housing,1,ekvivalencija,minimum,24.6952
+Housing,1,ekvivalencija,proizvod,8.13436
+Housing,1,ekvivalencija,ucestalost,1.41541
+Housing,2,ako-onda-inace,Frank,2.06124
+Housing,2,ako-onda-inace,linearni,2.54525
+Housing,2,ako-onda-inace,minimum,9.69766
+Housing,2,ako-onda-inace,proizvod,7.21755
+Housing,2,ako-onda-inace,ucestalost,1.94051
+Housing,2,ekvivalencija,Frank,2.12118
+Housing,2,ekvivalencija,linearni,2.986
+Housing,2,ekvivalencija,minimum,25.4286
+Housing,2,ekvivalencija,proizvod,8.29453
+Housing,2,ekvivalencija,ucestalost,1.84367
+Housing,3,ako-onda-inace,Frank,1.67021
+Housing,3,ako-onda-inace,linearni,2.00602
+Housing,3,ako-onda-inace,minimum,8.17251
+Housing,3,ako-onda-inace,proizvod,6.0601
+Housing,3,ako-onda-inace,ucestalost,1.29265
+Housing,3,ekvivalencija,Frank,1.99802
+Housing,3,ekvivalencija,linearni,2.42688
+Housing,3,ekvivalencija,minimum,24.8993
+Housing,3,ekvivalencija,proizvod,7.85509
+Housing,3,ekvivalencija,ucestalost,1.6505
+Housing,4,ako-onda-inace,Frank,1.93986
+Housing,4,ako-onda-inace,linearni,2.29357
+Housing,4,ako-onda-inace,minimum,7.7943
+Housing,4,ako-onda-inace,proizvod,5.83985
+Housing,4,ako-onda-inace,ucestalost,1.53497
+Housing,4,ekvivalencija,Frank,2.27925
+Housing,4,ekvivalencija,linearni,2.73964
+Housing,4,ekvivalencija,minimum,24.7278
+Housing,4,ekvivalencija,proizvod,7.77828
+Housing,4,ekvivalencija,ucestalost,1.64463
+Housing,5,ako-onda-inace,Frank,2.34168
+Housing,5,ako-onda-inace,linearni,2.61875
+Housing,5,ako-onda-inace,minimum,7.8666
+Housing,5,ako-onda-inace,proizvod,5.57197
+Housing,5,ako-onda-inace,ucestalost,2.0532
+Housing,5,ekvivalencija,Frank,2.7449
+Housing,5,ekvivalencija,linearni,3.3116
+Housing,5,ekvivalencija,minimum,24.4453
+Housing,5,ekvivalencija,proizvod,8.31412
+Housing,5,ekvivalencija,ucestalost,2.3102
+Housing,6,ako-onda-inace,Frank,2.3034
+Housing,6,ako-onda-inace,linearni,2.64551
+Housing,6,ako-onda-inace,minimum,8.13472
+Housing,6,ako-onda-inace,proizvod,5.75522
+Housing,6,ako-onda-inace,ucestalost,1.98762
+Housing,6,ekvivalencija,Frank,2.6283
+Housing,6,ekvivalencija,linearni,3.20003
+Housing,6,ekvivalencija,minimum,25.242
+Housing,6,ekvivalencija,proizvod,7.59844
+Housing,6,ekvivalencija,ucestalost,2.15219
+Housing,7,ako-onda-inace,Frank,2.07503
+Housing,7,ako-onda-inace,linearni,2.55737
+Housing,7,ako-onda-inace,minimum,8.45781
+Housing,7,ako-onda-inace,proizvod,5.77565
+Housing,7,ako-onda-inace,ucestalost,1.94092
+Housing,7,ekvivalencija,Frank,2.39478
+Housing,7,ekvivalencija,linearni,3.25887
+Housing,7,ekvivalencija,minimum,24.6461
+Housing,7,ekvivalencija,proizvod,8.1761
+Housing,7,ekvivalencija,ucestalost,2.0086
+Housing,8,ako-onda-inace,Frank,3.06244
+Housing,8,ako-onda-inace,linearni,3.47656
+Housing,8,ako-onda-inace,minimum,9.51906
+Housing,8,ako-onda-inace,proizvod,7.10599
+Housing,8,ako-onda-inace,ucestalost,3.03246
+Housing,8,ekvivalencija,Frank,2.72554
+Housing,8,ekvivalencija,linearni,3.63087
+Housing,8,ekvivalencija,minimum,25.4631
+Housing,8,ekvivalencija,proizvod,8.85781
+Housing,8,ekvivalencija,ucestalost,2.45283
+Housing,9,ako-onda-inace,Frank,2.84294
+Housing,9,ako-onda-inace,linearni,3.10153
+Housing,9,ako-onda-inace,minimum,8.72821
+Housing,9,ako-onda-inace,proizvod,7.14029
+Housing,9,ako-onda-inace,ucestalost,2.57289
+Housing,9,ekvivalencija,Frank,2.72226
+Housing,9,ekvivalencija,linearni,3.16308
+Housing,9,ekvivalencija,minimum,24.9647
+Housing,9,ekvivalencija,proizvod,7.98493
+Housing,9,ekvivalencija,ucestalost,2.15117
+WineQuality,0,ako-onda-inace,Frank,3.62174
+WineQuality,0,ako-onda-inace,linearni,3.83441
+WineQuality,0,ako-onda-inace,minimum,8.13532
+WineQuality,0,ako-onda-inace,proizvod,5.60025
+WineQuality,0,ako-onda-inace,ucestalost,3.02575
+WineQuality,0,ekvivalencija,Frank,3.81614
+WineQuality,0,ekvivalencija,linearni,4.34146
+WineQuality,0,ekvivalencija,minimum,27.5058
+WineQuality,0,ekvivalencija,proizvod,7.07972
+WineQuality,0,ekvivalencija,ucestalost,2.92677
+WineQuality,1,ako-onda-inace,Frank,3.68979
+WineQuality,1,ako-onda-inace,linearni,3.89809
+WineQuality,1,ako-onda-inace,minimum,7.84418
+WineQuality,1,ako-onda-inace,proizvod,5.49766
+WineQuality,1,ako-onda-inace,ucestalost,3.33415
+WineQuality,1,ekvivalencija,Frank,4.24049
+WineQuality,1,ekvivalencija,linearni,4.5726
+WineQuality,1,ekvivalencija,minimum,27.3442
+WineQuality,1,ekvivalencija,proizvod,7.54896
+WineQuality,1,ekvivalencija,ucestalost,3.41094
+WineQuality,2,ako-onda-inace,Frank,4.02164
+WineQuality,2,ako-onda-inace,linearni,4.12844
+WineQuality,2,ako-onda-inace,minimum,7.45055
+WineQuality,2,ako-onda-inace,proizvod,4.96568
+WineQuality,2,ako-onda-inace,ucestalost,3.56814
+WineQuality,2,ekvivalencija,Frank,4.27256
+WineQuality,2,ekvivalencija,linearni,4.57453
+WineQuality,2,ekvivalencija,minimum,27.2439
+WineQuality,2,ekvivalencija,proizvod,6.96558
+WineQuality,2,ekvivalencija,ucestalost,3.49237
+WineQuality,3,ako-onda-inace,Frank,3.9994
+WineQuality,3,ako-onda-inace,linearni,4.29658
+WineQuality,3,ako-onda-inace,minimum,8.35163
+WineQuality,3,ako-onda-inace,proizvod,5.52795
+WineQuality,3,ako-onda-inace,ucestalost,3.63767
+WineQuality,3,ekvivalencija,Frank,4.46416
+WineQuality,3,ekvivalencija,linearni,4.95327
+WineQuality,3,ekvivalencija,minimum,27.5041
+WineQuality,3,ekvivalencija,proizvod,7.71521
+WineQuality,3,ekvivalencija,ucestalost,3.67348
+WineQuality,4,ako-onda-inace,Frank,3.67325
+WineQuality,4,ako-onda-inace,linearni,3.88501
+WineQuality,4,ako-onda-inace,minimum,7.75828
+WineQuality,4,ako-onda-inace,proizvod,5.49337
+WineQuality,4,ako-onda-inace,ucestalost,3.40455
+WineQuality,4,ekvivalencija,Frank,4.17224
+WineQuality,4,ekvivalencija,linearni,4.52073
+WineQuality,4,ekvivalencija,minimum,27.1264
+WineQuality,4,ekvivalencija,proizvod,7.57984
+WineQuality,4,ekvivalencija,ucestalost,3.55474
+WineQuality,5,ako-onda-inace,Frank,4.26001
+WineQuality,5,ako-onda-inace,linearni,4.49282
+WineQuality,5,ako-onda-inace,minimum,8.56659
+WineQuality,5,ako-onda-inace,proizvod,6.38952
+WineQuality,5,ako-onda-inace,ucestalost,3.87053
+WineQuality,5,ekvivalencija,Frank,4.84533
+WineQuality,5,ekvivalencija,linearni,5.35735
+WineQuality,5,ekvivalencija,minimum,27.2304
+WineQuality,5,ekvivalencija,proizvod,8.02436
+WineQuality,5,ekvivalencija,ucestalost,3.91428
+WineQuality,6,ako-onda-inace,Frank,4.55054
+WineQuality,6,ako-onda-inace,linearni,4.8323
+WineQuality,6,ako-onda-inace,minimum,9.12716
+WineQuality,6,ako-onda-inace,proizvod,6.8572
+WineQuality,6,ako-onda-inace,ucestalost,4.38385
+WineQuality,6,ekvivalencija,Frank,4.24534
+WineQuality,6,ekvivalencija,linearni,4.79661
+WineQuality,6,ekvivalencija,minimum,27.0628
+WineQuality,6,ekvivalencija,proizvod,7.87661
+WineQuality,6,ekvivalencija,ucestalost,3.99424
+WineQuality,7,ako-onda-inace,Frank,4.07062
+WineQuality,7,ako-onda-inace,linearni,4.16011
+WineQuality,7,ako-onda-inace,minimum,7.78938
+WineQuality,7,ako-onda-inace,proizvod,5.62306
+WineQuality,7,ako-onda-inace,ucestalost,3.68404
+WineQuality,7,ekvivalencija,Frank,4.6038
+WineQuality,7,ekvivalencija,linearni,4.70721
+WineQuality,7,ekvivalencija,minimum,26.8512
+WineQuality,7,ekvivalencija,proizvod,7.15028
+WineQuality,7,ekvivalencija,ucestalost,3.63471
+WineQuality,8,ako-onda-inace,Frank,3.83072
+WineQuality,8,ako-onda-inace,linearni,4.01154
+WineQuality,8,ako-onda-inace,minimum,7.76248
+WineQuality,8,ako-onda-inace,proizvod,5.26624
+WineQuality,8,ako-onda-inace,ucestalost,3.51026
+WineQuality,8,ekvivalencija,Frank,4.52992
+WineQuality,8,ekvivalencija,linearni,4.7962
+WineQuality,8,ekvivalencija,minimum,26.8509
+WineQuality,8,ekvivalencija,proizvod,7.37964
+WineQuality,8,ekvivalencija,ucestalost,3.90089
+WineQuality,9,ako-onda-inace,Frank,4.00517
+WineQuality,9,ako-onda-inace,linearni,4.17567
+WineQuality,9,ako-onda-inace,minimum,8.49378
+WineQuality,9,ako-onda-inace,proizvod,6.339
+WineQuality,9,ako-onda-inace,ucestalost,3.51113
+WineQuality,9,ekvivalencija,Frank,4.66431
+WineQuality,9,ekvivalencija,linearni,4.95629
+WineQuality,9,ekvivalencija,minimum,27.7782
+WineQuality,9,ekvivalencija,proizvod,7.75596
+WineQuality,9,ekvivalencija,ucestalost,3.8384
