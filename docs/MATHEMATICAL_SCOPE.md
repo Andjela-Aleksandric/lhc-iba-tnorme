@@ -291,3 +291,33 @@ Broj podela u blok-modelu brzo raste, pa se za više atributa koristi Gausova ko
 | Greške na skupovima podataka | izmereno, 40 podela ili 10 odvojenih delova | `experiments/` |
 
 **Šta je poznato od ranije.** Granica za Švajcer-Sklara je granica Klejtonove kopule $\theta\ge-1/(n-1)$, a kriterijum $n$-monotonosti je iz rada McNeil i Nešlehová (2009). Granice Franka i Hamahera za fiksno $n$ nisu nađene u pregledanoj literaturi, što nije potvrda prioriteta. Mešavine komonotonih i kontramonotonih vektora i Gausova kopula su poznate konstrukcije. Ovde se koriste kao generalizovani proizvod u IBA.
+
+## 7. GL hiperkonjunkcija i t-norme pri istoj n-arnoj itosti
+
+**N-arna itost.** Za operator sa srednjom vrednošću $\mathbb E\,T$ na nezavisnim ulazima ravnomerno raspoređenim na $[0,1]$ (Dujmović i Torra, 2021, strana 1368)
+
+$$\alpha_n(T)=\frac{n-(n+1)\,\mathbb E\,T}{n-1}.$$
+
+Itost minimuma je 1, itost proizvoda je $\alpha_n(\Pi)=\frac{n2^n-n-1}{(n-1)2^n}$, a itost Lukašijevičeve t-norme je $\frac{n-1/n!}{n-1}$, jer je $\mathbb E\,W=1/(n+1)!$. Za $n=2$ ovo je konjunktivnost iz odeljka 1.
+
+**GL operator** (Dujmović, 2025, strane 192 do 195, simetričan slučaj). Za $1\le\alpha\le\alpha_n(\Pi)$ je $(1-\lambda)M+\lambda\Pi$, $\lambda=\frac{\alpha-1}{\alpha_n(\Pi)-1}$. Za veće $\alpha$ je $\Pi^c$, $c=\big(\frac{n+1}{n-(n-1)\alpha}\big)^{1/n}-1$. Parametar se određuje jednom, za svih $n$ ulaza, i koristi se za svaki presek najmanje dva atributa.
+
+**Teorema 3 (srednje rastojanje).** Neka su $0\le A,B\le M$ i neka je $\mathbb E A=\mathbb E B=m$. Tada je
+
+$$\mathbb E|A-B|\le2\min\Big(m,\ \tfrac1{n+1}-m\Big)\le\tfrac1{n+1}.$$
+
+*Dokaz.* Iz $\mathbb E(A-B)=0$ sledi $\mathbb E|A-B|=2\,\mathbb E(A-B)_+$. Važi $(A-B)_+\le A$ i $(A-B)_+\le M-B$, a $\mathbb E M=\frac1{n+1}$. Najveća vrednost izraza $2\min(m,\frac1{n+1}-m)$ je $\frac1{n+1}$, za $m=\frac1{2(n+1)}$. $\square$
+
+Granica opada zato što opadaju i vrednosti operatora. Relativna razlika $\mathbb E|A-B|/m$ ne mora da opada.
+
+**Teorema 4 (GL operator).** Za $1\le\alpha\le\alpha_n(\Pi)$ GL operator je dopustiv za svako $n$. Za $\alpha>\alpha_n(\Pi)$ nije dopustiv ni za jedno $n\ge2$.
+
+*Dokaz.* Prvi deo je odeljak 3.1. Za drugi deo neka je $x_1=x\in(0,1)$ i $x_2=\dots=x_n=1$. Preseci bez prvog atributa jednaki su 1, sam prvi atribut ima vrednost $x$, a svaki veći presek koji ga sadrži ima vrednost $x^c$. Zato je prazan atom $E_n=x^c-x<0$, jer je $c>1$. $\square$
+
+**Teorema 5 (Arhimedove t-norme).** Ako je neprekidna Arhimedova t-norma dopustiva za svako $n$, tada je $T\ge\Pi$, pa je $\alpha_n(T)\le\alpha_n(\Pi)$ za svako $n$.
+
+*Dokaz.* Prema lemi 2, za svako $u\ge0$, $t\ge0$ i $k\ge0$ važi $\sum_{j=0}^k(-1)^j\binom kj\psi(u+jt)\ge0$. Prema Bernštajnovoj teoremi je $\psi(t)=\int_0^\infty e^{-st}\,d\mu(s)$, gde je $\mu$ verovatnosna mera. Iz Koši-Švarcove nejednakosti sledi da je $\ln\psi$ konveksna, a pošto je $\ln\psi(0)=0$, važi $\ln\psi(s+t)\ge\ln\psi(s)+\ln\psi(t)$. Za $s=\varphi(x)$ i $t=\varphi(y)$ to je $T(x,y)\ge xy$. $\square$
+
+Tvrdnja je poznata iz teorije Arhimedovih kopula (Kimberling, 1974, McNeil i Nešlehová, 2009, odeljak 4.3). Ovde je izvedena iz nenegativnosti atoma.
+
+**Provera.** `experiments/hiperkonjunkcija/` sadrži poređenje svih osam familija za $n=2$ do 10 (`poredjenje.py`), svedoke i najveću dopustivu itost (`dopustivost.py`) i slike (`slike.py`). Testovi su u `tests/test_hiperkonjunkcija.py`. Srednje vrednosti su numeričke (Sobolove tačke, dva semena), a teoreme 3 do 5 su dokazi.
